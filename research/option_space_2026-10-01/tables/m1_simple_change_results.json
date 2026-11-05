@@ -1,0 +1,130 @@
+{
+ "main": {
+  "label": "main sample (whole-company figures)",
+  "firms": 28,
+  "firm_years": 138,
+  "b1_volume": 0.4774065312779918,
+  "se_b1": 0.2106567775063274,
+  "b2_take_rate": 0.44650803692476065,
+  "se_b2": 0.6184153829298149,
+  "b1_minus_b2": 0.030898494353231165,
+  "se_diff": 0.7939449349791805,
+  "p_one_sided_b1_gt_b2": 0.48462118058087045,
+  "p_one_sided_b1_gt_0": 0.015830110622124693,
+  "r2": 0.2704867733556523,
+  "M1_holds": false,
+  "M2_holds": true
+ },
+ "robust_winsorised_5_95": {
+  "label": "main sample, winsorised 5/95",
+  "firms": 28,
+  "firm_years": 138,
+  "b1_volume": 0.8273649295928492,
+  "se_b1": 0.24074839468274892,
+  "b2_take_rate": 0.6817840992549357,
+  "se_b2": 0.5364767733531225,
+  "b1_minus_b2": 0.14558083033791358,
+  "se_diff": 0.5045028215814257,
+  "p_one_sided_b1_gt_b2": 0.3875598323138476,
+  "p_one_sided_b1_gt_0": 0.0009608845203069594,
+  "r2": 0.41017536217477246,
+  "M1_holds": false,
+  "M2_holds": true
+ },
+ "robust_with_segments": {
+  "label": "main plus segment series and Mercado Libre",
+  "firms": 34,
+  "firm_years": 162,
+  "b1_volume": 0.30113745679680665,
+  "se_b1": 0.3490467096059768,
+  "b2_take_rate": 0.001443150924046815,
+  "se_b2": 0.04718979532418899,
+  "b1_minus_b2": 0.29969430587275986,
+  "se_diff": 0.38762375726829845,
+  "p_one_sided_b1_gt_b2": 0.2224660764625528,
+  "p_one_sided_b1_gt_0": 0.19725292161782382,
+  "r2": 0.0940936205663917,
+  "M1_holds": false,
+  "M2_holds": false
+ },
+ "firms_main": [
+  "ABNB",
+  "ACVA",
+  "ASAPQ",
+  "BABA",
+  "BKNG",
+  "Bukalapak Group",
+  "DASH",
+  "DIBS",
+  "EBAY",
+  "ETSY",
+  "EXPE",
+  "FVRR",
+  "GrubHub",
+  "HEPS",
+  "Jumia",
+  "KSPI",
+  "LYFT",
+  "MOGU",
+  "PDD",
+  "RBA",
+  "REAL",
+  "SEAT",
+  "Shopify",
+  "UBER",
+  "UPWK",
+  "VCSA",
+  "YTRA",
+  "Zalando"
+ ],
+ "firms_robust_added": [
+  "Blibli",
+  "GoTo",
+  "Grab",
+  "Mercado Libre",
+  "Rakuten",
+  "Sea / Shopee"
+ ],
+ "descriptive_idn_regional_change_since_first_year": {
+  "Blibli": {
+   "years": [
+    2022,
+    2025
+   ],
+   "change_ln_mv_over_R": -1.878254231402547,
+   "change_ln_mv_over_V": -0.18644954679275827
+  },
+  "Bukalapak Group": {
+   "years": [
+    2021,
+    2023
+   ],
+   "change_ln_mv_over_R": -1.5529342997518416,
+   "change_ln_mv_over_V": -0.9812395752038761
+  },
+  "GoTo": {
+   "years": [
+    2022,
+    2025
+   ],
+   "change_ln_mv_over_R": -1.1347517665594573,
+   "change_ln_mv_over_V": -0.48092656857534166
+  },
+  "Grab": {
+   "years": [
+    2020,
+    2024
+   ],
+   "change_ln_mv_over_R": 1.4316503644078011,
+   "change_ln_mv_over_V": 2.430930753648811
+  },
+  "Sea / Shopee": {
+   "years": [
+    2017,
+    2025
+   ],
+   "change_ln_mv_over_R": -4.632441723649231,
+   "change_ln_mv_over_V": -0.5494823538757707
+  }
+ }
+}

@@ -2,13 +2,17 @@
  "EXT_clean": {
   "comparisons": 29,
   "median_monetization_share_of_W_change": 0.03857737785463082,
-  "median_monetization_share_of_R_change": 0.2665197345308928,
-  "max_abs_dlnW_monetization": 0.08985777115854125
+  "median_monetization_share_of_R_change": 0.2665197345308927,
+  "max_abs_dlnW_monetization": 0.08985777115854125,
+  "median_take_rate_share_of_R_move_simple_change": 0.3043416778707207,
+  "median_take_rate_share_of_W_move_simple_change": 0.048113022055042975
  },
  "IDN_main": {
   "comparisons": 8,
   "median_monetization_share_of_W_change": 0.04323425702351523,
   "median_monetization_share_of_R_change": 0.6649604406162881,
-  "max_abs_dlnW_monetization": 0.017411974448151877
+  "max_abs_dlnW_monetization": 0.017411974448151877,
+  "median_take_rate_share_of_R_move_simple_change": 0.7116760033555163,
+  "median_take_rate_share_of_W_move_simple_change": 0.04594789802775261
  }
 }

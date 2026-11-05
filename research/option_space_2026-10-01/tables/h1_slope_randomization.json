@@ -1,0 +1,36 @@
+{
+ "A_all_platforms": {
+  "label": "all platforms",
+  "platforms": 31,
+  "indonesian_platforms": 5,
+  "indonesian_slope": 0.3987701764351844,
+  "foreign_slope": 0.9857663927076086,
+  "gap": 0.5869962162724242,
+  "labellings": 169911,
+  "p_exact_one_sided": 0.0028956335964122394
+ },
+ "B_marketplaces_only": {
+  "label": "marketplaces only",
+  "platforms": 16,
+  "indonesian_platforms": 3,
+  "indonesian_slope": 0.2676055852337177,
+  "foreign_slope": 1.1115118866809637,
+  "gap": 0.843906301447246,
+  "labellings": 560,
+  "p_exact_one_sided": 0.030357142857142857
+ },
+ "C_without_Blibli": {
+  "label": "without Blibli",
+  "platforms": 30,
+  "indonesian_platforms": 4,
+  "indonesian_slope": 0.9061986756672771,
+  "foreign_slope": 0.9857663927076086,
+  "gap": 0.0795677170403315,
+  "labellings": 27405,
+  "p_exact_one_sided": 0.38365261813537677
+ },
+ "selfcheck_vs_table_5_3": {
+  "foreign_slope_diff": 7.771561172376096e-16,
+  "indonesian_slope_diff": 3.3306690738754696e-16
+ }
+}

@@ -9,11 +9,11 @@
  },
  "median_yearly_change_points": {
   "Indonesia": 1.0058919287808545,
-  "Foreign": 0.9783064863263236
+  "Foreign": 0.9783064863263222
  },
  "median_yearly_change_log": {
   "Indonesia": 0.20111129973300368,
-  "Foreign": 0.05974647880735876
+  "Foreign": 0.05974647880735898
  },
  "mannwhitney_p_points": 0.6519942793580169,
  "mannwhitney_p_log": 0.002995685976776077,

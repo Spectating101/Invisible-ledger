@@ -1,0 +1,28 @@
+id,claim,stated,recomputed,status
+K15-01,Platform-years in Table 5.5,24.0,24.0,PASS
+K15-02,"Platform-years not company-reported Indonesian figures (Shopee 7, GoPay 2, GoTo 2022-23 2)",11.0,11.0,PASS
+K15-03,Platform-years in Table 5.6,34.0,34.0,PASS
+K15-04,Her published Age coefficients reproduced (of 24),24.0,24.0,PASS
+K15-05,"Age on TakeRate, column (1): points per year of age",0.014,0.013585,PASS
+K15-06,"Sample mean take rate, Table 5.5 sample",0.061,0.060634,PASS
+K15-07,"Age on EcoRatio, column (1)",-8.8,-8.817452,PASS
+K15-08,"Sample mean ecosystem ratio, Table 5.5 sample",46.0,45.54787,PASS
+K15-09,"lnAssets on TakeRate, column (1): points per log point",0.026,0.025516,PASS
+K15-10,"DebtRatio on TakeRate, column (1), times 0.10 (points)",0.014,0.014317,PASS
+K15-11,"Age on lnWedge, column (1): percent change in the wedge per year",-0.13,-0.13428,PASS
+K15-12,One log point of assets as a multiple,2.7,2.718282,PASS
+K15-13,Age on TakeRate with year effects (column 6),0.017,0.0175,PASS
+K15-14,Smallest wild-bootstrap p for Age in Table 5.5 (18 columns),0.13,0.125429,PASS
+K15-15,Largest wild-bootstrap p for Age in Table 5.5 (18 columns),0.45,0.447724,PASS
+K15-16,"Table 5.6 Age on TakeRate, column (5)",0.012,0.012423,PASS
+K15-17,"Table 5.6 Age on TakeRate with year effects, column (6)",0.017,0.016764,PASS
+K15-18,"Table 5.6 Age on EcoRatio, column (3)",-7.4,-7.406481,PASS
+K15-19,"Table 5.6 Age on EcoRatio with year effects, column (4)",-16.6,-16.629201,PASS
+K15-20,"Table 5.6 wild-bootstrap p, TakeRate, column (5)",0.059,0.058806,PASS
+K15-21,"Table 5.6 wild-bootstrap p, TakeRate, column (6)",0.364,0.363536,PASS
+K15-22,Table C10: smallest ratio of the company-reported Age coefficient to the others (EcoRatio),3.0,3.171989,PASS
+K15-23,Table C10: largest ratio of the company-reported Age coefficient to the others (EcoRatio),5.0,4.7948,PASS
+K15-24,Table C10: smallest bootstrap p,0.05,0.051698,PASS
+K15-25,Table C10: largest bootstrap p,0.87,0.87037,PASS
+K15-26,Table C10: Age on lnWedge changes sign when Shopee is added (company-reported sample positive),1.0,1.0,PASS
+K15-27,Table 5.5 Age on EcoRatio keeps its negative sign in all six columns,6.0,6.0,PASS

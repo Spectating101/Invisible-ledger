@@ -9,6 +9,8 @@ Part B (EXPLORATORY, formed after seeing part of the data, so not evidence in th
   Market group = the firm's main market (emerging: low and middle income; high: high income). Listing years are approximate, from public record.
 Run from this folder: python3 h1_extended.py -> tables/h1_extended_firms.csv, tables/h1_extended_results.json"""
 import json
+import os
+SUF = "_simple" if os.environ.get("H1_MEASURE") == "simple" else ""   # 29 Oct: H1_MEASURE=simple reruns with the simple percentage change and writes *_simple files
 import numpy as np, pandas as pd
 from scipy import stats
 
@@ -28,7 +30,7 @@ goto = P[(P.firm == "GoTo") & (P.seg == "On-demand")][["year", "V", "R"]].assign
 reg = trans(pd.concat([grab, goto])[lambda d: d.R > 0]).assign(group="Indonesia")
 ext = T[T.set == "EXT_clean"].rename(columns={"y1": "year"})[["firm", "year", "dlnm"]].assign(group="Foreign (proposal 8)")
 new = S[(S.flag_1p != "exclude") & S.g_m.notna()].rename(columns={"entity": "firm", "g_m": "dlnm"})[["firm", "year", "dlnm"]].assign(group="Foreign (new)")
-allt = pd.concat([idn, reg, ext, new], ignore_index=True); allt["abs"] = allt.dlnm.abs()
+allt = pd.concat([idn, reg, ext, new], ignore_index=True); allt["abs"] = (np.exp(allt.dlnm) - 1).abs() if SUF else allt.dlnm.abs()
 
 firm = allt.groupby(["firm", "group"]).agg(median_abs=("abs", "median"), n=("abs", "size"), share_within_010=("abs", lambda x: (x <= 0.10).mean())).reset_index()
 
@@ -97,6 +99,6 @@ for f in IDN:
     r = compare(keep, OLD + NEW, f"without {f}")
     loo[f] = {"median_indonesia": round(r["median_a"], 4), "mannwhitney_p": round(r["mannwhitney_p"], 4), "permutation_p": r["permutation_p"]}
 res["robust_leave_one_out"] = loo
-firm.round(4).to_csv("tables/h1_extended_firms.csv", index=False)
-json.dump(res, open("tables/h1_extended_results.json", "w"), indent=1)
+(firm if SUF else firm.round(4)).to_csv(f"tables/h1_extended_firms{SUF}.csv", index=False)   # simple: unrounded, so tables round once
+json.dump(res, open(f"tables/h1_extended_results{SUF}.json", "w"), indent=1)
 print(json.dumps(res, indent=1))

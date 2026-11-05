@@ -35,5 +35,5 @@ def compare(col):
 out["log_change (as in the chapter)"] = compare("abs_log"); out["simple_percentage_change"] = compare("abs_simple"); out["symmetric_change"] = compare("abs_sym")
 # direction: share of pairs in which revenue grew faster than transaction value (take rate rose)
 out["share_take_rate_rose"] = {"idn": float((A[A.is_idn].dlnm > 0).mean()), "foreign": float((A[~A.is_idn].dlnm > 0).mean())}
-A.groupby(["firm", "is_idn"]).agg(median_abs_simple_pct=("abs_simple", lambda x: 100 * x.median()), median_abs_log=("abs_log", "median"), n=("abs_log", "size")).reset_index().to_csv("tables/h1_simple_change_firms.csv", index=False)
+A.groupby(["firm", "is_idn"]).agg(median_abs_simple_pct=("abs_simple", lambda x: 100 * x.median()), median_abs_log=("abs_log", "median"), n=("abs_log", "size"), share_le_010_simple=("abs_simple", lambda x: float((x <= 0.10).mean()))).reset_index().to_csv("tables/h1_simple_change_firms.csv", index=False)
 s = json.dumps(out, indent=1); print(s); open("tables/h1_simple_change.json", "w").write(s)

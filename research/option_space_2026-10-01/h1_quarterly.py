@@ -3,6 +3,8 @@ Year-over-year |change in log m| (same quarter one year earlier); one median per
 Inputs: committed quarterly tables (grab_quarterly_verified, goto_ondemand_quarterly_net, blibli_3p_quarterly, shopee_quarterly_take_rate, peers_quarterly).
 Run: python3 h1_quarterly.py -> tables/h1_quarterly_firms.csv, tables/h1_quarterly_results.json"""
 import json
+import os
+SUF = "_simple" if os.environ.get("H1_MEASURE") == "simple" else ""   # 29 Oct: H1_MEASURE=simple reruns with the simple percentage change and writes *_simple files
 import numpy as np, pandas as pd
 from scipy import stats
 
@@ -16,7 +18,7 @@ def yoy(df, firm, ttm=False):
         full = d.index.to_series().rolling(4).apply(lambda s: s.iloc[-1] - s.iloc[0] == 3, raw=False) == 1
         d[["V", "R"]] = d[["V", "R"]].rolling(4).sum(); d = d[full]
     m = np.log(d.R / d.V); prev = m.reindex(m.index - 4).values
-    out = pd.DataFrame({"firm": firm, "quarter": d.quarter.values, "abs_dlnm": np.abs(m.values - prev)}).dropna()
+    out = pd.DataFrame({"firm": firm, "quarter": d.quarter.values, "abs_dlnm": np.abs(np.exp(m.values - prev) - 1) if SUF else np.abs(m.values - prev)}).dropna()
     return out
 
 g = pd.read_csv(T + "grab_quarterly_verified.csv", index_col=0).rename_axis("quarter").reset_index().rename(columns={"od_gmv": "V", "od_rev": "R"})
@@ -40,5 +42,5 @@ mw = float(stats.mannwhitneyu(a, b, alternative="greater").pvalue)
 res = {"firms": [len(a), len(b)], "median_indonesia_region": float(np.median(a)), "median_benchmark": float(np.median(b)),
        "mannwhitney_p": mw, "permutation_p": (hits + 1) / 10000, "Q1_holds": bool(np.median(a) > np.median(b) and mw < 0.05),
        "pairs_by_firm": F.set_index("firm").pairs.to_dict()}
-F.round(4).to_csv(T + "h1_quarterly_firms.csv", index=False); json.dump(res, open(T + "h1_quarterly_results.json", "w"), indent=1)
+F.round(4).to_csv(T + f"h1_quarterly_firms{SUF}.csv", index=False); json.dump(res, open(T + f"h1_quarterly_results{SUF}.json", "w"), indent=1)
 print(F.round(4).to_string(index=False)); print(json.dumps(res, indent=1))

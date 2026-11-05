@@ -15,8 +15,8 @@ def sub_refs(text):
             if b: s += m.group(3) + mp.get(b, b)
             return s
         return f
-    text = re.sub(r"(Tables? )(\d\.\d+)(?!\d)( (?:and|to) )?(\d\.\d+)?(?!\d)" , lambda m: (m.group(1) + tmap.get(m.group(2), m.group(2)) + ((m.group(3) or "") + tmap.get(m.group(4), m.group(4)) if m.group(4) else (m.group(3) or ""))), text)
-    text = re.sub(r"(Figures? )(\d\.\d+)(?!\d)( (?:and|to) )?(\d\.\d+)?(?!\d)", lambda m: (m.group(1) + fmap.get(m.group(2), m.group(2)) + ((m.group(3) or "") + fmap.get(m.group(4), m.group(4)) if m.group(4) else (m.group(3) or ""))), text)
+    text = re.sub(r"(Tables? )(\d\.\d+(?:(?:, | and | to )\d\.\d+)*)(?!\d)", lambda m: m.group(1) + re.sub(r"\d\.\d+", lambda n: tmap.get(n.group(0), n.group(0)), m.group(2)), text)   # 4 Nov 2026: lists such as 'Tables 5.2, 5.4 and 5.5' (the old pattern took two numbers and left the middle one)
+    text = re.sub(r"(Figures? )(\d\.\d+(?:(?:, | and | to )\d\.\d+)*)(?!\d)", lambda m: m.group(1) + re.sub(r"\d\.\d+", lambda n: fmap.get(n.group(0), n.group(0)), m.group(2)), text)
     return text
 t = sub_refs(t)
 t = t.replace("](figures/", "](figures_yzu/")        # the six figures lettered in Times New Roman (see figures/make_figures.py, FIG_FONT)
@@ -52,7 +52,7 @@ def floats_to_end(t):
             blk, j = [p], i + 1
             while j < ref:
                 q = paras[j]
-                if q.startswith("This table ") or re.match(r"^\*Panel [A-Z]\. ", q) or q.startswith("|"): blk.append(q); j += 1
+                if q.startswith("This table ") or re.match(r"^\*(?:Table \d+ \(continued\)\. )?Panel [A-Z]\. ", q) or q.startswith("|"): blk.append(q); j += 1
                 elif q.startswith("*Note:*"): blk.append(q); j += 1; break
                 else: break
             key = ("Table", int(mt.group(1)))
@@ -62,10 +62,12 @@ def floats_to_end(t):
             keep.append(p); i += 1; continue
         blocks[key] = blk; order.append((key, len(keep))); i = j
     marks = {}
+    first_ch = next((k for k in range(len(keep)) if keep[k].startswith("# Chapter")), 0)
     for key, pos in order:
         lo = max([k for k in range(min(pos, len(keep))) if keep[k].startswith("# Chapter")] or [0])
         hi = next((k for k in range(lo + 1, len(keep)) if keep[k].startswith("# ")), len(keep))
-        at = next((k for k in range(lo, hi) if not keep[k].startswith(("#", "|", ":::")) and key in mentions(keep[k])), pos - 1)
+        # Prof. Kong, 24 Oct: the marker follows the paragraph that FIRST mentions the table or figure, wherever in the thesis that is
+        at = next((k for k in range(first_ch, hi) if not keep[k].startswith(("#", "|", ":::")) and key in mentions(keep[k])), pos - 1)
         marks.setdefault(at, []).append('::: {custom-style="Insert Marker"}\n[Insert %s %d about here]\n:::' % key)
     body = []
     for k, p in enumerate(keep):
@@ -75,15 +77,15 @@ def floats_to_end(t):
     app = next((i for i in range(ref, len(paras)) if paras[i].startswith("# Appendices")), len(paras))
     return "\n\n".join(body + paras[ref:app] + floats + paras[app:])
 t = floats_to_end(t)
-t = re.sub(r"^\*\*(Table \d+\.) (.*?)\*\*\s*$", r'::: {custom-style="Table Caption"}\n\1 \2\n:::', t, flags=re.M)
+t = re.sub(r"^\*\*(Table (?:\d+|[A-G]\d+)\.) (.*?)\*\*\s*$", r'::: {custom-style="Table Caption"}\n\1 \2\n:::', t, flags=re.M)   # appendix tables are titled A1, B1, ... and keep those numbers
 # the caption of a table explains how to read it (Prof. Kong, 24 Oct): a paragraph that starts "This table" sits under the title, above the table; panel labels likewise
 t = re.sub(r"^(This table [^\n]+)$", r'::: {custom-style="Table Note"}\n\1\n:::', t, flags=re.M)
-t = re.sub(r"^\*(Panel [A-Z]\. [^*\n]+)\*\s*$", r'::: {custom-style="Table Note"}\n*\1*\n:::', t, flags=re.M)
+t = re.sub(r"^\*((?:Table (?:\d+|[A-G]\d+) \(continued\)\. )?Panel [A-Z]\. [^*\n]+)\*\s*$", r'::: {custom-style="Table Note"}\n*\1*\n:::', t, flags=re.M)
 def fig(m):
     title = m.group(2).strip(); rest = m.group(3).strip()
     out = '::: {custom-style="Figure Caption"}\n' + m.group(1) + " " + title + "\n:::\n"
     if rest: out += '\n::: {custom-style="Table Note"}\n' + rest + "\n:::"
     return out
-t = re.sub(r"^\*\*(Figure \d+\.) ([^*]*)\*\*(.*)$", fig, t, flags=re.M)
+t = re.sub(r"^\*\*(Figure (?:\d+|[A-G]\d+)\.) ([^*]*)\*\*(.*)$", fig, t, flags=re.M)   # appendix figures are titled B1, ... and keep those numbers
 t = re.sub(r"^\*Note:\*(.*)$", lambda m: '::: {custom-style="Table Note"}\n*Note:*' + m.group(1) + "\n:::", t, flags=re.M)
 sys.stdout.write(t)

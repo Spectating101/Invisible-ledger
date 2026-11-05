@@ -9,19 +9,25 @@ cd "$(dirname "$0")"
 D=$(date +%Y-%m-%d)
 mkdir -p yzu_tmp
 # the figures in Times New Roman, as the body (needs the font installed; see the log, 24 Oct)
-if fc-list | grep -qi "Times New Roman"; then
-  F=$(fc-list : file family | grep -i "^.*Times New Roman" | sed 's/:.*//' | tr '\n' ':' | sed 's/:$//')
-  ( cd ../.. && FIG_FONT="Times New Roman" FIG_OUT=papers/thesis_2026-10/figures_yzu FIG_FONT_FILES="$F" python3 papers/thesis_2026-10/figures/make_figures.py && FIG_FONT="Times New Roman" FIG_OUT=papers/thesis_2026-10/figures_yzu FIG_FONT_FILES="$F" python3 papers/thesis_2026-10/figures/make_fig3_1.py )
+# not "fc-list | grep -q": under pipefail grep -q can end the pipe early and make the test fail at random, which skipped this whole step on 29 Oct (stale Figure 2)
+FCL=$(fc-list : file family 2>/dev/null || true)
+# 29 Oct: a shell whose HOME is not the user's own (an agent sandbox) does not see ~/.fonts; look there directly as well
+if ! printf '%s\n' "$FCL" | grep -i "Times New Roman" > /dev/null; then
+  for d in "$HOME/.fonts" /home/phyrexian/.fonts; do [ -d "$d" ] && FCL="$FCL"$'\n'"$(fc-scan --format '%{file}: %{family}\n' "$d" 2>/dev/null || true)"; done
 fi
+printf '%s\n' "$FCL" | grep -i "Times New Roman" > /dev/null || echo "WARNING: Times New Roman not found; the six main figures were NOT regenerated and may be stale" >&2
+if printf '%s\n' "$FCL" | grep -i "Times New Roman" > /dev/null; then
+  F=$(printf '%s\n' "$FCL" | grep -i "Times New Roman" | sed 's/:.*//' | tr '\n' ':' | sed 's/:$//')
+  ( cd ../../.. && FIG_FONT="Times New Roman" FIG_OUT=papers/thesis_2026-10/figures_yzu FIG_FONT_FILES="$F" python3 papers/thesis_2026-10/figures/make_figures.py && FIG_FONT="Times New Roman" FIG_OUT=papers/thesis_2026-10/figures_yzu FIG_FONT_FILES="$F" python3 papers/thesis_2026-10/figures/make_fig3_1.py && FIG_FONT="Times New Roman" FIG_OUT=papers/thesis_2026-10/figures_yzu FIG_FONT_FILES="$F" python3 papers/thesis_2026-10/figures/make_fig_indonesia_sample.py )
+fi
+# the main draft's own figure scripts (29 Oct: Figure B1 covers all 22 platform-years); they write into figures_yzu next to the shared ones
+for g in ../figures_src/*.py; do [ -f "$g" ] && ( cd ../../.. && FIG_FONT="Times New Roman" FIG_OUT=papers/thesis_2026-10/figures_yzu FIG_FONT_FILES="${F:-}" python3 "papers/thesis_2026-10/reading/$g" ); done
 slot() { printf '\n::: {custom-style="Front Heading"}\n%s\n:::\n\n::: {custom-style="Field Slot"}\n%s\n:::\n' "$1" "$2"; }
 {
   printf -- '---\nlang: en\n---\n\n'
   # cover (YZU template A1, Chinese only; not numbered), a section break, then the title page (A2)
+  # 30 Oct: the 元　智　大　學 line is gone, as Prof. Kong deleted it in her 28 Oct tracked edits
   cat <<'COVER'
-::: {custom-style="Cover University"}
-元　智　大　學
-:::
-
 ::: {custom-style="Cover Dept"}
 管理學院財務金融暨會計碩士班
 :::
@@ -135,6 +141,19 @@ Chungli, Taiwan, Republic of China.
 :::
 
 COVER
+  # the Chinese abstract and keywords (YZU front matter, before the English abstract); text from chinese_abstract_DRAFT.md, so a native speaker's edits flow in
+  python3 - <<'ZH'
+import re
+t = open('../chinese_abstract_DRAFT.md', encoding='utf-8').read().split('\n---')[0]
+paras = [p.strip() for p in t.split('\n\n') if p.strip() and not p.startswith('#') and not p.startswith('**隱形')]
+body = [p for p in paras if not p.startswith('**關鍵詞')][0]; kw = [p for p in paras if p.startswith('**關鍵詞')][0]
+print('::: {custom-style="Abstract Title"}\n隱形帳簿：量化印尼平台經濟中的隱形缺口\n:::\n')
+print('::: {custom-style="Abstract Head"}\n研究生：王新福\u3000\u3000指導教授：孔德蓉\n:::\n')
+print('::: {custom-style="Abstract Head"}\n元智大學管理學院財務金融暨會計碩士班\n:::\n')
+print('::: {custom-style="Abstract Label"}\n摘要\n:::\n')
+print(body + '\n\n' + kw + '\n')
+print('```{=openxml}\n<w:p><w:r><w:br w:type="page"/></w:r></w:p>\n```\n')
+ZH
   cat ../abstract.md; printf '\n\n'
   slot "Contents" "§TOC§"; slot "List of Tables" "§LOT§"; slot "List of Figures" "§LOF§"; printf '\n'
   printf '\n\n::: {custom-style="Field Slot"}\n§SECT§\n:::\n\n'
@@ -155,4 +174,9 @@ PY
 python3 yzu_pages.py yzu_tmp/p1.pdf yzu_tmp/pages.json
 # pass 2
 python3 yzu_post.py yzu_tmp/raw.docx thesis_YZU_layout_$D.docx yzu_tmp/pages.json
+# mathematical symbols in italics (Prof. Kong, 17 Sep proposal, comments 465 and 500)
+python3 italic_symbols.py thesis_YZU_layout_$D.docx
 echo "built thesis_YZU_layout_$D.docx"
+# the scan of every instruction of Prof. Kong against this file (benchmark/ledger/scan.py); report in benchmark/refs/ledger/reports/latest.md
+SCANPY=/home/phyrexian/.venvs/thesis/bin/python; [ -x "$SCANPY" ] || SCANPY=python3
+( cd .. && "$SCANPY" benchmark/ledger/scan.py "reading/thesis_YZU_layout_$D.docx" ) || echo "SCAN: items still open; see benchmark/refs/ledger/reports/latest.md"

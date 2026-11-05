@@ -1,0 +1,66 @@
+{
+ "all 213 platform-years": {
+  "rows": 213,
+  "with_assets": 202,
+  "with_liabilities": 193,
+  "with_net_income": 203,
+  "with_assets_debt_ratio_and_roa": 193,
+  "platforms_in_sample": 32,
+  "platforms_complete": 30
+ },
+ "foreign": {
+  "rows": 193,
+  "with_assets": 182,
+  "with_liabilities": 173,
+  "with_net_income": 183,
+  "with_assets_debt_ratio_and_roa": 173,
+  "platforms_in_sample": 27,
+  "platforms_complete": 25
+ },
+ "Indonesian and regional": {
+  "rows": 20,
+  "with_assets": 20,
+  "with_liabilities": 20,
+  "with_net_income": 20,
+  "with_assets_debt_ratio_and_roa": 20,
+  "platforms_in_sample": 5,
+  "platforms_complete": 5
+ },
+ "growth pairs (Table 5.4, rows with both growth rates)": {
+  "rows": 181,
+  "with_assets": 179,
+  "with_liabilities": 172,
+  "with_net_income": 174,
+  "with_assets_debt_ratio_and_roa": 172,
+  "platforms_in_sample": 31,
+  "platforms_complete": 29
+ },
+ "derived liabilities (assets minus equity), share of rows with liabilities": 0.17098445595854922,
+ "platforms with assets but no complete debt ratio and ROA (years)": {
+  "Rakuten": [
+   2023,
+   2024,
+   2025
+  ],
+  "Zalando": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ]
+ },
+ "range check": {
+  "debt_ratio min/max": [
+   0.03,
+   2.157
+  ],
+  "roa min/max": [
+   -4.295,
+   0.511
+  ],
+  "debt ratio above 1.5": 6,
+  "ROA below -1 or above 1": 6
+ }
+}

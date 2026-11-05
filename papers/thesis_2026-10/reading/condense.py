@@ -11,6 +11,7 @@ for ln in sys.stdin.read().split("\n"):
         continue
     if ln.strip() == "The outcomes will be reported whatever their direction, as the other registered tests are.":
         continue
+    ln = ln.replace(" The outcome reads Pending until the company or BPS releases the figure.", "")      # the Outcome column is removed below, so the caption must not refer to it
     if ln.startswith("*[Chinese abstract"):
         continue
     if ln.startswith("**The Invisible Ledger: Quantifying the Invisible Wedge"):

@@ -8,6 +8,15 @@ T = "tables/"
 import numpy as np
 h2 = json.load(open(T + "h2_coverage_adjusted.json"))
 k = json.load(open(T + "kong_results.json")); s = json.load(open(T + "h1_simple_change.json")); P = pd.read_csv(T + "regression_panel.csv")
+W = json.load(open(T + "wedge_split_summary.json"))
+FY = json.load(open(T + "fy2023_recompute.json")); BR = json.load(open(T + "bps_recompute.json")); RT = json.load(open(T + "bps_returning_check.json"))
+NP = json.load(open(T + "bps_newly_counted_profile.json")); BD = json.load(open(T + "bps_descriptives.json")); WB = json.load(open(T + "wb_tests_results.json"))
+FX23 = float(P[(P.currency == "IDR") & (P.year == 2023)].fx.iloc[0])  # World Bank period-average rupiah per US$, 2023
+RZ = json.load(open(T + "h1_slope_randomization.json"))
+SS = json.load(open(T + "indonesia_sample_sensitivity.json"))
+MS = json.load(open(T + "m1_simple_change_results.json"))
+BM = json.load(open(T + "bps_microdata_results.json"))["file2023"]
+GA = pd.read_csv(T + "goto_ondemand_annual.csv", index_col=0)
 H = k["h1_growth"]; F = H["foreign"]; I = H["Indonesian and regional"]; O = k["ols"]; C = k["checks"]
 claims = [
  ("K14-01", "Platform-years in the regression panel", 213, len(P), 0),
@@ -73,6 +82,7 @@ claims = [
  ("K14-59", "Mean ecosystem ratio, foreign, capped (about 9)", 9, P[P.grp == "FOR"].ecosystem_ratio.clip(*P.ecosystem_ratio.quantile([0.05, 0.95])).mean(), 0.5),
  ("K14-60", "Take rate at the typical Indonesian and regional ratio of 35 (%)", 2.8, 100 / (1 + 34.66), 0.05),
  ("K14-61", "Revenue rise from +1 point of take rate at ratio 34.66, constant volume (%)", 36, 100 * ((1 / 35.66 + 0.01) / (1 / 35.66) - 1), 0.5),
+ ("K14-124", "Take rate at the typical foreign ratio of 5.5 (%)", 15, 100 / (1 + 5.5), 0.5),
  ("K14-62", "Revenue rise from +1 point of take rate at ratio 5.5, constant volume (%)", 6.5, 100 * ((1 / 6.5 + 0.01) / (1 / 6.5) - 1), 0.05),
  ("K14-63", "On-demand wedge for given assets, OLS (1): change (%)", -61, 100 * (np.exp(O[0]["coef"]["type_on_demand"]["b"]) - 1), 0.5),
  ("K14-64", "OLS (4) ecosystem ratio: OnDemand", -16.6, O[3]["coef"]["type_on_demand"]["b"], 0.05),
@@ -96,6 +106,72 @@ claims = [
  ("K14-81", "Count-only reading, no exits: sales per business (%)", 20, h2["scenarios"]["no_exits"]["count_only_sales_per_business_growth_pct"], 0.5),
  ("K14-83", "Without the six platforms with an ambiguous main market: ecosystem-ratio coefficient", 17.0, C["excluding_ambiguous_main_market"]["E_w"]["b"], 0.05),
  ("K14-84", "Without the six platforms with an ambiguous main market: wild-bootstrap p", 0.024, C["excluding_ambiguous_main_market"]["E_w"]["p_wild"], 0.005),
+# ---- regulatory events as a control (her item 4), added 26 Oct: Indonesia x from 2023, and the sample before the 2023 rules ----
+ ("K14-85", "With Indonesia from 2023: IndonesiaRegion coefficient, ecosystem ratio", 18.75, C["with_indonesia_from_2023"]["E_w"]["b"], 0.05),
+ ("K14-86", "With Indonesia from 2023: wild-bootstrap p", 0.003, C["with_indonesia_from_2023"]["E_w"]["p_wild"], 0.005),
+ ("K14-87", "With Indonesia from 2023: the term's own coefficient", -3.26, C["with_indonesia_from_2023"]["E_w"]["event_b"], 0.05),
+ ("K14-88", "With Indonesia from 2023: the term's own p", 0.25, C["with_indonesia_from_2023"]["E_w"]["event_p"], 0.005),
+ ("K14-89", "Years up to 2022: IndonesiaRegion coefficient, ecosystem ratio", 16.84, C["years_up_to_2022"]["E_w"]["b"], 0.05),
+ ("K14-90", "Years up to 2022: wild-bootstrap p", 0.008, C["years_up_to_2022"]["E_w"]["p_wild"], 0.005),
+ ("K14-91", "Years up to 2022: observations", 124, C["years_up_to_2022"]["E_w"]["n"], 0),
+ ("K14-92", "Years up to 2022: Indonesian and regional platform-years", 10, C["years_up_to_2022"]["E_w"]["idn_platform_years"], 0),
+# ---- the take rate's share of a revenue move, in simple percentage change (her rule), added 26 Oct; the log version stays in ledger v5 (V01 to V03) ----
+ ("K14-93", "Take rate's share of a revenue move, simple change, Tokopedia, Blibli, Bukalapak (%)", 70, 100 * W["IDN_main"]["median_take_rate_share_of_R_move_simple_change"], 1.5),
+ ("K14-94", "Take rate's share of a revenue move, simple change, eight foreign platforms (%)", 30, 100 * W["EXT_clean"]["median_take_rate_share_of_R_move_simple_change"], 0.5),
+ ("K14-95", "Commerce share of a wedge move, simple change, Tokopedia, Blibli, Bukalapak (%)", 95, 100 * (1 - W["IDN_main"]["median_take_rate_share_of_W_move_simple_change"]), 0.5),
+ ("K14-96", "Commerce share of a wedge move, simple change, eight foreign platforms (%)", 95, 100 * (1 - W["EXT_clean"]["median_take_rate_share_of_W_move_simple_change"]), 0.5),
+ ("K14-97", "Take rate's share of a wedge move, simple change, Indonesia (%)", 5, 100 * W["IDN_main"]["median_take_rate_share_of_W_move_simple_change"], 0.5),
+ ("K14-98", "Take rate's share of a wedge move, simple change, foreign (%)", 5, 100 * W["EXT_clean"]["median_take_rate_share_of_W_move_simple_change"], 0.5),
+ ("K14-99", "Pairs of Tokopedia, Blibli and Bukalapak", 8, W["IDN_main"]["comparisons"], 0),
+ ("K14-100", "Pairs of the eight foreign platforms", 29, W["EXT_clean"]["comparisons"], 0),
+# ---- numbers in Chapter 5 that had a source file but no ledger row (26 Oct) ----
+ ("K14-101", "Indonesia's GDP in 2023, US$ billion", 1371, FY["GDP_usd_bn"], 1),
+ ("K14-102", "BPS online sales value 2023, US$ billion", 72, BR["marketplace"]["total_usd_bn_2023"], 0.5),
+ ("K14-103", "Extra sellers, sum over the groups by owner sex (thousand)", 450, sum(v.get("beyond_normal_k", 0) for v in NP["profile"]["owner sex"].values()), 5),
+ ("K14-104", "Part-year sellers who began by 2021, survey for 2022 (thousand)", 470, RT["same_start_year_groups"]["started by 2021"]["2022"]["part_year_k"], 3),
+ ("K14-105", "Part-year sellers who began by 2021, survey for 2023 (thousand)", 320, RT["same_start_year_groups"]["started by 2021"]["2023"]["part_year_k"], 3),
+ ("K14-106", "Online sellers using chat or social media, 2023 (%)", 96, BD["chat_or_social_sellers_2023"], 0.5),
+ ("K14-107", "Share of the 2022 count without complete financial statements (%)", 79, NP["profile"]["keeps financial statements"]["no"]["share_of_2022_count_pct"], 0.5),
+ ("K14-108", "Median annual sales of unregistered firms using social media, US$ (at the 2023 average rate)", 4000, WB["W3_median_annual_sales_Rp_social_media"] / FX23, 150),
+ ("K14-109", "Unregistered firms using social media that keep no written records (%)", 70, 100 - WB["W1_records_social_media"], 0.5),
+ ("K14-110", "Unregistered firms using social media (%)", 27, WB["share_social_media_weighted"], 0.5),
+# ---- exact randomization test of the slope gap (few treated clusters), added 26 Oct ----
+ ("K14-111", "Slope gap, all platforms (foreign minus Indonesian and regional)", 0.59, RZ["A_all_platforms"]["gap"], 0.005),
+ ("K14-112", "Slope gap, all platforms: exact one-sided p", 0.003, RZ["A_all_platforms"]["p_exact_one_sided"], 0.0005),
+ ("K14-113", "Slope gap, all platforms: labellings of 5 of 31 platforms", 169911, RZ["A_all_platforms"]["labellings"], 0),
+ ("K14-114", "Platforms with a pair of consecutive years", 31, RZ["A_all_platforms"]["platforms"], 0),
+ ("K14-115", "Marketplaces only: Indonesian slope", 0.27, RZ["B_marketplaces_only"]["indonesian_slope"], 0.005),
+ ("K14-116", "Marketplaces only: foreign slope", 1.11, RZ["B_marketplaces_only"]["foreign_slope"], 0.005),
+ ("K14-117", "Marketplaces only: slope gap", 0.84, RZ["B_marketplaces_only"]["gap"], 0.005),
+ ("K14-118", "Marketplaces only: exact one-sided p", 0.030, RZ["B_marketplaces_only"]["p_exact_one_sided"], 0.001),
+ ("K14-119", "Marketplaces only: labellings of 3 of 16 platforms", 560, RZ["B_marketplaces_only"]["labellings"], 0),
+ ("K14-120", "Without Blibli: Indonesian slope", 0.91, RZ["C_without_Blibli"]["indonesian_slope"], 0.005),
+ ("K14-121", "Without Blibli: slope gap", 0.08, RZ["C_without_Blibli"]["gap"], 0.005),
+ ("K14-122", "Without Blibli: exact one-sided p", 0.384, RZ["C_without_Blibli"]["p_exact_one_sided"], 0.001),
+ ("K14-123", "Without Blibli: labellings of 4 of 30 platforms", 27405, RZ["C_without_Blibli"]["labellings"], 0),
+# ---- Table 5.5 on wider Indonesian samples (Table C10), added 27 Oct ----
+ ("K14-125", "Table 5.5 sample: Age coefficient on the ecosystem ratio, column (1)", -21.32, SS["V0"]["fits"]["EcoRatio_1"]["age_b"], 0.01),
+ ("K14-126", "Plus Shopee Indonesia at Sea's take rate: Age coefficient, column (1)", 2.2, SS["V1"]["fits"]["EcoRatio_1"]["age_b"], 0.05),
+ ("K14-127", "Plus Shopee Indonesia: Age coefficient with controls, column (2)", -5.97, SS["V1"]["fits"]["EcoRatio_2"]["age_b"], 0.01),
+ ("K14-128", "Her 24 observations: Age coefficient, column (1)", -0.26, SS["V3"]["fits"]["EcoRatio_1"]["age_b"], 0.01),
+ ("K14-129", "Her 24 observations: Age coefficient with controls, column (2)", -8.81, SS["V3"]["fits"]["EcoRatio_2"]["age_b"], 0.01),
+ ("K14-130", "Her 24 observations: clustered p with controls", 0.164, SS["V3"]["fits"]["EcoRatio_2"]["age_p_clustered"], 0.001),
+ ("K14-131", "Her 24 observations: exact wild-bootstrap p with controls", 0.20, SS["V3"]["fits"]["EcoRatio_2"]["age_p_wild_exact"], 0.005),
+ ("K14-132", "Observations, plus Shopee Indonesia", 20, SS["V1"]["n"], 0),
+ ("K14-133", "Observations, plus the GoTo financial technology segment", 22, SS["V2"]["n"], 0),
+ ("K14-134", "Observations, her sample", 24, SS["V3"]["n"], 0),
+ ("K14-135", "BPS bracket line Rp300 million at the 2022 average rate (US$ thousand)", 20, 300e6 / float(P[(P.currency == "IDR") & (P.year == 2022)].fx.iloc[0]) / 1000, 0.3),
+ ("K14-136", "Marketplace tax exemption Rp500 million at the 2022 average rate (US$ thousand)", 34, 500e6 / float(P[(P.currency == "IDR") & (P.year == 2022)].fx.iloc[0]) / 1000, 0.5),
+ ("K14-137", "Marketplace value held by sellers above the bracket line, low scenario (%)", 77, BM["E8_low"], 0.5),
+ ("K14-138", "Marketplace value held by sellers above the bracket line, high scenario (%)", 94, BM["E8_high"], 0.5),
+ ("K14-139", "GoTo on-demand net take rate, 2025 less 2023 (points)", 8.0, 100 * (GA.net[2025] / GA.gtv[2025] - GA.net[2023] / GA.gtv[2023]), 0.05),
+ ("K14-140", "GoTo on-demand incentives as a share of transaction value, 2023 less 2025 (points)", 7.3, 100 * (GA.incentives[2023] / GA.gtv[2023] - GA.incentives[2025] / GA.gtv[2025]), 0.05),
+ ("K14-141", "GoTo on-demand gross revenue per unit of transaction value, 2025 less 2023 (points)", 0.7, 100 * (GA.gross[2025] / GA.gtv[2025] - GA.gross[2023] / GA.gtv[2023]), 0.05),
+ ("K14-142", "Market value on transaction value, simple changes, main sample", 0.48, MS["main"]["b1_volume"], 0.005),
+ ("K14-143", "Market value on the take rate, simple changes, main sample", 0.45, MS["main"]["b2_take_rate"], 0.005),
+ ("K14-144", "Gap between the two, simple changes, main sample", 0.03, MS["main"]["b1_minus_b2"], 0.005),
+ ("K14-145", "p-value of the gap, simple changes, main sample", 0.48, MS["main"]["p_one_sided_b1_gt_b2"], 0.005),
+ ("K14-146", "p-value of the gap, simple changes, second run", 0.22, MS["robust_with_segments"]["p_one_sided_b1_gt_b2"], 0.005),
  ("K14-82", "Count-only reading, 5% exits: sales per business (%)", 25, h2["scenarios"]["reference"]["count_only_sales_per_business_growth_pct"], 0.5),
 ]
 L = pd.DataFrame([dict(id=c, claim=t, stated=st, recomputed=round(float(v), 6), status="PASS" if abs(float(v) - st) <= tol else "CHECK") for c, t, st, v, tol in claims])

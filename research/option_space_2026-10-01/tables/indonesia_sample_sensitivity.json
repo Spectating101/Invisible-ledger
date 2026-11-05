@@ -1,0 +1,198 @@
+{
+ "V0": {
+  "label": "The thesis sample: four platforms, Indonesia-only series (Table 5.5)",
+  "n": 13,
+  "platforms": 4,
+  "fits": {
+   "EcoRatio_1": {
+    "n": 13,
+    "clusters": 4,
+    "age_b": -21.320443937301324,
+    "age_se": 9.048238067319168,
+    "age_p_clustered": 0.09973313167311997,
+    "age_p_wild_exact": 0.07716049382716049
+   },
+   "EcoRatio_2": {
+    "n": 13,
+    "clusters": 4,
+    "age_b": -28.615479448152595,
+    "age_se": 4.2329588689424,
+    "age_p_clustered": 0.006613084252580266,
+    "age_p_wild_exact": 0.05401234567901234
+   },
+   "TakeRate_1": {
+    "n": 13,
+    "clusters": 4,
+    "age_b": 0.023896673617229785,
+    "age_se": 0.015544717476211606,
+    "age_p_clustered": 0.2218222057680765,
+    "age_p_wild_exact": 0.19907407407407407
+   },
+   "lnWedge_1": {
+    "n": 13,
+    "clusters": 4,
+    "age_b": 0.1208576097596134,
+    "age_se": 0.18956922355374392,
+    "age_p_clustered": 0.5691000402642974,
+    "age_p_wild_exact": 0.5617283950617284
+   }
+  }
+ },
+ "V1": {
+  "label": "Plus Shopee's Indonesian business at Sea's own take rate",
+  "n": 20,
+  "platforms": 5,
+  "fits": {
+   "EcoRatio_1": {
+    "n": 20,
+    "clusters": 5,
+    "age_b": 2.198049456092391,
+    "age_se": 3.3491013507826475,
+    "age_p_clustered": 0.5474615611069776,
+    "age_p_wild_exact": 0.8251028806584362
+   },
+   "EcoRatio_2": {
+    "n": 20,
+    "clusters": 5,
+    "age_b": -5.973712904095869,
+    "age_se": 5.107443426625085,
+    "age_p_clustered": 0.3070968597124088,
+    "age_p_wild_exact": 0.3721707818930041
+   },
+   "TakeRate_1": {
+    "n": 20,
+    "clusters": 5,
+    "age_b": -0.0004896173920510716,
+    "age_se": 0.006334429893961779,
+    "age_p_clustered": 0.9421010724766558,
+    "age_p_wild_exact": 0.959619341563786
+   },
+   "lnWedge_1": {
+    "n": 20,
+    "clusters": 5,
+    "age_b": -0.10413045324834358,
+    "age_se": 0.05113201403991241,
+    "age_p_clustered": 0.11138573004941216,
+    "age_p_wild_exact": 0.23070987654320987
+   }
+  }
+ },
+ "V1b": {
+  "label": "Plus Shopee's Indonesian business at an assumed 10 percent take rate",
+  "n": 20,
+  "platforms": 5,
+  "fits": {
+   "EcoRatio_1": {
+    "n": 20,
+    "clusters": 5,
+    "age_b": 2.7656826715500293,
+    "age_se": 3.521315353297066,
+    "age_p_clustered": 0.4761240852394027,
+    "age_p_wild_exact": 0.8335905349794238
+   },
+   "EcoRatio_2": {
+    "n": 20,
+    "clusters": 5,
+    "age_b": -5.254511918762653,
+    "age_se": 5.425741025953218,
+    "age_p_clustered": 0.3876645510142288,
+    "age_p_wild_exact": 0.41435185185185186
+   },
+   "TakeRate_1": {
+    "n": 20,
+    "clusters": 5,
+    "age_b": -0.0033333249095751174,
+    "age_se": 0.00699892718987468,
+    "age_p_clustered": 0.6587352992678741,
+    "age_p_wild_exact": 0.6754115226337448
+   },
+   "lnWedge_1": {
+    "n": 20,
+    "clusters": 5,
+    "age_b": -0.1010624632586001,
+    "age_se": 0.051018294618710144,
+    "age_p_clustered": 0.1186784602459261,
+    "age_p_wild_exact": 0.23122427983539096
+   }
+  }
+ },
+ "V2": {
+  "label": "V1 plus the GoTo financial technology segment, 2024-25",
+  "n": 22,
+  "platforms": 6,
+  "fits": {
+   "EcoRatio_1": {
+    "n": 22,
+    "clusters": 6,
+    "age_b": 0.5004767284046432,
+    "age_se": 5.09001461096089,
+    "age_p_clustered": 0.9254941954884637,
+    "age_p_wild_exact": 0.9470593278463649
+   },
+   "EcoRatio_2": {
+    "n": 22,
+    "clusters": 6,
+    "age_b": -9.026866355805254,
+    "age_se": 5.399194436371739,
+    "age_p_clustered": 0.1554075604348047,
+    "age_p_wild_exact": 0.1787980109739369
+   },
+   "TakeRate_1": {
+    "n": 22,
+    "clusters": 6,
+    "age_b": 0.0005139563890878278,
+    "age_se": 0.0066934509972801015,
+    "age_p_clustered": 0.941772473418034,
+    "age_p_wild_exact": 0.9627486282578875
+   },
+   "lnWedge_1": {
+    "n": 22,
+    "clusters": 6,
+    "age_b": -0.12725833190005587,
+    "age_se": 0.060819586516753885,
+    "age_p_clustered": 0.09062435165744534,
+    "age_p_wild_exact": 0.14660493827160495
+   }
+  }
+ },
+ "V3": {
+  "label": "V2 plus GoTo on-demand 2022-23, including Vietnam (the 24 observations of Prof. Kong's table)",
+  "n": 24,
+  "platforms": 6,
+  "fits": {
+   "EcoRatio_1": {
+    "n": 24,
+    "clusters": 6,
+    "age_b": -0.2633642537553457,
+    "age_se": 5.310200327091596,
+    "age_p_clustered": 0.9623646293058873,
+    "age_p_wild_exact": 0.9635631001371742
+   },
+   "EcoRatio_2": {
+    "n": 24,
+    "clusters": 6,
+    "age_b": -8.812328025294939,
+    "age_se": 5.405905094688759,
+    "age_p_clustered": 0.16400276926353966,
+    "age_p_wild_exact": 0.20006001371742113
+   },
+   "TakeRate_1": {
+    "n": 24,
+    "clusters": 6,
+    "age_b": 0.0013565365022369519,
+    "age_se": 0.006832282640135132,
+    "age_p_clustered": 0.8504369894333484,
+    "age_p_wild_exact": 0.9241255144032922
+   },
+   "lnWedge_1": {
+    "n": 24,
+    "clusters": 6,
+    "age_b": -0.13981459012655953,
+    "age_se": 0.05922443649928958,
+    "age_p_clustered": 0.06469010233373935,
+    "age_p_wild_exact": 0.1368312757201646
+   }
+  }
+ },
+ "selfcheck_V0_vs_table_5_5_age_wild_p_max_abs_diff": 0.0
+}

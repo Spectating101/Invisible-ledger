@@ -83,10 +83,10 @@ items = [("Household spending", grid["Official household spending (nominal)"], G
          ("Momentum Works marketplace estimate", grid["Momentum Works Indonesia GMV"], BLUE, "Buying through platforms"),
          ("Bukalapak transaction value", wot.loc["Bukalapak Group", "g_tv_pct"], BLUE, "Buying through platforms"),
          ("Blibli third-party retail transaction value", wot.loc["Blibli 3P Retail", "g_tv_pct"], BLUE, "Buying through platforms"),
-         ("Tokopedia revenue", wot.loc["Tokopedia e-commerce segment", "g_revenue_pct"], ORANGE, "Figures that described a boom"),
-         ("BPS e-commerce value", grid["BPS e-commerce"], ORANGE, "Figures that described a boom"),
-         ("BPS online sellers (count)", sellers, ORANGE, "Figures that described a boom")]
-order = [i for i in items if i[3] == "Figures that described a boom"] + [items[0]] + sorted([i for i in items if i[3] == "Buying through platforms"], key=lambda t: -t[1])
+         ("Tokopedia revenue", wot.loc["Tokopedia e-commerce segment", "g_revenue_pct"], ORANGE, "Statistics that described a boom"),
+         ("BPS e-commerce value", grid["BPS e-commerce"], ORANGE, "Statistics that described a boom"),
+         ("BPS online sellers (count)", sellers, ORANGE, "Statistics that described a boom")]
+order = [i for i in items if i[3] == "Statistics that described a boom"] + [items[0]] + sorted([i for i in items if i[3] == "Buying through platforms"], key=lambda t: -t[1])
 order = sorted(order[:3], key=lambda t: -t[1]) + order[3:]
 fig, ax = plt.subplots(figsize=(7.2, 3.9))
 ys = np.arange(len(order))[::-1]
@@ -95,7 +95,7 @@ for y, o in zip(ys, order): ax.text(o[1] + (1.0 if o[1] >= 0 else -1.0), y, f"{o
 ax.axvline(0, color=INK2, lw=0.9, zorder=4); ax.set_yticks(ys); ax.set_yticklabels([o[0] for o in order]); ax.tick_params(axis="y", length=0)
 ax.set_xlim(-24, 62); ax.set_xlabel("Growth in 2023 (percent); each measure in its own unit"); ax.grid(axis="y", visible=False)
 from matplotlib.patches import Patch
-ax.legend(handles=[Patch(color=ORANGE, label="Figures that described a boom"), Patch(color=GREY, label="Reference"), Patch(color=BLUE, label="Buying through platforms")],
+ax.legend(handles=[Patch(color=ORANGE, label="Statistics that described a boom"), Patch(color=GREY, label="Reference"), Patch(color=BLUE, label="Buying through platforms")],
           loc="lower right", frameon=False, fontsize=9.5)
 fig.tight_layout(); save(fig, "fig5_3_growth_2023.png")
 
@@ -120,16 +120,18 @@ fig.tight_layout(); save(fig, "fig5_4_extra_sellers.png")
 d = json.load(open(T / "bps_descriptives.json"))
 yrs_m = [2020, 2022, 2023, 2024]; mk = [d["marketplace_share"]["2020"], d["marketplace_share"]["2022"], d["marketplace_share"]["2023"], d["marketplace_share"]["2024_published"]]
 yrs_b = [2020, 2022, 2023]; bk = [d["books_share"]["2020"], d["books_share"]["2022"], d["books_share"]["2023"]]
-fig, ax = plt.subplots(figsize=(6.2, 2.9))
-ax.plot(yrs_m, mk, color=BLUE, lw=2, marker="o", ms=7, mec="white", mew=1.5, zorder=3, label="Sellers who use a marketplace")
-ax.plot(yrs_b, bk, color=ORANGE, lw=2, marker="o", ms=7, mec="white", mew=1.5, zorder=3, label="Sellers who keep complete financial statements")
+fig, ax = plt.subplots(figsize=(6.2, 3.1))
+# the files describe activity in 2020, 2022 and 2023 (rounds of 2021, 2023 and 2024), none describes 2021, so the step from 2020 to 2022 is dashed and the 2021 tick says so
+for xs, ys, col, lab in ((yrs_m, mk, BLUE, "Sellers who use a marketplace"), (yrs_b, bk, ORANGE, "Sellers who keep complete financial statements")):
+    ax.plot(xs[:2], ys[:2], color=col, lw=2, ls="--", marker="o", ms=7, mec="white", mew=1.5, zorder=2)
+    ax.plot(xs[1:], ys[1:], color=col, lw=2, marker="o", ms=7, mec="white", mew=1.5, zorder=3, label=lab)
 for x, v in zip(yrs_m, mk):
     up = x == 2023
     ax.text(x, v + (0.8 if up else -0.8), f"{v:.1f}", ha="center", va="bottom" if up else "top", color=INK, fontsize=9.5)
 for x, v in zip(yrs_b, bk):
     down = x == 2023
     ax.text(x, v + (-0.8 if down else 0.8), f"{v:.1f}", ha="center", va="top" if down else "bottom", color=INK, fontsize=9.5)
-ax.set_xticks(yrs_m); ax.set_ylim(10, 28); ax.set_ylabel("Percent of online sellers"); ax.legend(loc="upper right", frameon=False, fontsize=9.5)
+ax.set_xticks([2020, 2021, 2022, 2023, 2024]); ax.set_xticklabels(["2020", "2021\n(no data)", "2022", "2023", "2024"]); ax.set_ylim(10, 28); ax.set_ylabel("Percent of online sellers"); ax.legend(loc="upper right", frameon=False, fontsize=9.5)
 ax.grid(axis="x", visible=False)
 fig.tight_layout(); save(fig, "fig5_5_marketplace_and_records.png")
 print("ok")

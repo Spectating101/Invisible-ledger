@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 # The YZU Word file with the differences against an earlier version as real Word tracked changes.
-# Run: bash papers/thesis_2026-10/reading/build_tracked_changes.sh [BASE_COMMIT] [AUTHOR_LABEL]
+# Run: bash papers/thesis_2026-10/reading/build_tracked_changes.sh [BASE_COMMIT] [AUTHOR_LABEL] [OUTPUT_FILE]
 # Builds the BASE version (default a1f1af2: the 24 Oct thesis with Prof. Kong's Chapter 1 edits) from its own commit in a temporary git worktree, then compares
 # the current thesis_YZU_layout_<today>.docx against it with LibreOffice (compare_docx.py). Build the current YZU file first (build_yzu_docx.sh).
-# Writes reading/thesis_YZU_TRACKED_CHANGES_24Oct_to_25Oct.docx. Stops, and writes nothing, if the base build is missing or the comparison finds no change.
+# Writes reading/thesis_YZU_TRACKED_CHANGES_24Oct_to_27Oct.docx (or the third argument). Stops, and writes nothing, if the base build is missing or the comparison finds no change.
 set -euo pipefail
 cd "$(dirname "$0")"
-BASE="${1:-a1f1af2}"; AUTHOR="${2:-Changes 24 to 25 Oct}"; D=$(date +%Y-%m-%d)
-OUT=thesis_YZU_TRACKED_CHANGES_24Oct_to_25Oct.docx
+BASE="${1:-a1f1af2}"; AUTHOR="${2:-Changes 24 to 26 Oct}"; D=$(date +%Y-%m-%d)
+OUT="${3:-thesis_YZU_TRACKED_CHANGES_24Oct_to_27Oct.docx}"
 [ -f "thesis_YZU_layout_$D.docx" ] || { echo "build thesis_YZU_layout_$D.docx first (build_yzu_docx.sh)"; exit 1; }
 T=$(mktemp -d); W="$T/wt"
 trap 'git worktree remove --force "$W" >/dev/null 2>&1 || true; git worktree prune; rm -rf "$T"' EXIT

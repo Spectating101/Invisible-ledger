@@ -1,0 +1,29 @@
+[
+ {
+  "spec": "and platform type (first controls)",
+  "platforms": 31,
+  "idn": 5,
+  "gap_times": 2.0397286750442496,
+  "ln_gap": 0.7128167965812282,
+  "hc3_se": 0.4677528566670812,
+  "p_permutation": 0.1048
+ },
+ {
+  "spec": "same platforms, with ROA and DebtRatio",
+  "platforms": 29,
+  "idn": 5,
+  "gap_times": 1.9668990798766903,
+  "ln_gap": 0.6764582314697927,
+  "hc3_se": 0.4558566844364122,
+  "p_permutation": 0.1067
+ },
+ {
+  "spec": "and return on assets and debt",
+  "platforms": 29,
+  "idn": 5,
+  "gap_times": 1.5941642001709597,
+  "ln_gap": 0.4663495864623117,
+  "hc3_se": 0.4326710033664884,
+  "p_permutation": 0.2103
+ }
+]

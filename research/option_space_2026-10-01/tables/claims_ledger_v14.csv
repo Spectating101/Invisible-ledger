@@ -60,6 +60,7 @@ K14-58,Correlation of the wedge and transaction value in levels,0.9994,0.999448,
 K14-59,"Mean ecosystem ratio, foreign, capped (about 9)",9.0,8.838027,PASS
 K14-60,Take rate at the typical Indonesian and regional ratio of 35 (%),2.8,2.804262,PASS
 K14-61,"Revenue rise from +1 point of take rate at ratio 34.66, constant volume (%)",36.0,35.66,PASS
+K14-124,Take rate at the typical foreign ratio of 5.5 (%),15.0,15.384615,PASS
 K14-62,"Revenue rise from +1 point of take rate at ratio 5.5, constant volume (%)",6.5,6.5,PASS
 K14-63,"On-demand wedge for given assets, OLS (1): change (%)",-61.0,-61.314818,PASS
 K14-64,OLS (4) ecosystem ratio: OnDemand,-16.6,-16.596976,PASS
@@ -82,4 +83,65 @@ K14-80,"Coverage reading, 5% exits: sales per business, high (%)",17.0,17.495495
 K14-81,"Count-only reading, no exits: sales per business (%)",20.0,19.963263,PASS
 K14-83,Without the six platforms with an ambiguous main market: ecosystem-ratio coefficient,17.0,16.974,PASS
 K14-84,Without the six platforms with an ambiguous main market: wild-bootstrap p,0.024,0.024,PASS
+K14-85,"With Indonesia from 2023: IndonesiaRegion coefficient, ecosystem ratio",18.75,18.75,PASS
+K14-86,With Indonesia from 2023: wild-bootstrap p,0.003,0.003,PASS
+K14-87,With Indonesia from 2023: the term's own coefficient,-3.26,-3.255,PASS
+K14-88,With Indonesia from 2023: the term's own p,0.25,0.248,PASS
+K14-89,"Years up to 2022: IndonesiaRegion coefficient, ecosystem ratio",16.84,16.844,PASS
+K14-90,Years up to 2022: wild-bootstrap p,0.008,0.008,PASS
+K14-91,Years up to 2022: observations,124.0,124.0,PASS
+K14-92,Years up to 2022: Indonesian and regional platform-years,10.0,10.0,PASS
+K14-93,"Take rate's share of a revenue move, simple change, Tokopedia, Blibli, Bukalapak (%)",70.0,71.1676,PASS
+K14-94,"Take rate's share of a revenue move, simple change, eight foreign platforms (%)",30.0,30.434168,PASS
+K14-95,"Commerce share of a wedge move, simple change, Tokopedia, Blibli, Bukalapak (%)",95.0,95.40521,PASS
+K14-96,"Commerce share of a wedge move, simple change, eight foreign platforms (%)",95.0,95.188698,PASS
+K14-97,"Take rate's share of a wedge move, simple change, Indonesia (%)",5.0,4.59479,PASS
+K14-98,"Take rate's share of a wedge move, simple change, foreign (%)",5.0,4.811302,PASS
+K14-99,"Pairs of Tokopedia, Blibli and Bukalapak",8.0,8.0,PASS
+K14-100,Pairs of the eight foreign platforms,29.0,29.0,PASS
+K14-101,"Indonesia's GDP in 2023, US$ billion",1371.0,1371.166926,PASS
+K14-102,"BPS online sales value 2023, US$ billion",72.0,72.250356,PASS
+K14-103,"Extra sellers, sum over the groups by owner sex (thousand)",450.0,449.6,PASS
+K14-104,"Part-year sellers who began by 2021, survey for 2022 (thousand)",470.0,472.047269,PASS
+K14-105,"Part-year sellers who began by 2021, survey for 2023 (thousand)",320.0,318.070369,PASS
+K14-106,"Online sellers using chat or social media, 2023 (%)",96.0,96.193631,PASS
+K14-107,Share of the 2022 count without complete financial statements (%),79.0,79.3,PASS
+K14-108,"Median annual sales of unregistered firms using social media, US$ (at the 2023 average rate)",4000.0,3937.812836,PASS
+K14-109,Unregistered firms using social media that keep no written records (%),70.0,70.092714,PASS
+K14-110,Unregistered firms using social media (%),27.0,27.257892,PASS
+K14-111,"Slope gap, all platforms (foreign minus Indonesian and regional)",0.59,0.586996,PASS
+K14-112,"Slope gap, all platforms: exact one-sided p",0.003,0.002896,PASS
+K14-113,"Slope gap, all platforms: labellings of 5 of 31 platforms",169911.0,169911.0,PASS
+K14-114,Platforms with a pair of consecutive years,31.0,31.0,PASS
+K14-115,Marketplaces only: Indonesian slope,0.27,0.267606,PASS
+K14-116,Marketplaces only: foreign slope,1.11,1.111512,PASS
+K14-117,Marketplaces only: slope gap,0.84,0.843906,PASS
+K14-118,Marketplaces only: exact one-sided p,0.03,0.030357,PASS
+K14-119,Marketplaces only: labellings of 3 of 16 platforms,560.0,560.0,PASS
+K14-120,Without Blibli: Indonesian slope,0.91,0.906199,PASS
+K14-121,Without Blibli: slope gap,0.08,0.079568,PASS
+K14-122,Without Blibli: exact one-sided p,0.384,0.383653,PASS
+K14-123,Without Blibli: labellings of 4 of 30 platforms,27405.0,27405.0,PASS
+K14-125,"Table 5.5 sample: Age coefficient on the ecosystem ratio, column (1)",-21.32,-21.320444,PASS
+K14-126,"Plus Shopee Indonesia at Sea's take rate: Age coefficient, column (1)",2.2,2.198049,PASS
+K14-127,"Plus Shopee Indonesia: Age coefficient with controls, column (2)",-5.97,-5.973713,PASS
+K14-128,"Her 24 observations: Age coefficient, column (1)",-0.26,-0.263364,PASS
+K14-129,"Her 24 observations: Age coefficient with controls, column (2)",-8.81,-8.812328,PASS
+K14-130,Her 24 observations: clustered p with controls,0.164,0.164003,PASS
+K14-131,Her 24 observations: exact wild-bootstrap p with controls,0.2,0.20006,PASS
+K14-132,"Observations, plus Shopee Indonesia",20.0,20.0,PASS
+K14-133,"Observations, plus the GoTo financial technology segment",22.0,22.0,PASS
+K14-134,"Observations, her sample",24.0,24.0,PASS
+K14-135,BPS bracket line Rp300 million at the 2022 average rate (US$ thousand),20.0,20.202219,PASS
+K14-136,Marketplace tax exemption Rp500 million at the 2022 average rate (US$ thousand),34.0,33.670365,PASS
+K14-137,"Marketplace value held by sellers above the bracket line, low scenario (%)",77.0,77.36436,PASS
+K14-138,"Marketplace value held by sellers above the bracket line, high scenario (%)",94.0,93.77743,PASS
+K14-139,"GoTo on-demand net take rate, 2025 less 2023 (points)",8.0,7.959752,PASS
+K14-140,"GoTo on-demand incentives as a share of transaction value, 2023 less 2025 (points)",7.3,7.296815,PASS
+K14-141,"GoTo on-demand gross revenue per unit of transaction value, 2025 less 2023 (points)",0.7,0.662936,PASS
+K14-142,"Market value on transaction value, simple changes, main sample",0.48,0.477407,PASS
+K14-143,"Market value on the take rate, simple changes, main sample",0.45,0.446508,PASS
+K14-144,"Gap between the two, simple changes, main sample",0.03,0.030898,PASS
+K14-145,"p-value of the gap, simple changes, main sample",0.48,0.484621,PASS
+K14-146,"p-value of the gap, simple changes, second run",0.22,0.222466,PASS
 K14-82,"Count-only reading, 5% exits: sales per business (%)",25.0,25.408259,PASS

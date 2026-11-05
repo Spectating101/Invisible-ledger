@@ -1,0 +1,42 @@
+Year,IDR per USD,GDPGrowth,Inflation,HHConsumption,Unemployment,CCI,lnOnlineBiz,lnEcomValue,lnEcomGMV
+2018,14232.88,5.2,3.1,,,,,,
+2019,14150.28,5.02,2.7,5.04,5.28,126.4,,,3.04452243772342
+2020,14593.09,-2.07,1.68,-2.63,7.07,96.5,0.859264403428194,,3.46573590279973
+2021,14307.82,3.69,1.87,2.01,6.49,118.3,1.05431202977153,5.99396142730657,3.97029191355212
+2022,14845.71,5.31,5.51,4.94,5.86,119.9,1.09723767765648,6.16604790780681,4.07753744390572
+2023,15236.99,5.05,2.61,4.82,5.32,123.8,1.33939927515491,6.11754638557906,4.12713438504509
+2024,15852.07,5.03,1.57,4.94,4.91,127.7,1.48160454092422,6.18826412308259,4.17438726989564
+2025,16474.15,5.11,2.92,4.98,4.85,123.5,,,4.26267987704132
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+Sources,,,,,,,,,
+Variable,"Source links (2019 unemployment 5.28% and CCI 126.4 as first released, not verified from a primary page)",,,,,,,,
+IDR per USD,https://fred.stlouisfed.org/data/CCUSMA02IDA618N,,,,,,,,
+GDPGrowth,https://www.indonesia-investments.com/finance/macroeconomic-indicators/item16,,,,,,,,
+,https://tradingeconomics.com/indonesia/gdp-growth-annual/news/572817,,,,,,,,
+Inflation,https://www.indonesia-investments.com/finance/macroeconomic-indicators/item16,,,,,,,,
+,https://www.bps.go.id/en/pressrelease/2026/01/05/2527/,,,,,,,,
+HHConsumption,https://www.indonesia-investments.com/finance/macroeconomic-indicators/gross-domestic-product-of-indonesia/household-consumption/item9849,,,,,,,,
+,https://databoks.katadata.co.id/en/economics-macro/statistics/698b44aa55a25/indonesias-household-consumption-increased-by-511-in-q4-2025,,,,,,,,
+Unemployment,https://ekonomi.bisnis.com/read/20211105/12/1462450/angka-pengangguran-turun-jadi-649-persen-pada-agustus-2021,,,,,,,,
+,https://ekonomi.bisnis.com/read/20221107/12/1595521/ekonomi-ri-tumbuh-572-persen-bps-tingkat-pengangguran-turun,,,,,,,,
+,https://nasional.kontan.co.id/news/bps-jumlah-pengangguran-turun-pada-agustus-2023,,,,,,,,
+,https://ekonomi.bisnis.com/read/20251105/12/1926326/tingkat-pengangguran-terbuka-tpt-naik-agustus-2025-sentuh-485,,,,,,,,
+CCI,https://ekonomi.bisnis.com/read/20210111/9/1341205/ekonomi-mulai-pulih-indeks-keyakinan-konsumen-dekati-level-optimis,,,,,,,,
+,https://ekonomi.bisnis.com/read/20220110/9/1487114/survei-bank-indonesia-optimisme-konsumen-tetap-kuat-pada-desember-2021,,,,,,,,
+,https://nasional.kontan.co.id/news/keyakinan-konsumen-meningkat-di-akhir-tahun-2022,,,,,,,,
+,https://nasional.kontan.co.id/news/indeks-keyakinan-konsumen-naik-tipis-menjadi-1238-pada-desember-2023,,,,,,,,
+,https://www.bi.go.id/id/publikasi/laporan/Documents/SK_Desember_2024.pdf,,,,,,,,
+,https://ekonomi.bisnis.com/read/20260109/9/1942976/survei-bi-keyakinan-konsumen-turun-pada-desember-2025-akhiri-tren-kenaikan,,,,,,,,
+lnOnlineBiz,https://www.bps.go.id/en/publication/2025/11/28/647323224ecc656c2933571b/e-commerce-statistics-2024,,,,,,,,
+,https://data.goodstats.id/statistic/jumlah-usaha-e-commerce-indonesia-tembus-4-juta-pada-2024-SJrOt,,,,,,,,
+lnEcomValue,https://ekonomi.bisnis.com/read/20220127/9/1494047/bi-catat-nilai-transaksi-e-commerce-tembus-rp401-triliun-pada-2021,,,,,,,,
+,https://www.kabarbursa.com/market-hari-ini/sepanjang-2023-transaksi-ecommerce-tembus-rp45375-triliun,,,,,,,,
+,https://www.kabarbursa.com/makro/nilai-transaksi-e-commerce-di-indonesia-hingga-akhir-2024-sekitar-rp487-triliun,,,,,,,,
+lnEcomGMV,https://en.dailysocial.id/post/Indonesia%27s-digital-economy-development-in-2020,,,,,,,,
+,https://databoks.katadata.co.id/en/economics-macro/statistics/99c3ff26ecfaec9/e-commerce-was-the-main-driver-of-indonesias-digital-economy-in-2021,,,,,,,,
+,https://www.thejakartapost.com/business/2022/11/09/indonesias-digital-economy-keeps-its-verve-study-shows,,,,,,,,
+,https://databoks.katadata.co.id/en/economics-macro/statistics/97e4bf1c00aaedb/e-commerce-indonesias-largest-contributor-to-the-digital-economy-in-2023,,,,,,,,
+,https://www.fortuneidn.com/tech/eko-wahyudi/nilai-ekonomi-digital-indonesia-terus-naik-kini-mencapai-us90-miliar,,,,,,,,
+,https://databoks.katadata.co.id/en/technology-telecommunications/statistics/6915a7a1a625a/e-commerce-to-contribute-72-of-indonesias-digital-economy-by-2025,,,,,,,,

@@ -4,8 +4,8 @@
  "platforms_foreign": 27,
  "log_change (as in the chapter)": {
   "median_idn": 0.2011112997330038,
-  "median_foreign": 0.0615229845641427,
-  "ratio": 3.26888074689109,
+  "median_foreign": 0.061522984564142735,
+  "ratio": 3.2688807468910883,
   "mannwhitney_p": 0.0038187271571587474,
   "permutation_p": 0.0184
  },
@@ -18,8 +18,8 @@
  },
  "symmetric_change": {
   "median_idn": 0.19926294045493181,
-  "median_foreign": 0.061503586133850686,
-  "ratio": 3.239858892476196,
+  "median_foreign": 0.06150358613385066,
+  "ratio": 3.2398588924761977,
   "mannwhitney_p": 0.0038187271571587474,
   "permutation_p": 0.0206
  },

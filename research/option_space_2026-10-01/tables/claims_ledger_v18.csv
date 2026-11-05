@@ -1,0 +1,50 @@
+id,claim,stated,recomputed,status
+K18-1,Lowest take rate across the eight combinations (text: 6.8 percent),0.068,0.068168,PASS
+K18-2,Highest take rate across the eight combinations (text: 8.2 percent),0.082,0.082149,PASS
+K18-3,Smallest wedge across the combinations (text: US$38.9 billion),38.9,38.936406,PASS
+K18-4,Largest wedge across the combinations (text: US$40.3 billion),40.3,40.283036,PASS
+K18-5,Sea 2023 marketplace revenue over e-commerce GMV (text: 10.1 percent),0.101,0.100637,PASS
+K18-6,Sea 2023 e-commerce revenue over GMV (text: 11.5 percent),0.115,0.11466,PASS
+K18-7,Grab Indonesia transaction value at the on-demand ratio (text: US$4.6 billion),4.6,4.571292,PASS
+K18-8,"Grab on-demand revenue over GMV, 2023 (20-F extract)",0.1323,0.132311,PASS
+K18-9,"Table 5.6 col (1), TakeRate: one-SD Age effect in points (text: 4.3; registered as G3)",0.043,0.042793,PASS
+K18-10,"Table 5.6 col (1), TakeRate: one-SD Age effect as a share of the mean (text: about three-quarters)",0.75,0.752748,PASS
+K18-11,"Table 5.6 col (1), EcoRatio: one-SD Age effect (text: 28 points lower)",-28.1,-28.107396,PASS
+K18-12,"Table 5.6 col (1), TakeRate: one-SD lnAssets effect in points (text: 2.8)",0.028,0.027529,PASS
+K18-13,Table 5.4 col (4) with ROA and DebtRatio: interaction (text: 0.528),-0.528,-0.527987,PASS
+K18-14,Table 5.4 col (4): p of the interaction is between 5 and 10 percent (text: significant at the 10% level only),1.0,1.0,PASS
+K18-15,"Table 5.4 col (4), same 172 pairs without ROA and DebtRatio: interaction (text: 0.545, 5% level)",-0.545,-0.545085,PASS
+K18-16,Table 5.4 col (4): pairs (text: 172),172.0,172.0,PASS
+K18-17,Table 5.5 col (1): lnAssets coefficient (text: 0.936),0.936,0.935683,PASS
+K18-18,Table 5.5 col (1): adjusted R2 (text: 0.849),0.849,0.848556,PASS
+K18-19,Table 5.5 col (4) IndonesiaRegion on EcoRatio (text: 12.403),12.403,12.402897,PASS
+K18-20,Table 5.5 col (5) IndonesiaRegion on EcoRatio (text: 10.701),10.701,10.700588,PASS
+K18-21,Table 5.5 col (6) IndonesiaRegion on EcoRatio (text: 13.901),13.901,13.901207,PASS
+K18-22,Table 5.5 cols (4)-(6): every wild-bootstrap p below 0.05 (text: stays significant in all three),1.0,1.0,PASS
+K18-23,"Table 5.5 cols (1)-(3): no IndonesiaRegion coefficient significant at 5 percent, robust or bootstrap (text)",1.0,1.0,PASS
+K18-24,"Table 5.5 col (1): on-demand wedge discount, 1 - exp(b) (text: about 65 percent)",0.65,0.651897,PASS
+K18-25,Table 5.5 col (1): freelance wedge discount (text: about 62 percent),0.62,0.61502,PASS
+K18-26,Table 5.5 col (1): resale wedge discount (text: about 47 percent),0.47,0.469329,PASS
+K18-27,Table 5.5 cols (4)-(6): DebtRatio negative and significant at 1 percent (text),1.0,1.0,PASS
+K18-28,Table 5.5 cols (4)-(6): ROA not significant at 10 percent (text),1.0,1.0,PASS
+K18-29,"Table 5.5: none of the four home-market variables significant at 10 percent in any of columns (2), (3), (5), (6) (text)",1.0,1.0,PASS
+K18-30,Table 5.5: observations (text: 193 and 170),363.0,363.0,PASS
+K18-31,Table 5.5 first specification reproduces the published column (4) (self-check),15.214,15.214249,PASS
+K18-32,"Panel B regression row with ROA and DebtRatio: gap in times (text: 1.594, about 1.6)",1.594,1.594164,PASS
+K18-33,"Panel B regression row with ROA and DebtRatio: 29 platforms, 5 Indonesian and regional (text)",29.0,29.0,PASS
+K18-34,"Panel B regression row with ROA and DebtRatio: permutation p above 0.10, no star (text)",1.0,1.0,PASS
+K18-35,Panel B first-controls row reproduces Table 5.4 (2.040),2.04,2.039729,PASS
+K18-36,"Table 5.4 col (5), foreign with controls: slope (text/table 0.953)",0.953,0.953154,PASS
+K18-37,Table 5.4 col (5): pairs (157),157.0,157.0,PASS
+K18-38,Table 5.4 col (5): slope of 1 not rejected at 10 percent (text),1.0,1.0,PASS
+K18-39,"Table 5.4 col (6), Indonesian and regional with controls: slope (0.290)",0.29,0.290129,PASS
+K18-40,"Table 5.4 col (6): 15 pairs, 7 parameters, full rank",7.0,7.0,PASS
+K18-41,Table 5.4 col (6): wild-bootstrap p of slope 1 (table 0.383),0.383,0.3833,PASS
+K18-42,"Table 5.3 (14),(2): ROA with lnTransValue (0.443)",0.443,0.44316,PASS
+K18-43,"Table 5.3 (15),(3): DebtRatio with EcoRatio (-0.380)",-0.38,-0.380338,PASS
+K18-44,"Table C8 / text: take rate on lnYearsListed with platform effects, all platforms (0.020)",0.02,0.02025,PASS
+K18-45,"Text: same, foreign (0.018)",0.018,0.018463,PASS
+K18-46,"Text: same, Indonesian and regional (0.041)",0.041,0.0411,PASS
+K18-47,Text: all platforms with year effects (-0.006),-0.006,-0.006131,PASS
+K18-48,Text: significant at 5 percent (wild p) only in the all-platforms platform-effects cell among the three platform-effects cells,1.0,1.0,PASS
+K18-49,"Text: the ecosystem ratio falls in all six cells, none significant at 5 percent",1.0,1.0,PASS

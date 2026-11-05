@@ -1,0 +1,214 @@
+platform,key,year,group,panel_assets,growth_pair,source,assets,liabilities,liabilities_how,net_income,debt_ratio,roa
+1stDibs,DIBS,2019,foreign,False,False,SEC,False,False,,True,,
+1stDibs,DIBS,2020,foreign,True,True,SEC,True,True,tagged,True,0.32901821937006714,-0.15401637530427087
+1stDibs,DIBS,2021,foreign,True,True,SEC,True,True,tagged,True,0.1810937613781768,-0.10903804342172335
+1stDibs,DIBS,2022,foreign,True,True,SEC,True,True,tagged,True,0.24399885595211343,-0.11510960387341927
+1stDibs,DIBS,2023,foreign,True,True,SEC,True,True,tagged,True,0.2573182534634848,-0.12553715123192213
+1stDibs,DIBS,2024,foreign,True,True,SEC,True,True,tagged,True,0.31869948819275784,-0.12783517885810727
+1stDibs,DIBS,2025,foreign,True,True,SEC,True,True,tagged,True,0.2916272415541947,-0.10344644871202889
+ACV Auctions,ACVA,2020,foreign,True,False,SEC,True,True,tagged,True,0.43977258682486714,-0.10139908540353479
+ACV Auctions,ACVA,2021,foreign,True,True,SEC,True,True,tagged,True,0.43426283877268657,-0.07953731586229348
+ACV Auctions,ACVA,2022,foreign,True,True,SEC,True,True,tagged,True,0.46910884206522524,-0.11169586041214442
+ACV Auctions,ACVA,2023,foreign,True,True,SEC,True,True,tagged,True,0.5053460523293359,-0.08154625949699
+ACV Auctions,ACVA,2024,foreign,True,True,SEC,True,True,tagged,True,0.5529091631450116,-0.0809836721878496
+ACV Auctions,ACVA,2025,foreign,True,True,SEC,True,True,tagged,True,0.6042016891870108,-0.06092513800983962
+Alibaba,BABA,2014,foreign,True,False,SEC,True,True,tagged,True,0.6340800903638759,0.20980017750047064
+Alibaba,BABA,2015,foreign,True,True,SEC,True,True,tagged,True,0.3811669550647134,0.09521050447473711
+Alibaba,BABA,2016,foreign,True,True,SEC,True,True,tagged,True,0.3139535202954056,0.19571716838940822
+Alibaba,BABA,2017,foreign,True,True,SEC,True,True,tagged,True,0.36047094386083994,0.08134377244421995
+Alibaba,BABA,2018,foreign,True,True,SEC,True,True,tagged,True,0.38722034125200105,0.08563651474500923
+Alibaba,BABA,2019,foreign,True,True,SEC,True,True,tagged,True,0.3623279410118996,0.08313749383468245
+Alibaba,BABA,2020,foreign,True,True,SEC,True,True,tagged,True,0.33003728146170747,0.10689383351675762
+Alibaba,BABA,2021,foreign,True,True,SEC,True,True,tagged,True,0.358879150500113,0.08477249680218765
+Despegar,DESP,2015,foreign,False,False,SEC,False,False,,True,,
+Despegar,DESP,2016,foreign,True,True,SEC,True,True,tagged,True,1.2325718809193973,0.05031522999067033
+Despegar,DESP,2017,foreign,True,True,SEC,True,True,tagged,True,0.7049414236476809,0.057352570888622355
+Despegar,DESP,2018,foreign,True,True,SEC,True,True,tagged,True,0.6759277803303109,0.025072419945362703
+Despegar,DESP,2019,foreign,True,True,SEC,True,True,tagged,True,0.7575725805747036,-0.02609792901513081
+Despegar,DESP,2020,foreign,True,True,SEC,True,True,tagged,True,0.7208761703635529,-0.16988434893659524
+Despegar,DESP,2021,foreign,True,True,SEC,True,True,tagged,True,0.845360962680676,-0.12877058243251296
+Despegar,DESP,2022,foreign,True,True,SEC,True,True,tagged,True,0.9490183936174446,-0.0852047769686841
+Despegar,DESP,2023,foreign,True,True,SEC,True,True,tagged,True,0.9380475413376317,0.02726157531608511
+Despegar,DESP,2024,foreign,True,True,SEC,True,True,tagged,True,0.9473511445235177,0.03084151297487696
+Etsy,Etsy,2019,foreign,True,False,SEC,True,True,tagged,True,0.7363546064711557,0.062173874705644366
+Etsy,Etsy,2020,foreign,True,True,SEC,True,True,tagged,True,0.6912341873886718,0.14524749333434256
+Etsy,Etsy,2021,foreign,True,True,SEC,True,True,tagged,True,0.8359471988295868,0.12879217100852364
+Etsy,Etsy,2022,foreign,True,True,SEC,True,True,tagged,True,1.2076971917231412,-0.2634908068848078
+Etsy,Etsy,2023,foreign,True,True,SEC,True,True,tagged,True,1.2024707678558129,0.11453340284501377
+Etsy,Etsy,2024,foreign,True,True,SEC,True,True,tagged,True,1.313868661442595,0.1254376945481437
+Etsy,Etsy,2025,foreign,True,True,SEC,True,True,tagged,True,1.388396302560718,0.057646748399683936
+Expedia,EXPE,2014,foreign,True,False,SEC,True,True,derived,True,0.7900647389324229,0.04134454064713213
+Expedia,EXPE,2015,foreign,True,True,SEC,True,True,derived,True,0.6816412587762561,0.04667203722149664
+Expedia,EXPE,2016,foreign,True,True,SEC,True,True,derived,True,0.6391707557056084,0.016542496532730756
+Expedia,EXPE,2017,foreign,True,True,SEC,True,True,derived,True,0.6689889825016202,0.020090732339598186
+Expedia,EXPE,2018,foreign,True,True,SEC,True,True,derived,True,0.686630067099207,0.022070648255975156
+Expedia,EXPE,2019,foreign,True,True,SEC,True,True,derived,True,0.7415016809861785,0.02670900261486739
+Expedia,EXPE,2020,foreign,True,True,SEC,True,True,derived,True,0.8392723381487427,-0.14596040663456394
+Expedia,EXPE,2021,foreign,True,True,SEC,True,True,derived,True,0.8351587154260256,0.0006961202895860404
+Expedia,EXPE,2022,foreign,True,True,SEC,True,True,derived,True,0.827095218218079,0.015908353044849496
+Expedia,EXPE,2023,foreign,True,True,SEC,True,True,derived,True,0.8712688291285463,0.031790037889289344
+Expedia,EXPE,2024,foreign,True,True,SEC,True,True,derived,True,0.874977666607111,0.05467214579238878
+Expedia,EXPE,2025,foreign,True,True,SEC,True,True,derived,True,0.895836741370849,0.0532062816947489
+Fiverr,FVRR,2018,foreign,True,False,SEC,True,True,tagged,True,0.5138791317661893,-0.3247860938485094
+Fiverr,FVRR,2019,foreign,True,True,SEC,True,True,tagged,True,0.37041377559654765,-0.14189795227618887
+Fiverr,FVRR,2020,foreign,True,True,SEC,True,True,tagged,True,0.5989291710887805,-0.017196894572934107
+Fiverr,FVRR,2021,foreign,True,True,SEC,True,True,tagged,True,0.6276522429876445,-0.06978756293139539
+Fiverr,FVRR,2022,foreign,True,True,SEC,True,True,tagged,True,0.7123496160432646,-0.07738346528801626
+Fiverr,FVRR,2023,foreign,True,True,SEC,True,True,tagged,True,0.6524300413050359,0.0035961172484671807
+Fiverr,FVRR,2024,foreign,True,True,SEC,True,True,tagged,True,0.6610665305885938,0.017052750814505774
+Fiverr,FVRR,2025,foreign,True,True,SEC,True,True,tagged,True,0.3982129736883236,0.030649969836444878
+Grubhub,GrubHub,2014,foreign,True,False,SEC,True,True,derived,True,0.2128510527880418,0.02478656664729072
+Grubhub,GrubHub,2015,foreign,True,True,SEC,True,True,derived,True,0.17227290218892183,0.03591329575721906
+Grubhub,GrubHub,2016,foreign,True,True,SEC,True,True,derived,True,0.18821434864263842,0.04138347416758315
+Grubhub,GrubHub,2017,foreign,True,True,SEC,True,True,derived,True,0.2759175757512944,0.06411775336854153
+Grubhub,GrubHub,2018,foreign,True,True,SEC,True,True,derived,True,0.3017701436989158,0.037992300944760825
+Grubhub,GrubHub,2019,foreign,True,True,SEC,True,True,derived,True,0.3711225956619388,-0.007817335571108449
+Grubhub,GrubHub,2020,foreign,True,True,SEC,True,True,derived,True,0.40692966149124354,-0.06524331716563014
+Hepsiburada,HEPS,2019,foreign,False,False,SEC,False,False,,True,,
+Hepsiburada,HEPS,2020,foreign,True,True,SEC,True,True,derived,True,1.4006866308015902,-0.4766445270812542
+Hepsiburada,HEPS,2021,foreign,True,True,SEC,True,True,derived,True,0.6405372647991159,-0.24876042966542525
+Hepsiburada,HEPS,2022,foreign,True,True,SEC,True,True,derived,True,0.7970981118442314,-0.4169647130270046
+Hepsiburada,HEPS,2023,foreign,True,True,SEC,True,True,derived,True,0.8121351424044044,0.0042963553450252705
+Hepsiburada,HEPS,2024,foreign,True,True,SEC,True,True,derived,True,0.8729588671878795,-0.06138504622580954
+Jumia,Jumia,2021,foreign,True,False,SEC,True,True,tagged,True,0.2863251411491199,-0.3924931501162405
+Jumia,Jumia,2022,foreign,True,True,SEC,True,True,tagged,True,0.4723261088785995,-0.7215440568588914
+Jumia,Jumia,2023,foreign,True,True,SEC,True,True,tagged,True,0.638184287835234,-0.548472691663771
+Jumia,Jumia,2024,foreign,True,True,SEC,True,True,tagged,True,0.5507622141696864,-0.5159783831063351
+Jumia,Jumia,2025,foreign,True,True,SEC,True,True,tagged,True,0.8073095671316576,-0.46079774767691745
+Kaspi.kz,KSPI,2021,foreign,False,False,SEC,False,False,,True,,
+Kaspi.kz,KSPI,2022,foreign,True,True,SEC,True,True,tagged,True,0.838784476946576,0.11497160971851438
+Kaspi.kz,KSPI,2023,foreign,True,True,SEC,True,True,tagged,True,0.8382843745730681,0.12441783354041054
+Kaspi.kz,KSPI,2024,foreign,True,True,SEC,True,True,tagged,True,0.8122428033277861,0.12615748574596392
+Kaspi.kz,KSPI,2025,foreign,True,True,SEC,True,True,tagged,True,0.7652376682812134,0.09634824758693304
+Mercado Libre,Mercado Libre,2021,foreign,True,False,SEC,True,True,tagged,True,0.8484308484308485,0.008217008217008217
+Mercado Libre,Mercado Libre,2022,foreign,True,True,SEC,True,True,tagged,True,0.8669918462434478,0.03509027373325568
+Mercado Libre,Mercado Libre,2023,foreign,True,True,SEC,True,True,tagged,True,0.8256302521008403,0.05604133545310016
+Mercado Libre,Mercado Libre,2024,foreign,True,True,SEC,True,True,tagged,True,0.8273138593427528,0.0758453722813145
+Mercado Libre,Mercado Libre,2025,foreign,True,True,SEC,True,True,tagged,True,0.8418449855860501,0.04680432184123562
+Mogu,MOGU,2017,foreign,False,False,SEC,False,False,,True,,
+Mogu,MOGU,2018,foreign,True,True,SEC,True,True,tagged,True,0.1943541351678998,-0.1559887419249251
+Mogu,MOGU,2019,foreign,True,True,SEC,True,True,tagged,True,0.1207936702393861,-0.10562525196708093
+Mogu,MOGU,2020,foreign,True,True,SEC,True,True,tagged,True,0.18858255393001186,-0.9110447746517882
+Mogu,MOGU,2021,foreign,True,True,SEC,True,True,tagged,True,0.20923376612082684,-0.17825905940464906
+Mogu,MOGU,2022,foreign,True,True,SEC,True,True,tagged,True,0.2869157997566368,-0.5504584483024559
+Mogu,MOGU,2023,foreign,True,True,SEC,True,True,tagged,True,0.33604279492220723,-0.18435085665006506
+Mogu,MOGU,2024,foreign,True,True,SEC,True,True,tagged,True,0.34518448104249744,-0.07135732265373065
+Mogu,MOGU,2025,foreign,True,True,SEC,True,True,tagged,True,0.3742914170726393,-0.07057922903847118
+Ozon,Ozon,2022,foreign,True,False,SEC,True,True,tagged,True,1.0584472352811063,-0.20429322276096215
+Pinduoduo,PDD,2017,foreign,True,False,SEC,True,True,tagged,True,0.909499739756821,-0.03943942192216438
+Pinduoduo,PDD,2018,foreign,True,True,SEC,True,True,tagged,True,0.5641108207359152,-0.2366057638330063
+Pinduoduo,PDD,2019,foreign,True,True,SEC,True,True,tagged,True,0.6759436065444101,-0.0916098744242107
+Pinduoduo,PDD,2020,foreign,True,True,SEC,True,True,tagged,True,0.621317646128359,-0.045181578388192346
+Pinduoduo,PDD,2021,foreign,True,True,SEC,True,True,tagged,True,0.5854827885113756,0.04287115550833758
+RB Global,RBA,2014,foreign,True,False,SEC,True,True,tagged,True,0.36762133195424024,0.08253426184340755
+RB Global,RBA,2015,foreign,True,True,SEC,True,True,tagged,True,0.3463671140909639,0.12371497569445994
+RB Global,RBA,2016,foreign,True,True,SEC,True,True,tagged,True,0.5650105374506184,0.05846206361481757
+RB Global,RBA,2017,foreign,True,True,SEC,True,True,tagged,True,0.6263517988293333,0.037329872622578954
+RB Global,RBA,2018,foreign,True,True,SEC,True,True,tagged,True,0.5923627798923794,0.05920202534013904
+RB Global,RBA,2019,foreign,True,True,SEC,True,True,tagged,True,0.5931753856366874,0.0668960227502097
+RB Global,RBA,2020,foreign,True,True,SEC,True,True,tagged,True,0.5694720328773322,0.07244563005601887
+RB Global,RBA,2021,foreign,True,True,SEC,True,True,tagged,True,0.7018957314313674,0.04227766097379453
+RB Global,RBA,2022,foreign,True,True,SEC,True,True,tagged,True,0.5494989000244439,0.1116737088382163
+RB Global,RBA,2023,foreign,True,True,SEC,True,True,tagged,True,0.5423098011198432,0.0171133301211225
+RB Global,RBA,2024,foreign,True,True,SEC,True,True,tagged,True,0.5158465317184721,0.03496231049377488
+RB Global,RBA,2025,foreign,True,True,SEC,True,True,tagged,True,0.500312937494853,0.03521370336819567
+Rakuten,Rakuten,2023,foreign,True,False,none,False,False,,False,,
+Rakuten,Rakuten,2024,foreign,True,True,none,False,False,,False,,
+Rakuten,Rakuten,2025,foreign,True,True,none,False,False,,False,,
+Sea (Shopee),Sea / Shopee,2017,foreign,True,False,SEC,True,True,tagged,True,0.7610341601786469,-0.28223690828253567
+Sea (Shopee),Sea / Shopee,2018,foreign,True,True,SEC,True,True,tagged,True,1.1092070896245625,-0.4382941520129121
+Sea (Shopee),Sea / Shopee,2019,foreign,True,True,SEC,True,True,tagged,True,0.7755332953432402,-0.2790342349185105
+Sea (Shopee),Sea / Shopee,2020,foreign,True,True,SEC,True,True,tagged,True,0.6728819221645364,-0.15533742406393622
+Sea (Shopee),Sea / Shopee,2021,foreign,True,True,SEC,True,True,tagged,True,0.6041587169989376,-0.10892659825309467
+Sea (Shopee),Sea / Shopee,2022,foreign,True,True,SEC,True,True,tagged,True,0.6582430324988902,-0.09749996412354768
+Sea (Shopee),Sea / Shopee,2023,foreign,True,True,SEC,True,True,tagged,True,0.645315748914169,0.008615156557945165
+Sea (Shopee),Sea / Shopee,2024,foreign,True,True,SEC,True,True,tagged,True,0.6253082753776287,0.01979304826786132
+Sea (Shopee),Sea / Shopee,2025,foreign,True,True,SEC,True,True,tagged,True,0.5693596730296256,0.054846452343314804
+Shopify,Shopify,2019,foreign,True,False,SEC,True,True,derived,True,0.13576382032962514,-0.03577668758000836
+Shopify,Shopify,2020,foreign,True,True,SEC,True,True,derived,True,0.17547322812787222,0.041158432313676385
+Shopify,Shopify,2021,foreign,True,True,SEC,True,True,derived,True,0.16545303913622703,0.21848736283160367
+Shopify,Shopify,2022,foreign,True,True,SEC,True,True,derived,True,0.2340801338663196,-0.32165101794180534
+Shopify,Shopify,2023,foreign,True,True,SEC,True,True,derived,True,0.19762810868218425,0.011682449774316312
+Shopify,Shopify,2024,foreign,True,True,SEC,True,True,derived,True,0.16992243608158575,0.1450014363688595
+Shopify,Shopify,2025,foreign,True,True,SEC,True,True,derived,True,0.11297649614852855,0.08104549344920667
+The RealReal,REAL,2017,foreign,False,False,SEC,False,False,,True,,
+The RealReal,REAL,2018,foreign,True,True,SEC,True,True,tagged,True,0.7303883559671238,-0.5594940073993664
+The RealReal,REAL,2019,foreign,True,True,SEC,True,True,tagged,True,0.2751269755635179,-0.21156289024969532
+The RealReal,REAL,2020,foreign,True,True,SEC,True,True,tagged,True,0.6838701787611818,-0.2905790526995963
+The RealReal,REAL,2021,foreign,True,True,SEC,True,True,tagged,True,0.9031345371312309,-0.3127477004916921
+The RealReal,REAL,2022,foreign,True,True,SEC,True,True,tagged,True,1.2762843930147603,-0.3190901840520693
+The RealReal,REAL,2023,foreign,True,True,SEC,True,True,tagged,True,1.6786381546709388,-0.37695978949393966
+The RealReal,REAL,2024,foreign,True,True,SEC,True,True,tagged,True,1.9628475874212648,-0.3171911745589052
+The RealReal,REAL,2025,foreign,True,True,SEC,True,True,tagged,True,2.0158544665100373,-0.10218979886708407
+Upwork,UPWK,2017,foreign,True,False,SEC,True,True,tagged,True,0.5089956357267187,-0.014982430257023355
+Upwork,UPWK,2018,foreign,True,True,SEC,True,True,tagged,True,0.37752347582698503,-0.050838540961710844
+Upwork,UPWK,2019,foreign,True,True,SEC,True,True,tagged,True,0.41882700837851156,-0.03732022043998387
+Upwork,UPWK,2020,foreign,True,True,SEC,True,True,tagged,True,0.4344392859774728,-0.04320830191959216
+Upwork,UPWK,2021,foreign,True,True,SEC,True,True,tagged,True,0.7599423159285184,-0.052022966326599515
+Upwork,UPWK,2022,foreign,True,True,SEC,True,True,tagged,True,0.7696087461640646,-0.08320797596841457
+Upwork,UPWK,2023,foreign,True,True,SEC,True,True,tagged,True,0.6327133096427032,0.045190503315049715
+Upwork,UPWK,2024,foreign,True,True,SEC,True,True,tagged,True,0.5251148675360862,0.17793305288074657
+Upwork,UPWK,2025,foreign,True,True,SEC,True,True,tagged,True,0.5149856107357762,0.08881715631203928
+Vacasa,VCSA,2019,foreign,False,False,SEC,False,False,,True,,
+Vacasa,VCSA,2020,foreign,True,True,SEC,True,True,tagged,True,0.6677252695605975,-0.1572374381015305
+Vacasa,VCSA,2021,foreign,True,True,SEC,True,True,tagged,True,0.37800489947523075,-0.09444074506234307
+Vacasa,VCSA,2022,foreign,True,True,SEC,True,True,tagged,True,0.4485663120871579,-0.25440645718697535
+Vacasa,VCSA,2023,foreign,True,True,SEC,True,True,tagged,True,0.6813171376138014,-0.7894098166623826
+Vacasa,VCSA,2024,foreign,True,True,SEC,True,True,tagged,True,0.874709149906051,-0.2891110576214387
+Vivid Seats,SEAT,2019,foreign,False,False,SEC,False,False,,True,,
+Vivid Seats,SEAT,2020,foreign,False,True,SEC,False,False,,True,,
+Vivid Seats,SEAT,2021,foreign,True,True,SEC,True,True,derived,True,1.6109355867958077,-0.013578270791704967
+Vivid Seats,SEAT,2022,foreign,True,True,SEC,True,True,derived,True,1.3323672890516236,0.024892503328466924
+Vivid Seats,SEAT,2023,foreign,True,True,SEC,True,True,tagged,True,0.6214699835300842,0.07298953163636646
+Vivid Seats,SEAT,2024,foreign,True,True,SEC,True,True,tagged,True,0.6246950056720388,0.008741540838679392
+Vivid Seats,SEAT,2025,foreign,True,True,SEC,True,True,tagged,True,1.1336686210285993,-1.1328756755738256
+Waitr,ASAPQ,2016,foreign,True,False,SEC,True,True,tagged,True,0.035327925077072844,-0.03468353583926665
+Waitr,ASAPQ,2017,foreign,True,True,SEC,True,True,tagged,True,1.1323748575436137,-2.3588147628649074
+Waitr,ASAPQ,2018,foreign,True,True,SEC,True,True,tagged,True,0.5056940569935379,-0.2287157032381087
+Waitr,ASAPQ,2019,foreign,True,True,SEC,True,True,tagged,True,0.9698110888234538,-1.627653333184335
+Waitr,ASAPQ,2020,foreign,True,True,SEC,True,True,tagged,True,0.6206552068621034,0.06819043025939578
+Waitr,ASAPQ,2021,foreign,True,True,SEC,True,True,tagged,True,0.4809518847425967,-0.020180851926038277
+Waitr,ASAPQ,2022,foreign,True,True,SEC,True,True,tagged,True,1.7704019108941738,-4.295129296915568
+Yatra,YTRA,2015,foreign,False,False,SEC,False,False,,False,,
+Yatra,YTRA,2016,foreign,False,True,SEC,False,False,,True,,
+Yatra,YTRA,2017,foreign,True,True,SEC,True,True,tagged,True,0.6668660170268046,-0.6200850744895285
+Yatra,YTRA,2018,foreign,True,True,SEC,True,True,tagged,True,1.019392539434527,-0.34880350306844743
+Yatra,YTRA,2019,foreign,True,True,SEC,True,True,tagged,True,0.8104533521905095,-0.09509279752693955
+Yatra,YTRA,2020,foreign,True,True,SEC,True,True,tagged,True,0.8274787370449831,-0.09593249290093045
+Yatra,YTRA,2021,foreign,True,True,SEC,True,True,tagged,True,0.7976307446412579,-0.20790281891068332
+Yatra,YTRA,2022,foreign,True,True,SEC,True,True,tagged,True,0.8367226795720948,-0.08828904137815684
+Yatra,YTRA,2023,foreign,True,True,SEC,True,True,tagged,True,0.893671814521714,-0.04259637317088349
+Yatra,YTRA,2024,foreign,True,True,SEC,True,True,tagged,True,0.37866949458216387,-0.029344427217005285
+Yatra,YTRA,2025,foreign,True,True,SEC,True,True,tagged,True,0.4015179126686896,0.001779281833669515
+Zalando,Zalando,2020,foreign,True,False,none,False,False,,False,,
+Zalando,Zalando,2021,foreign,True,True,none,False,False,,False,,
+Zalando,Zalando,2022,foreign,True,True,none,False,False,,False,,
+Zalando,Zalando,2023,foreign,True,True,none,False,False,,False,,
+Zalando,Zalando,2024,foreign,True,True,none,False,False,,False,,
+Zalando,Zalando,2025,foreign,True,True,none,False,False,,False,,
+eBay,eBay,2020,foreign,True,False,SEC,True,True,tagged,True,0.8155877783531849,0.2934748834800621
+eBay,eBay,2021,foreign,True,True,SEC,True,True,tagged,True,0.6327649665740254,0.5110793960790205
+eBay,eBay,2022,foreign,True,True,SEC,True,True,tagged,True,0.7528537170263789,-0.060863309352517984
+eBay,eBay,2023,foreign,True,True,SEC,True,True,tagged,True,0.7041628122109158,0.12798334875115633
+eBay,eBay,2024,foreign,True,True,SEC,True,True,tagged,True,0.7336431706687323,0.10198812290214304
+eBay,eBay,2025,foreign,True,True,SEC,True,True,tagged,True,0.7379329926178307,0.11533219761499149
+Blibli,Blibli 3P Retail,2021,Indonesian and regional,True,False,statements,True,True,,True,0.451584641936623,-0.18254696414586316
+Blibli,Blibli 3P Retail,2022,Indonesian and regional,True,True,statements,True,True,,True,0.25538329253095554,-0.39329303249021047
+Blibli,Blibli 3P Retail,2023,Indonesian and regional,True,True,statements,True,True,,True,0.3893147319836286,-0.28668183898178107
+Blibli,Blibli 3P Retail,2024,Indonesian and regional,True,True,statements,True,True,,True,0.39276402209839745,-0.15657125159249224
+Blibli,Blibli 3P Retail,2025,Indonesian and regional,True,True,statements,True,True,,True,0.46888091071075655,-0.12931356146343717
+Bukalapak,Bukalapak Group,2020,Indonesian and regional,True,False,statements,True,True,,True,0.3800895800794014,-0.5201312278377596
+Bukalapak,Bukalapak Group,2021,Indonesian and regional,True,True,statements,True,True,,True,0.11722211263716135,-0.06296108853658858
+Bukalapak,Bukalapak Group,2022,Indonesian and regional,True,True,statements,True,True,,True,0.03312805893366897,0.07215809589035847
+Bukalapak,Bukalapak Group,2023,Indonesian and regional,True,True,statements,True,True,,True,0.030317158305312997,-0.0527294070299624
+GoTo (on-demand),GoTo on-demand,2022,Indonesian and regional,True,False,statements,True,True,,True,0.11847171640559741,-0.29025633945729307
+GoTo (on-demand),GoTo on-demand,2023,Indonesian and regional,True,True,statements,True,True,,True,0.33970772935322263,-1.6732591020882834
+GoTo (on-demand),GoTo on-demand,2024,Indonesian and regional,True,True,statements,True,True,,True,0.2963367287321916,-0.12647819087831286
+GoTo (on-demand),GoTo on-demand,2025,Indonesian and regional,True,True,statements,True,True,,True,0.37252760970506305,-0.032818233946583175
+Grab (on-demand),Grab on-demand,2020,Indonesian and regional,True,False,SEC,True,True,tagged,True,2.1565600882028666,-0.5044101433296582
+Grab (on-demand),Grab on-demand,2021,Indonesian and regional,True,True,SEC,True,True,tagged,True,0.2826086956521739,-0.31803542673107893
+Grab (on-demand),Grab on-demand,2022,Indonesian and regional,True,True,SEC,True,True,tagged,True,0.27404580152671754,-0.18974918211559433
+Grab (on-demand),Grab on-demand,2023,Indonesian and regional,True,True,SEC,True,True,tagged,True,0.2643312101910828,-0.05516378525932666
+Grab (on-demand),Grab on-demand,2024,Indonesian and regional,True,True,SEC,True,True,tagged,True,0.31672942442173213,-0.01699838622915546
+Tokopedia,Tokopedia e-commerce segment,2022,Indonesian and regional,True,False,statements,True,True,,True,0.11847171640559741,-0.29025633945729307
+Tokopedia,Tokopedia e-commerce segment,2023,Indonesian and regional,True,True,statements,True,True,,True,0.33970772935322263,-1.6732591020882834

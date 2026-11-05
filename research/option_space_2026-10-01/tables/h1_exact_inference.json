@@ -121,8 +121,8 @@
   "rule": "firm-years up to 5 years after listing (listing years as in h1_extended.py); platforms with at least 2 such pairs",
   "firms_idn": 4,
   "firms_foreign": 18,
-  "median_idn": 0.1692140313260374,
-  "median_foreign": 0.06948793902597725,
+  "median_idn": 0.16921403132603738,
+  "median_foreign": 0.0694879390259773,
   "exact_mannwhitney_p": 0.05892002734107997
  }
 }

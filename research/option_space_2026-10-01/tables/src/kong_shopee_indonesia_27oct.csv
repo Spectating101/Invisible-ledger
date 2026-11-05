@@ -1,0 +1,11 @@
+Platform,Year,Reported transaction value (US$ m),Reported revenue (US$ m),Indonesian share,Share basis,Indonesia transaction value (US$ m),Indonesia revenue (US$ m),Indonesia wedge (US$ m),lnWedge (Indonesia),TakeRate (unchanged)
+Shopee,2019.0,17600.0,834.295,0.401129943502825,Set equal to the 2020 share,7059.88700564972,334.660706214689,6725.22629943503,8.81362085437749,0.047403125
+Shopee,2020.0,35400.0,2167.149,0.401129943502825,Momentum Works Shopee Indonesia GMV US$14.2 bn / Sea total GMV US$35.4 bn,14200.0,869.308355932203,13330.6916440678,9.49782429810336,0.0612188983050848
+Shopee,2021.0,62500.0,5122.959,0.327639801683385,Average of 2020 and 2022 shares,20477.4876052116,1678.48527079211,18799.0023344195,9.84155908009181,0.081967344
+Shopee,2022.0,73500.0,7288.677,0.254149659863946,Momentum Works Shopee Indonesia GMV US$18.68 bn / Sea total GMV US$73.5 bn,18680.0,1852.41478040816,16827.5852195918,9.73077479617701,0.0991656734693877
+Shopee,2023.0,78500.0,9000.848,0.274140127388535,Momentum Works Shopee Indonesia GMV US$21.52 bn / Sea total GMV US$78.5 bn,21520.0,2467.49361732484,19052.5063826752,9.85495394054482,0.114660484076433
+Shopee,2024.0,100500.0,12415.231,0.258606965174129,Momentum Works Shopee Indonesia GMV US$25.99 bn / Sea total GMV US$100.5 bn,25990.0,3210.66521084577,22779.3347891542,10.0336090350451,0.12353463681592
+Shopee,2025.0,127400.0,16564.605,0.244897959183674,Momentum Works Shopee Indonesia GMV US$31.2 bn / Sea total GMV US$127.4 bn,31200.0,4056.63795918367,27143.3620408163,10.2088878034181,0.130020447409733
+,,,,,,,,,,
+"Sea Ltd does not report figures by country. Indonesian transaction value and revenue = reported figure x Indonesian share, so the take rate and ecosystem ratio are unchanged. Used in Table 4 (main results, Indonesia-only sample) of Empirical_tables_annual.docx.",,,,,,,,,,
+Momentum Works estimates: 2020 https://thelowdown.momentum.asia/indonesia-ecommerce-marketplace-gmv-reached-us40-billion-with-shopee-and-tokopedia-leading/ ; 2022-2024 as cited in the thesis ; 2024-2025 https://teknologi.bisnis.com/read/20260508/266/1972413/shopee-kuasai-54-pasar-e-commerce-indonesia-transaksi-tembus-rp539-triliun,,,,,,,,,,

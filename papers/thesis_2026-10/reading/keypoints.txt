@@ -10,17 +10,17 @@ H2 says that national e-commerce growth comes mainly from more businesses sellin
 National growth came mainly from more sellers, as H2 states.
 But the registered entry test fails, and about half of the 2023 rise in the count of sellers is not explained by first-time entry.
 ## Chapter 2
-Each body of research explains why the figures differ, but none measures how far they differ in practice.
+Each explains why the figures differ, but none measures how far they differ in practice.
 Revenue is a fair guide to the commerce only if it keeps a steady share of that commerce.
 So revenue can rise when a platform raises its fees or cuts its discounts, with no change in what customers buy.
 Testing whether revenue stays a fair guide needs the reported revenue and transaction value of the same platforms, over several years and on one definition.
-Among the studies reviewed here, it has not been applied to platform commerce and national online sales.
+It has not been applied to platform commerce and national online sales.
 Published totals cannot show whether a rise in the count reflects new sellers or a wider survey, because they do not record when each seller began.
 How far a rule built on platform records can reach depends on how much selling happens on platforms.
 ## Chapter 3
 Revenue sits inside platform commerce, because a platform keeps only part of each sale.
 Platform commerce sits inside all online commerce, because many sellers trade outside platforms.
-Growth divergence carries the central test: whether revenue and transaction value keep the same relationship from year to year.
+The three measures do different jobs.
 So a large ecosystem ratio means that ordinary changes in fees or discounts can produce large swings in reported revenue growth.
 The survey can, because it asks every seller in which year it began selling online.
 The threshold is the smallest share of new sellers that can produce the rise.
@@ -33,28 +33,28 @@ An exploratory test was designed after some results were seen.
 A descriptive result reports numbers without a test.
 ## Chapter 5
 Revenue showed only a small part of what Indonesia's major platforms carried.
-Revenue followed transaction value abroad and did not in Indonesia and the region, so the thesis rejects H1 for the Indonesian and regional platforms.
-In Indonesia and the region the slope is 0.40 (standard error 0.16) and differs from 1 (p = 0.02).
-The test of the size of moves was set up after a first, narrower test, so it is exploratory.
-So the rejection of H1 describes that period.
+Revenue followed transaction value abroad and did not in Indonesia and the region, so the thesis rejects H1 for the Indonesian and regional platforms, on the size of their take-rate moves.
+In Indonesia and the region it is 0.40, and the constant is 0.44: revenue grew by about 44 percent a year whatever transaction value did.
+The test was set up after a first, narrower one, so it is exploratory;
+so the rejection describes that period.
 Size explains the wedge, and pricing explains the ecosystem ratio.
 The wedge scales with the size of the platform.
 So the thin take rates of Indonesian and regional platforms are not a general emerging-market pattern.
-Higher fees and lower incentives together outweighed more commerce in every window.
+In each of the seven windows traced in Appendix B, higher fees and lower incentives together outweighed more commerce
 Across 28 listed platforms and 138 platform-years, market value moved with transaction value, a registered result.
 The second registered prediction does not hold in the main sample.
 Buying through platforms did not boom in 2023.
-H2 holds on BPS's published figures, but the registered entry test shows that first-time entry cannot explain the whole rise in the count.
-The registered entry test separates new sellers from sellers counted for the first time, and it fails.
-About half of the 2023 rise in the count is not explained by first-time entry, an exploratory result.
-H2 holds on the published series, but it sits right on its threshold once the extra count is read as coverage, an exploratory follow-up.
+H2 holds on the official figures, and the count behind them fails its test.
+A test written down before the survey files were opened, the entry test, asked whether at least 21.5 percent of the 2023 sellers began selling online that year.
+About half of the 2023 rise in the count is not first-time sellers.
+H2 holds on the published series, but only just once the extra count is read as coverage, an exploratory follow-up.
 The extra count leaned toward long-running businesses, older owners and places outside Java, an exploratory result.
 Returning sellers still cannot be ruled out.
 Most online selling happens outside marketplaces, and records are thinner there.
 The national figures agree that growth was small only where they cover the same sellers, and they do not agree on scale.
 ## Chapter 6
-Each rule acts on one part of what Chapter 5 measured, and each reaches only that part.
-It can collect from at most about 1 in 20 online sellers and about a fifth of online sales value.
+Each rule acts on one part of the figures this thesis measures, and each reaches only that part.
+At most about 1 in 20 online sellers falls under the tax.
 The commission cap reaches a small part of the take rates this thesis measures.
 A cap on one fee does not fix the take rate, because the platform still sets its incentives.
 At most about 1 in 20 online sellers falls under the tax.
@@ -62,10 +62,10 @@ The tax matters more for the record it creates than for the revenue it raises.
 Every one of these rules reaches only the sales that pass through a platform.
 ## Chapter 7
 Each figure of Indonesia's online economy is a fair guide to another only while a condition holds.
-The answer to the first half is that most of the activity remains outside revenue.
-The answer to the second half differs by link.
-On the outer link, H2 holds on BPS's published figures: more businesses account for most of the growth in online sales value.
-Several registered predictions failed, and the failures are part of the answer.
+Most of the activity stays outside revenue.
+On the inner link, the choice of revenue changed the conclusion, above all from 2022 to 2024.
+On the outer link, H2 holds on the official figures: more businesses drove the growth in online sales value.
+Several predictions registered in advance failed, and the failures are part of the answer.
 The invisible wedge is the part of each sale that a platform passes on to sellers, drivers and others.
 It is not missing output, unrecorded income or unpaid tax.
-A reader who asks which of those happened can still use all three.
+In 2023 platforms changed their take rates, the count of sellers rose by more than entry can explain, and the sellers' own answers said flat.

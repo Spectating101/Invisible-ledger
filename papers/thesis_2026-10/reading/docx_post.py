@@ -98,7 +98,7 @@ for idx, p in enumerate(paras):
         fmt(p, 8.8, 7, 2.8, 12.3); p.paragraph_format.keep_with_next = True
     elif re.match(r"Figure \d\.\d+\.", txt):
         fmt(p, 8.4, 2.8, 8.5, 11.8)
-    elif txt.startswith("This table") or re.match(r"Panel [A-Z]\. ", txt):
+    elif txt.startswith("This table") or re.match(r"(?:Table \d+(?:\.\d+)? \(continued\)\. )?Panel [A-Z]\. ", txt):
         fmt(p, 8.4, 2.0, 3.5, 11.0, "222222"); p.paragraph_format.keep_with_next = True
     elif txt.startswith("Note:") or txt.startswith("*Implied"):
         fmt(p, 7.8, 2.8, 8.5, 10.9, "333333")

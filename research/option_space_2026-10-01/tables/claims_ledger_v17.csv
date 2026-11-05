@@ -1,0 +1,52 @@
+id,claim,stated,recomputed,status
+K17-1a,"Panel B, Main test: typical yearly move, Indonesian and regional (percent)",22.4,22.449647,PASS
+K17-1b,"Panel B, Main test: typical yearly move, foreign (percent)",6.2,6.166478,PASS
+K17-1c,"Panel B, Main test: gap (times)",3.641,3.640594,PASS
+K17-1d,"Panel B, Main test: equal-tailed two-sided exact permutation p (stars; 2 Nov amendment to G1)",0.02,0.019943,PASS
+K17-2a,"Panel B, Against the 8 foreign platforms chosen first: typical yearly move, Indonesian and regional (percent)",22.4,22.449647,PASS
+K17-2b,"Panel B, Against the 8 foreign platforms chosen first: typical yearly move, foreign (percent)",5.6,5.578922,PASS
+K17-2c,"Panel B, Against the 8 foreign platforms chosen first: gap (times)",4.024,4.024012,PASS
+K17-2d,"Panel B, Against the 8 foreign platforms chosen first: equal-tailed two-sided exact permutation p (stars; 2 Nov amendment to G1)",0.075,0.074592,PASS
+K17-3a,"Panel B, Sea counted as regional: typical yearly move, Indonesian and regional (percent)",23.1,23.090125,PASS
+K17-3b,"Panel B, Sea counted as regional: typical yearly move, foreign (percent)",6.1,6.082706,PASS
+K17-3c,"Panel B, Sea counted as regional: gap (times)",3.796,3.796029,PASS
+K17-3d,"Panel B, Sea counted as regional: equal-tailed two-sided exact permutation p (stars; 2 Nov amendment to G1)",0.0008,0.000806,PASS
+K17-4a,"Panel B, Marketplaces only: typical yearly move, Indonesian and regional (percent)",22.4,22.449647,PASS
+K17-4b,"Panel B, Marketplaces only: typical yearly move, foreign (percent)",7.6,7.612639,PASS
+K17-4c,"Panel B, Marketplaces only: gap (times)",2.949,2.948997,PASS
+K17-4d,"Panel B, Marketplaces only: equal-tailed two-sided exact permutation p (stars; 2 Nov amendment to G1)",0.196,0.196429,PASS
+K17-5a,"Panel B, All platforms except on-demand: typical yearly move, Indonesian and regional (percent)",22.4,22.449647,PASS
+K17-5b,"Panel B, All platforms except on-demand: typical yearly move, foreign (percent)",5.9,5.865786,PASS
+K17-5c,"Panel B, All platforms except on-demand: gap (times)",3.827,3.827219,PASS
+K17-5d,"Panel B, All platforms except on-demand: equal-tailed two-sided exact permutation p (stars; 2 Nov amendment to G1)",0.07,0.070427,PASS
+K17-6d,"Panel B, Regression, no controls: two-sided permutation p (stars)",0.015,0.0149,PASS
+K17-7d,"Panel B, Regression, with lnYearsListed and lnAssets: two-sided permutation p (stars)",0.046,0.0456,PASS
+K17-8d,"Panel B, Regression, and platform type: two-sided permutation p (stars)",0.106,0.1062,PASS
+K17-T51-1,"Table 5.1 TakeRate, Tokopedia",0.025,0.024816,PASS
+K17-T51-2,"Table 5.1 TakeRate, Shopee, Indonesia",0.1,0.1,PASS
+K17-T51-3,"Table 5.1 TakeRate, Grab, Indonesia",0.112,0.112423,PASS
+K17-T51-4,"Table 5.1 TakeRate, Total",0.073,0.073148,PASS
+K17-T52-idn-N,"Table 5.2 TakeRate row, idn, N",20.0,20.0,PASS
+K17-T52-idn-Mean,"Table 5.2 TakeRate row, idn, Mean",0.066,0.066104,PASS
+K17-T52-idn-P50,"Table 5.2 TakeRate row, idn, P50",0.028,0.028081,PASS
+K17-T52-idn-SD,"Table 5.2 TakeRate row, idn, SD",0.055,0.055143,PASS
+K17-T52-foreign-N,"Table 5.2 TakeRate row, foreign, N",193.0,193.0,PASS
+K17-T52-foreign-Mean,"Table 5.2 TakeRate row, foreign, Mean",0.189,0.188831,PASS
+K17-T52-foreign-P50,"Table 5.2 TakeRate row, foreign, P50",0.154,0.153733,PASS
+K17-T52-foreign-SD,"Table 5.2 TakeRate row, foreign, SD",0.127,0.126512,PASS
+K17-T58-1a,"Table 5.8 CountLead, 2022 to 2023 (upper end)",17.042,17.042,PASS
+K17-T58-2a,"Table 5.8 CountLead, 2023 to 2024, first count for 2023 (upper end)",13.767,13.767,PASS
+K17-T58-3a,"Table 5.8 CountLead, 2023 to 2024, other count for 2023 (upper end)",7.156,7.156,PASS
+K17-T58-4a,"Table 5.8 CountLead, Panel B, no seller stopped (upper end)",3.032,3.032,PASS
+K17-T58-4b,"Table 5.8 CountLead, Panel B, no seller stopped (lower end)",2.287,2.287,PASS
+K17-T58-5a,"Table 5.8 CountLead, Panel B, sellers stopped at 5 percent a year (upper end)",-4.216,-4.216,PASS
+K17-T58-5b,"Table 5.8 CountLead, Panel B, sellers stopped at 5 percent a year (lower end)",-5.384,-5.384,PASS
+K17-C1-1a,Table C1 new row 1: Indonesian and regional median,0.224,0.224496,PASS
+K17-C1-1b,Table C1 new row 1: foreign median,0.076,0.076126,PASS
+K17-C1-1c,Table C1 new row 1: one-sided Mann-Whitney p,0.029,0.028571,PASS
+K17-C1-1d,Table C1 new row 1: one-sided shuffle p,0.098,0.098214,PASS
+K17-C1-2a,Table C1 new row 2: Indonesian and regional median,0.224,0.224496,PASS
+K17-C1-2b,Table C1 new row 2: foreign median,0.059,0.058658,PASS
+K17-C1-2c,Table C1 new row 2: one-sided Mann-Whitney p,0.008,0.007863,PASS
+K17-C1-2d,Table C1 new row 2: one-sided shuffle p,0.035,0.035214,PASS
+K17-main-p,Main test exact one-sided permutation p (printed 0.010 in Table C1),0.00997,0.009971,PASS

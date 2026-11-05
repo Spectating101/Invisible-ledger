@@ -1,0 +1,128 @@
+{
+ "A_exact": {
+  "firms_idn": 5,
+  "firms_foreign": 27,
+  "median_idn": 0.22449646656812128,
+  "median_foreign": 0.06166478356326688,
+  "difference_in_medians": 0.1628316830048544,
+  "splits_enumerated": 201376,
+  "exact_permutation_p": 0.00997139679008422,
+  "exact_mannwhitney_p": 0.0031185444144287305,
+  "U": 118.0,
+  "committed_normal_approx_p": 0.0038
+ },
+ "B_size": {
+  "hodges_lehmann_shift": 0.12687903294931296,
+  "ci95_low": 0.043409752662630474,
+  "ci95_high": 0.20968670229026398,
+  "interval_method": "inversion of the exact two-sided Mann-Whitney test at 5%, coverage at least 95%",
+  "ratio_of_medians": 3.640594413791986,
+  "ratio_bootstrap_ci95": [
+   1.4706008885671797,
+   11.053635760499047
+  ],
+  "ratio_bootstrap_note": "firms resampled within group, 20,000 draws; unstable with 5 platforms"
+ },
+ "C_sea_regional": {
+  "firms_idn": 6,
+  "firms_foreign": 26,
+  "median_idn": 0.23090124737605006,
+  "median_foreign": 0.06082705647704195,
+  "exact_permutation_p": 0.0004027843988911842,
+  "exact_mannwhitney_p": 0.00032884863251937777
+ },
+ "D_drop_two": {
+  "cases": [
+   {
+    "dropped": [
+     "Blibli 3P Retail",
+     "Bukalapak Group"
+    ],
+    "median_idn": 0.23730602818397883,
+    "exact_mannwhitney_p": 0.013054187192118226
+   },
+   {
+    "dropped": [
+     "Blibli 3P Retail",
+     "GoTo on-demand"
+    ],
+    "median_idn": 0.23730602818397883,
+    "exact_mannwhitney_p": 0.007635467980295567
+   },
+   {
+    "dropped": [
+     "Blibli 3P Retail",
+     "Grab on-demand"
+    ],
+    "median_idn": 0.14719147869412152,
+    "exact_mannwhitney_p": 0.03620689655172414
+   },
+   {
+    "dropped": [
+     "Blibli 3P Retail",
+     "Tokopedia e-commerce segment"
+    ],
+    "median_idn": 0.14719147869412152,
+    "exact_mannwhitney_p": 0.04285714285714286
+   },
+   {
+    "dropped": [
+     "Bukalapak Group",
+     "GoTo on-demand"
+    ],
+    "median_idn": 0.23730602818397883,
+    "exact_mannwhitney_p": 0.0017241379310344827
+   },
+   {
+    "dropped": [
+     "Bukalapak Group",
+     "Grab on-demand"
+    ],
+    "median_idn": 0.22449646656812128,
+    "exact_mannwhitney_p": 0.01650246305418719
+   },
+   {
+    "dropped": [
+     "Bukalapak Group",
+     "Tokopedia e-commerce segment"
+    ],
+    "median_idn": 0.22449646656812128,
+    "exact_mannwhitney_p": 0.020443349753694582
+   },
+   {
+    "dropped": [
+     "GoTo on-demand",
+     "Grab on-demand"
+    ],
+    "median_idn": 0.22449646656812128,
+    "exact_mannwhitney_p": 0.010098522167487686
+   },
+   {
+    "dropped": [
+     "GoTo on-demand",
+     "Tokopedia e-commerce segment"
+    ],
+    "median_idn": 0.22449646656812128,
+    "exact_mannwhitney_p": 0.013054187192118226
+   },
+   {
+    "dropped": [
+     "Grab on-demand",
+     "Tokopedia e-commerce segment"
+    ],
+    "median_idn": 0.14719147869412152,
+    "exact_mannwhitney_p": 0.05024630541871921
+   }
+  ],
+  "worst_p": 0.05024630541871921,
+  "best_p": 0.0017241379310344827
+ },
+ "E_young_only": {
+  "rule": "firm-years up to 5 years after listing (listing years as in h1_extended.py); platforms with at least 2 such pairs",
+  "firms_idn": 4,
+  "firms_foreign": 18,
+  "median_idn": 0.1858439726311214,
+  "median_foreign": 0.0687167172458096,
+  "exact_mannwhitney_p": 0.04907723855092276
+ }
+}

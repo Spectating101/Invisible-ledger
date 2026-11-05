@@ -9,7 +9,7 @@ Before doing any thesis work in this repository, read:
 5. `CANONICAL_ARTIFACTS.md`
 6. `docs/CURRENT_STATUS.md` (September groundwork state; superseded for the thesis by item 1)
 
-Latest session handoff (25 Oct 2026): `papers/thesis_2026-10/HANDOFF_2026-10-25.md`, with `KONG_NEXT_REPLY_PLAN.md` (prediction model and the two scenarios for Prof. Kong's next reply) and `KONG_COMMENTS_TRACE.md`.
+Latest session handoff (2 Nov 2026, after Prof. Kong's 1 Nov reply): `papers/thesis_2026-10/HANDOFF_2026-11-02.md` (read it first; it lists what is built, what was run, the open decisions and how to build and check). Earlier handoff (26 Oct 2026): `papers/thesis_2026-10/HANDOFF_2026-10-26.md` (read its section 0 first: the voice constraint outranks the advisor profile and the benchmark model). Earlier handoff (25 Oct 2026): `papers/thesis_2026-10/HANDOFF_2026-10-25.md`, with `KONG_NEXT_REPLY_PLAN.md` (prediction model and the two scenarios for Prof. Kong's next reply) and `KONG_COMMENTS_TRACE.md`.
 
 Important: the canonical GitHub artifact still points to the 27 September proposal because that is the examined proposal artifact. It is **not** the newest full thesis manuscript.
 

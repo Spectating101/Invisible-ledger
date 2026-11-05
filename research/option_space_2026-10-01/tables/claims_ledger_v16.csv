@@ -1,0 +1,24 @@
+id,claim,stated,recomputed,status
+K16-01,Table 5.3 column (4): observations,179.0,179.0,PASS
+K16-02,Table 5.3 column (4): platforms (clusters),31.0,31.0,PASS
+K16-03,Table 5.3 column (4): R-squared,0.759,0.759266,PASS
+K16-04,Table 5.3 column (4): slope on TransValueGrowth,0.971,0.971481,PASS
+K16-05,Table 5.3 column (4): IndonesiaRegion,0.329,0.329466,PASS
+K16-06,"Table 5.3 column (4): IndonesiaRegion x TransValueGrowth (the gap, about 0.55 in the text)",-0.552,-0.552352,PASS
+K16-07,Table 5.3 column (4): lnAssets,0.019,0.018856,PASS
+K16-08,Table 5.3 column (4): the gap is statistically significant at 1 percent,1.0,1.0,PASS
+K16-09,"Table 5.3 column (4): p-value, slope equal to 1",0.706,0.705529,PASS
+K16-10,"Quarterly test of H1: Mann-Whitney p (Appendix D, Chapter 7)",0.188,0.187879,PASS
+K16-11,"Table 5.3 wild-bootstrap p for the interaction, column (1)",0.428,0.4282,PASS
+K16-12,"Table 5.3 wild-bootstrap p, slope equal to 1, column (3)",0.43,0.43,PASS
+K16-13,"Take-rate moves with controls: permutation p (Chapter 7, 'about 2 times')",0.106,0.1062,PASS
+K16-14,"Take-rate change in points: Mann-Whitney p (Appendix C, Table C2 row)",0.652,0.651994,PASS
+K16-15,"Section 5.3, simple change, main sample: coefficient on transaction value (about 0.5)",0.48,0.477407,PASS
+K16-17,"Section 5.3, simple change, main sample: coefficient on the take rate (about 0.45)",0.45,0.446508,PASS
+K16-18,"Section 5.3, simple change, main sample: the gap (0.03)",0.03,0.030898,PASS
+K16-19,"Section 5.3, registered logs, main sample: coefficient on transaction value (about 0.6)",0.6,0.599941,PASS
+K16-20,"Section 5.3, registered logs, main sample: the gap (0.27)",0.27,0.265981,PASS
+K16-21,"Section 5.3, second run, registered logs: the gap (0.56)",0.56,0.558547,PASS
+K16-22,"Section 5.3, second run, simple change: the gap (0.30)",0.3,0.299694,PASS
+K16-23,"Table D1, M1: second run, simple change: one-sided p",0.222,0.222466,PASS
+K16-16,M1 main sample in logs: one-sided p that value exceeds take rate (Appendix D),0.202,0.202132,PASS

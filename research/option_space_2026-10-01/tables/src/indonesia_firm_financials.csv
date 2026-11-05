@@ -1,0 +1,40 @@
+entity,fiscal_year,field,value,unit,source_file,page,quote
+GoTo group,2022,total_assets,139216570,IDR million,sources/core_public_documents/goto_fy2022_annual_report.pdf,18,Jumlah Aset 139.216.570 155.137.033 30.108.570 Total Assets
+GoTo group,2022,total_liabilities,16493226,IDR million,sources/core_public_documents/goto_fy2022_annual_report.pdf,19,Jumlah Liabilitas 16.493.226 16.112.589 9.309.191 Total Liabilities
+GoTo group,2022,net_income,-40408492,IDR million,sources/core_public_documents/goto_fy2022_annual_report.pdf,20,Rugi Tahun Berjalan (40.408.492) (22.429.242) (16.735.217) Loss for the Year
+GoTo group,2023,total_assets,54097256,IDR million,sources/core_public_documents/goto_annual_report_2023.pdf,18,Jumlah Aset 54.097.256 139.216.570 155.137.033 Total Assets
+GoTo group,2023,total_liabilities,18377256,IDR million,sources/core_public_documents/goto_annual_report_2023.pdf,19,Jumlah Liabilitas 18.377.256 16.493.226 16.112.589 Total Liabilities
+GoTo group,2023,net_income,-90518726,IDR million,sources/core_public_documents/goto_annual_report_2023.pdf,20,Rugi Tahun Berjalan (90.518.726) (40.408.492) (22.429.242) Loss for the Year
+GoTo group,2024,total_assets,43207884,IDR million,broad_archive/raw/goto/0d0da5d33de8_LK_20GOTO_31_20Des_202024.pdf.pdf,13,"JUMLAH ASET 43,207,884 54,097,256 TOTAL ASSETS"
+GoTo group,2024,total_liabilities,12804083,IDR million,broad_archive/raw/goto/0d0da5d33de8_LK_20GOTO_31_20Des_202024.pdf.pdf,14,"JUMLAH LIABILITAS 12,804,083 18,377,256 TOTAL LIABILITIES"
+GoTo group,2024,net_income,-5464855,IDR million,broad_archive/raw/goto/0d0da5d33de8_LK_20GOTO_31_20Des_202024.pdf.pdf,15,"Rugi tahun berjalan (5,464,855) (90,518,726) Loss for the year"
+GoTo group,2025,total_assets,45757642,IDR million,broad_archive/raw/goto/2465c7fd75f9_LK_20GOTO_2031_20Dec_202025.pdf.pdf,15,"JUMLAH ASET 45,757,642 43,207,884 TOTAL ASSETS"
+GoTo group,2025,total_liabilities,17045985,IDR million,broad_archive/raw/goto/2465c7fd75f9_LK_20GOTO_2031_20Dec_202025.pdf.pdf,16,"JUMLAH LIABILITAS 17,045,985 12,804,083 TOTAL LIABILITIES"
+GoTo group,2025,net_income,-1501685,IDR million,broad_archive/raw/goto/2465c7fd75f9_LK_20GOTO_2031_20Dec_202025.pdf.pdf,17,"Rugi tahun berjalan (1,501,685) (5,464,855) Loss for the year"
+Bukalapak,2020,total_assets,2593657,IDR million,sources/core_public_documents/bukalapak_ar2022_mirror.pdf,10,"Total Aset 27.406.405 26.615.550 2.593.657 Total Assets (2022, 2021, 2020)"
+Bukalapak,2020,total_liabilities,985822,IDR million,sources/core_public_documents/bukalapak_ar2022_mirror.pdf,10,"Total Liabilitas 907.921 3.119.931 985.822 Total Liabilities (2022, 2021, 2020)"
+Bukalapak,2020,net_income,-1349042,IDR million,sources/core_public_documents/bukalapak_ar2022_mirror.pdf,10,Laba (Rugi) Tahun Berjalan 1.977.594 (1.675.744) (1.349.042) Income (Loss) for the Years
+Bukalapak,2021,total_assets,26615550,IDR million,sources/core_public_documents/bukalapak_ar2022_mirror.pdf,10,"Total Aset 27.406.405 26.615.550 2.593.657 Total Assets (2022, 2021, 2020)"
+Bukalapak,2021,total_liabilities,3119931,IDR million,sources/core_public_documents/bukalapak_ar2022_mirror.pdf,10,"Total Liabilitas 907.921 3.119.931 985.822 Total Liabilities (2022, 2021, 2020)"
+Bukalapak,2021,net_income,-1675744,IDR million,sources/core_public_documents/bukalapak_ar2022_mirror.pdf,10,Laba (Rugi) Tahun Berjalan 1.977.594 (1.675.744) (1.349.042) Income (Loss) for the Years
+Bukalapak,2022,total_assets,27406405,IDR million,sources/core_public_documents/bukalapak_ar2022_mirror.pdf,10,"Total Aset 27.406.405 26.615.550 2.593.657 Total Assets (2022, 2021, 2020)"
+Bukalapak,2022,total_liabilities,907921,IDR million,sources/core_public_documents/bukalapak_ar2022_mirror.pdf,10,"Total Liabilitas 907.921 3.119.931 985.822 Total Liabilities (2022, 2021, 2020)"
+Bukalapak,2022,net_income,1977594,IDR million,sources/core_public_documents/bukalapak_ar2022_mirror.pdf,10,Laba (Rugi) Tahun Berjalan 1.977.594 (1.675.744) (1.349.042) Income (Loss) for the Years
+Bukalapak,2023,total_assets,26124777,IDR million,sources/core_public_documents/bukalapak_ar2023_mirror.pdf,10,"Total Aset | Total Assets 26.124.777 27.406.405 26.615.550 (2023, 2022, 2021)"
+Bukalapak,2023,total_liabilities,792029,IDR million,sources/core_public_documents/bukalapak_ar2023_mirror.pdf,10,"Total Liabilitas | Total Liabilities 792.029 907.921 3.119.931 (2023, 2022, 2021)"
+Bukalapak,2023,net_income,-1377544,IDR million,sources/core_public_documents/bukalapak_ar2023_mirror.pdf,11,(Rugi) Laba Tahun Berjalan | (Loss) Income for the Years (1.377.544) 1.977.594 (1.675.744)
+Blibli,2021,total_assets,18389454,IDR million,broad_archive/raw/blibli/9600cf714e2c_FS-Consolidated_Global-Digital-Niaga_Dec-2022.pdf.pdf,14,"TOTAL ASET 14.076.794 18.389.454 TOTAL ASSETS (2022, 2021)"
+Blibli,2021,total_liabilities,8304395,IDR million,broad_archive/raw/blibli/9600cf714e2c_FS-Consolidated_Global-Digital-Niaga_Dec-2022.pdf.pdf,15,"TOTAL LIABILITAS 3.594.978 8.304.395 TOTAL LIABILITIES (2022, 2021)"
+Blibli,2021,net_income,-3356939,IDR million,broad_archive/raw/blibli/9600cf714e2c_FS-Consolidated_Global-Digital-Niaga_Dec-2022.pdf.pdf,17,"RUGI TAHUN BERJALAN (5.536.305) (3.356.939) LOSS FOR THE YEAR (2022, 2021)"
+Blibli,2022,total_assets,14076794,IDR million,broad_archive/raw/blibli/9600cf714e2c_FS-Consolidated_Global-Digital-Niaga_Dec-2022.pdf.pdf,14,"TOTAL ASET 14.076.794 18.389.454 TOTAL ASSETS (2022, 2021)"
+Blibli,2022,total_liabilities,3594978,IDR million,broad_archive/raw/blibli/9600cf714e2c_FS-Consolidated_Global-Digital-Niaga_Dec-2022.pdf.pdf,15,"TOTAL LIABILITAS 3.594.978 8.304.395 TOTAL LIABILITIES (2022, 2021)"
+Blibli,2022,net_income,-5536305,IDR million,broad_archive/raw/blibli/9600cf714e2c_FS-Consolidated_Global-Digital-Niaga_Dec-2022.pdf.pdf,17,"RUGI TAHUN BERJALAN (5.536.305) (3.356.939) LOSS FOR THE YEAR (2022, 2021)"
+Blibli,2023,total_assets,12840932,IDR million,broad_archive/raw/blibli/102c3b780958_FS-Consolidated_Global-Digital-Niaga_Dec-2024.pdf.pdf,14,"TOTAL ASET 16.163.344 12.840.932 TOTAL ASSETS (2024, 2023)"
+Blibli,2023,total_liabilities,4999164,IDR million,broad_archive/raw/blibli/102c3b780958_FS-Consolidated_Global-Digital-Niaga_Dec-2024.pdf.pdf,15,"TOTAL LIABILITAS 6.348.380 4.999.164 TOTAL LIABILITIES (2024, 2023)"
+Blibli,2023,net_income,-3681262,IDR million,broad_archive/raw/blibli/102c3b780958_FS-Consolidated_Global-Digital-Niaga_Dec-2024.pdf.pdf,16,"RUGI TAHUN BERJALAN (2.530.715) (3.681.262) LOSS FOR THE YEAR (2024, 2023)"
+Blibli,2024,total_assets,16163344,IDR million,broad_archive/raw/blibli/102c3b780958_FS-Consolidated_Global-Digital-Niaga_Dec-2024.pdf.pdf,14,"TOTAL ASET 16.163.344 12.840.932 TOTAL ASSETS (2024, 2023)"
+Blibli,2024,total_liabilities,6348380,IDR million,broad_archive/raw/blibli/102c3b780958_FS-Consolidated_Global-Digital-Niaga_Dec-2024.pdf.pdf,15,"TOTAL LIABILITAS 6.348.380 4.999.164 TOTAL LIABILITIES (2024, 2023)"
+Blibli,2024,net_income,-2530715,IDR million,broad_archive/raw/blibli/102c3b780958_FS-Consolidated_Global-Digital-Niaga_Dec-2024.pdf.pdf,16,"RUGI TAHUN BERJALAN (2.530.715) (3.681.262) LOSS FOR THE YEAR (2024, 2023)"
+Blibli,2025,total_assets,17800778,IDR million,broad_archive/raw/blibli/e031ec1b2cf6_FS-Consolidated_Global-Digital-Niaga_Dec-2025.pdf.pdf,14,"TOTAL ASET 17.800.778 16.163.344 TOTAL ASSETS (2025, 2024)"
+Blibli,2025,total_liabilities,8346445,IDR million,broad_archive/raw/blibli/e031ec1b2cf6_FS-Consolidated_Global-Digital-Niaga_Dec-2025.pdf.pdf,15,"TOTAL LIABILITAS 8.346.445 6.348.380 TOTAL LIABILITIES (2025, 2024)"
+Blibli,2025,net_income,-2301882,IDR million,broad_archive/raw/blibli/e031ec1b2cf6_FS-Consolidated_Global-Digital-Niaga_Dec-2025.pdf.pdf,16,"RUGI TAHUN BERJALAN (2.301.882) (2.530.715) LOSS FOR THE YEAR (2025, 2024)"

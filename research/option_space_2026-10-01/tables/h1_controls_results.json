@@ -1,0 +1,192 @@
+{
+ "A1_interaction_with_controls": [
+  {
+   "spec": "Table 5.3 column (1)",
+   "year_effects": false,
+   "n": 181,
+   "clusters": 31,
+   "slope_foreign": 0.985766392707609,
+   "interaction": -0.5869962162724248,
+   "interaction_se": 0.15805298964007097,
+   "interaction_p_cluster": 0.0008327201236492982,
+   "interaction_se_hc1": 0.26971685615528807,
+   "interaction_p_hc1": 0.029529671146257853,
+   "interaction_p_wild": 0.4282
+  },
+  {
+   "spec": "Table 5.3 column (1)",
+   "year_effects": true,
+   "n": 181,
+   "clusters": 31,
+   "slope_foreign": 0.9829501284943601,
+   "interaction": -0.5693182994567438,
+   "interaction_se": 0.16717148988091468,
+   "interaction_p_cluster": 0.0018954830387759437,
+   "interaction_se_hc1": 0.2984450607075103,
+   "interaction_p_hc1": 0.056440984157330815,
+   "interaction_p_wild": 0.4334
+  },
+  {
+   "spec": "+ years since listing and size",
+   "year_effects": false,
+   "n": 179,
+   "clusters": 31,
+   "slope_foreign": 0.9738119588102835,
+   "interaction": -0.5674633236855382,
+   "interaction_se": 0.1583743075275021,
+   "interaction_p_cluster": 0.0011836497886806086,
+   "interaction_se_hc1": 0.2666791206553839,
+   "interaction_p_hc1": 0.033346363607438444,
+   "interaction_p_wild": 0.4222
+  },
+  {
+   "spec": "+ years since listing and size",
+   "year_effects": true,
+   "n": 179,
+   "clusters": 31,
+   "slope_foreign": 0.9723485188091981,
+   "interaction": -0.550315438221408,
+   "interaction_se": 0.16853246493780474,
+   "interaction_p_cluster": 0.0027350437136670577,
+   "interaction_se_hc1": 0.29645679564314864,
+   "interaction_p_hc1": 0.06340951721942767,
+   "interaction_p_wild": 0.439
+  },
+  {
+   "spec": "+ platform type",
+   "year_effects": false,
+   "n": 179,
+   "clusters": 31,
+   "slope_foreign": 0.9714813131090793,
+   "interaction": -0.55235246576873,
+   "interaction_se": 0.16602941964722592,
+   "interaction_p_cluster": 0.0023303331516072705,
+   "interaction_se_hc1": 0.2665768731031833,
+   "interaction_p_hc1": 0.03826362743742914,
+   "interaction_p_wild": 0.3978
+  },
+  {
+   "spec": "+ platform type",
+   "year_effects": true,
+   "n": 179,
+   "clusters": 31,
+   "slope_foreign": 0.9703198647422412,
+   "interaction": -0.540637148501824,
+   "interaction_se": 0.17382226969023332,
+   "interaction_p_cluster": 0.004076190937614462,
+   "interaction_se_hc1": 0.29395098594785785,
+   "interaction_p_hc1": 0.06588452666731683,
+   "interaction_p_wild": 0.4102
+  },
+  {
+   "spec": "+ home-market macro variables",
+   "year_effects": false,
+   "n": 156,
+   "clusters": 29,
+   "slope_foreign": 0.9812622760691954,
+   "interaction": -0.5646771829917853,
+   "interaction_se": 0.17527704286379603,
+   "interaction_p_cluster": 0.003223586517845278,
+   "interaction_se_hc1": 0.2681094564705108,
+   "interaction_p_hc1": 0.0351918263993548,
+   "interaction_p_wild": 0.3748
+  },
+  {
+   "spec": "+ home-market macro variables",
+   "year_effects": true,
+   "n": 156,
+   "clusters": 29,
+   "slope_foreign": 0.9661313762632,
+   "interaction": -0.5233241067432248,
+   "interaction_se": 0.23306969431397498,
+   "interaction_p_cluster": 0.0328249510758335,
+   "interaction_se_hc1": 0.32393314159247827,
+   "interaction_p_hc1": 0.10619570286347575,
+   "interaction_p_wild": 0.4924
+  }
+ ],
+ "A2_indonesian_slope": {
+  "n": 15,
+  "clusters": 5,
+  "slope": 0.3987701764351841,
+  "se": 0.15920433627370564,
+  "p_slope_eq_1_cluster_t": 0.01949520584391493,
+  "p_slope_eq_1_wild_webb": 0.43,
+  "leave_one_platform_out": [
+   {
+    "dropped": "Blibli 3P Retail",
+    "slope": 0.9061986756672775
+   },
+   {
+    "dropped": "Bukalapak Group",
+    "slope": 0.4002116573800401
+   },
+   {
+    "dropped": "GoTo on-demand",
+    "slope": 0.2708181756974003
+   },
+   {
+    "dropped": "Grab on-demand",
+    "slope": 0.39259218109943617
+   },
+   {
+    "dropped": "Tokopedia e-commerce segment",
+    "slope": 0.4276855184041225
+   }
+  ],
+  "slope_unwinsorised": 0.6045079374287395
+ },
+ "A3_move_size_with_controls": {
+  "median_move_idn": 0.22449646656812128,
+  "median_move_foreign": 0.06451273852920353,
+  "rows": [
+   {
+    "controls": "no controls",
+    "platforms": 31,
+    "indonesian_regional": 5,
+    "ln_ratio": 1.2092509727976435,
+    "ratio": 3.3509737418091965,
+    "hc3_se": 0.3869494599630271,
+    "p_permutation": 0.0149
+   },
+   {
+    "controls": "years since listing and size",
+    "platforms": 31,
+    "indonesian_regional": 5,
+    "ln_ratio": 0.8815970923159422,
+    "ratio": 2.4147532121959743,
+    "hc3_se": 0.4088149992047486,
+    "p_permutation": 0.0456
+   },
+   {
+    "controls": "and platform type",
+    "platforms": 31,
+    "indonesian_regional": 5,
+    "ln_ratio": 0.7128167965812282,
+    "ratio": 2.0397286750442496,
+    "hc3_se": 0.4677528566670812,
+    "p_permutation": 0.1062
+   }
+  ]
+ },
+ "A4_like_with_like": {
+  "marketplaces_only": {
+   "indonesian_regional": 3,
+   "foreign": 13,
+   "median_idn": 0.22449646656812128,
+   "median_foreign": 0.07612638650500347,
+   "ratio": 2.9489967523069818,
+   "p_mann_whitney_one_sided": 0.02857142857142857,
+   "p_exact_permutation": 0.09821428571428571
+  },
+  "all_except_on_demand": {
+   "indonesian_regional": 3,
+   "foreign": 24,
+   "median_idn": 0.22449646656812128,
+   "median_foreign": 0.0586578633045452,
+   "ratio": 3.8272186186285073,
+   "p_mann_whitney_one_sided": 0.007863247863247862,
+   "p_exact_permutation": 0.035213675213675216
+  }
+ }
+}

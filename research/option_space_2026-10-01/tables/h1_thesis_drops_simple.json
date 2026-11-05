@@ -1,0 +1,30 @@
+{
+ "all 27": {
+  "foreign_platforms": 27,
+  "median_indonesia": 0.2245,
+  "median_foreign": 0.0617,
+  "mannwhitney_p": 0.0031,
+  "shuffle_p": 0.0088
+ },
+ "without Ozon": {
+  "foreign_platforms": 26,
+  "median_indonesia": 0.2245,
+  "median_foreign": 0.0608,
+  "mannwhitney_p": 0.0024,
+  "shuffle_p": 0.0103
+ },
+ "without Zalando": {
+  "foreign_platforms": 26,
+  "median_indonesia": 0.2245,
+  "median_foreign": 0.0645,
+  "mannwhitney_p": 0.0037,
+  "shuffle_p": 0.0102
+ },
+ "without Ozon and Zalando": {
+  "foreign_platforms": 25,
+  "median_indonesia": 0.2245,
+  "median_foreign": 0.0617,
+  "mannwhitney_p": 0.0029,
+  "shuffle_p": 0.0124
+ }
+}

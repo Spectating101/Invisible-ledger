@@ -11,11 +11,13 @@ Inputs (read only): ../tables/h1_extended_firms.csv (one median |dln take rate| 
                     ../tables/spinoff_panel.csv (for the Yatra variant without its IFRS 15 break year).
 Run from this folder: python3 incentive_accounting_check.py  -> prints JSON; writes nothing."""
 import json, pathlib
+import os
+SUF = "_simple" if os.environ.get("H1_MEASURE") == "simple" else ""   # 29 Oct: H1_MEASURE=simple reruns with the simple percentage change and writes *_simple files
 import numpy as np, pandas as pd
 from scipy import stats
 
 HERE = pathlib.Path(__file__).parent
-F = pd.read_csv(HERE.parent / "tables/h1_extended_firms.csv")
+F = pd.read_csv(HERE.parent / f"tables/h1_extended_firms{SUF}.csv")
 S = pd.read_csv(HERE.parent / "tables/spinoff_panel.csv")
 
 CLASS = {

@@ -1,7 +1,7 @@
 {
  "foreign_firms_with_both_windows": 15,
- "median_within_3_years": 0.0697367482680566,
- "median_later": 0.08370194401542934,
+ "median_within_3_years": 0.06973674826805665,
+ "median_later": 0.08370194401542944,
  "firms_larger_within_3_years": 9,
  "wilcoxon_one_sided_p": 0.244354248046875,
  "firms": {

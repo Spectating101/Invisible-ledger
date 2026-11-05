@@ -56,10 +56,10 @@ setfont(by["heading 4"], 12, True, False); para(by["heading 4"], M, 1.3, 8, 3, L
 setfont(by["footnote text"], 10); para(by["footnote text"], M, 1.0, 0, 2, L)
 fh = get_or_make("Front Heading"); setfont(fh, 16, True, False); para(fh, M, 1.3, 0, 24, C, True, True)
 fs = get_or_make("Field Slot"); setfont(fs, 12); para(fs, M, 1.0, 0, 0, L)
-tc = get_or_make("Table Caption"); setfont(tc, 11, False, False); para(tc, M, 1.15, 12, 4, L, True)
-fc = get_or_make("Figure Caption"); setfont(fc, 11, False, False); para(fc, M, 1.15, 4, 3, L)
+tc = get_or_make("Table Caption"); setfont(tc, 11, False, False); para(tc, M, 1.15, 12, 4, J, True)
+fc = get_or_make("Figure Caption"); setfont(fc, 11, False, False); para(fc, M, 1.15, 4, 3, J)
 tn = get_or_make("Table Note"); setfont(tn, 9.5, False, False); para(tn, M, 1.1, 2, 12, J)
-tn.paragraph_format.alignment = L
+tn.paragraph_format.alignment = J      # justified like the body (Prof. Kong, 28 Oct #2400)
 # cover (YZU template A1, Chinese only), title page (A2) and the English abstract header (A6)
 CJK = "DFKai-SB"
 def cjk(st):

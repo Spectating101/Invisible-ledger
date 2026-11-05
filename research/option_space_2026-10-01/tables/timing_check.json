@@ -2,8 +2,8 @@
  "2022-23": {
   "Foreign, high-income markets": {
    "firms_with_both": 14,
-   "median_in_window": 0.048983070447651794,
-   "median_other_years": 0.040733595726709274,
+   "median_in_window": 0.04898307044765188,
+   "median_other_years": 0.040733595726709315,
    "firms_larger_in_window": 7,
    "wilcoxon_one_sided_p": 0.61956787109375,
    "firms": {
@@ -68,7 +68,7 @@
   "Foreign, lower-income markets": {
    "firms_with_both": 7,
    "median_in_window": 0.141560404844004,
-   "median_other_years": 0.1417793687271159,
+   "median_other_years": 0.14177936872711594,
    "firms_larger_in_window": 2,
    "wilcoxon_one_sided_p": 0.65625,
    "firms": {
@@ -104,8 +104,8 @@
   },
   "Indonesia and region": {
    "firms_with_both": 4,
-   "median_in_window": 0.3807262976971565,
-   "median_other_years": 0.08505821398701957,
+   "median_in_window": 0.38072629769715643,
+   "median_other_years": 0.08505821398701954,
    "firms_larger_in_window": 3,
    "firms": {
     "Blibli 3P Retail": [
@@ -130,8 +130,8 @@
  "2022-24": {
   "Foreign, high-income markets": {
    "firms_with_both": 14,
-   "median_in_window": 0.044632255729267004,
-   "median_other_years": 0.05230299667633865,
+   "median_in_window": 0.044632255729267066,
+   "median_other_years": 0.0523029966763387,
    "firms_larger_in_window": 5,
    "wilcoxon_one_sided_p": 0.85211181640625,
    "firms": {
@@ -195,7 +195,7 @@
   },
   "Foreign, lower-income markets": {
    "firms_with_both": 7,
-   "median_in_window": 0.0812198083120491,
+   "median_in_window": 0.08121980831204911,
    "median_other_years": 0.20210708787993947,
    "firms_larger_in_window": 1,
    "wilcoxon_one_sided_p": 0.9609375,

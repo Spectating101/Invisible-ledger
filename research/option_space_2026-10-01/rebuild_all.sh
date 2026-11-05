@@ -64,9 +64,25 @@ step claims_ledger_v13.py      # H2 coverage scenarios and H1 exact inference
 step build_regression_panel.py # platform-year panel in US dollars for Prof. Kong's regressions (25 Oct; inputs committed: WDI, BIS, SEC total assets)
 step kong_regressions.py       # summary statistics, correlations, H1 in growth, OLS with clustered errors and wild bootstrap (exploratory, 25 Oct)
 step h1_simple_change.py       # H1 take-rate test with the simple percentage change (exploratory, 25 Oct)
+step h1_controls_h2_province.py   # 26 Oct: H1 with controls and small-cluster p-values (public data); the province part (B) needs the licensed BPS files and runs only with --f2023 and --f2024 on the researcher's machine
+step h1_slope_randomization.py   # 26 Oct: exact randomization test of the slope gap, because the wild bootstrap fails with five treated clusters
+step indonesia_determinants.py        # 26 Oct: the Indonesian-platform sample in annual form (Table 5.5, Tables B7 and B8); needs tables/src/indonesia_firm_financials.csv, committed
+step indonesia_sample_sensitivity.py   # 27 Oct: Table 5.5 on wider Indonesian samples (Table C10); needs tables/src/indonesia_extra_rows_kong_27oct.csv
+# 27 Oct: m1_simple_change.py (Table C11, the market-value test with simple percentage changes) needs the licensed LSEG market values: python3 m1_simple_change.py <mcap_reporting_ccy.csv>; its committed result is read by the ledger
 step claims_ledger_v14.py      # numbers of the three scripts above
+step kong_tables_28oct.py      # 28 Oct: Prof. Kong's Tables 4 and 5 (24 and 34 platform-years) with the wild-bootstrap row, Tables B7 and B8, Table C10; inputs tables/src/kong_*_27oct.csv
+step claims_ledger_v15.py      # numbers of Tables 5.5, 5.6, B7, B8, C10
+step claims_ledger_v16.py      # numbers added on 28 Oct: Table 5.3 column (4), exact p-values, the simple-change market-value results
+step table_glance_2nov.py      # 2 Nov: display statistics that put the comparison on the table (Panel B medians and stars, TakeRate, means, CountLead); registered as G1
+step claims_ledger_v17.py      # numbers of those display statistics
+step take_rate_bounds_3nov.py  # 3 Nov: bounds on the three-platform take rate (Table 5.1 text); registered as G2
+step effects_per_sd_3nov.py     # 3 Nov: effects per standard deviation (Table 5.6, column 1); registered as G3
+step baseline_applied_3nov.py     # 3 Nov: ROA and DebtRatio in Tables 5.4 and 5.5 (registered as G4; applies W2)
+step panelb_controls_4nov.py        # 4 Nov: Panel B regression row with ROA and DebtRatio (registered as G5)
+step controls_cols23_4nov.py       # 4 Nov: G6, controls in Table 5.4 columns (2) and (3) and ROA and DebtRatio in Table 5.3 (prepared, not in the thesis yet)
+step claims_ledger_v18.py      # numbers of those bounds
 echo "== ledgers"; "$PY" - <<'PYEOF'
 import pandas as pd
-for f in ("tables/claims_ledger.csv", "tables/claims_ledger_v2.csv", "tables/claims_ledger_v3.csv", "tables/claims_ledger_v4.csv", "tables/claims_ledger_v5.csv", "tables/claims_ledger_v6.csv", "tables/claims_ledger_v7.csv", "tables/claims_ledger_v8.csv", "tables/claims_ledger_v9.csv", "tables/claims_ledger_v10.csv", "tables/claims_ledger_v11.csv", "tables/claims_ledger_v12.csv", "tables/claims_ledger_v13.csv", "tables/claims_ledger_v14.csv"):
+for f in ("tables/claims_ledger.csv", "tables/claims_ledger_v2.csv", "tables/claims_ledger_v3.csv", "tables/claims_ledger_v4.csv", "tables/claims_ledger_v5.csv", "tables/claims_ledger_v6.csv", "tables/claims_ledger_v7.csv", "tables/claims_ledger_v8.csv", "tables/claims_ledger_v9.csv", "tables/claims_ledger_v10.csv", "tables/claims_ledger_v11.csv", "tables/claims_ledger_v12.csv", "tables/claims_ledger_v13.csv", "tables/claims_ledger_v14.csv", "tables/claims_ledger_v15.csv", "tables/claims_ledger_v16.csv", "tables/claims_ledger_v17.csv", "tables/claims_ledger_v18.csv"):
     d = pd.read_csv(f); print(f, d.status.value_counts().to_dict())
 PYEOF

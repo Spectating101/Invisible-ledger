@@ -4,7 +4,7 @@
   "firms_a": 5,
   "firms_b": 8,
   "median_a": 0.2011112997330038,
-  "median_b": 0.055468705405266605,
+  "median_b": 0.05546870540526664,
   "mannwhitney_p": 0.022533022533022536,
   "permutation_p": 0.0497
  },
@@ -13,7 +13,7 @@
   "firms_a": 5,
   "firms_b": 19,
   "median_a": 0.2011112997330038,
-  "median_b": 0.0697367482680566,
+  "median_b": 0.06973674826805665,
   "mannwhitney_p": 0.004634857895727461,
   "permutation_p": 0.0175
  },
@@ -22,7 +22,7 @@
   "firms_a": 5,
   "firms_b": 27,
   "median_a": 0.2011112997330038,
-  "median_b": 0.0615229845641427,
+  "median_b": 0.061522984564142735,
   "mannwhitney_p": 0.0038187271571587474,
   "permutation_p": 0.0221
  },
@@ -35,36 +35,36 @@
   "young (<=5y listed)": {
    "firm_stage_cells_emerging": 15,
    "high": 11,
-   "median_emerging": 0.16249862632153733,
-   "median_high": 0.04585205872188265,
+   "median_emerging": 0.16249862632153744,
+   "median_high": 0.045852058721882694,
    "mannwhitney_p": 0.004061711652136748
   },
   "older": {
    "firm_stage_cells_emerging": 7,
    "high": 11,
-   "median_emerging": 0.0736862995357394,
-   "median_high": 0.0431059271803669,
+   "median_emerging": 0.07368629953573946,
+   "median_high": 0.043105927180366974,
    "mannwhitney_p": 0.0754462041226747
   },
   "all": {
    "firm_stage_cells_emerging": 22,
    "high": 22,
-   "median_emerging": 0.1314125901182272,
-   "median_high": 0.04455215110865522,
+   "median_emerging": 0.13141259011822723,
+   "median_high": 0.04455215110865529,
    "mannwhitney_p": 0.0003471824786606917
   },
   "young (<=5y listed) ex-Indonesia": {
    "emerging": 10,
    "high": 11,
-   "median_emerging": 0.14400352181946038,
-   "median_high": 0.04585205872188265,
+   "median_emerging": 0.14400352181946047,
+   "median_high": 0.045852058721882694,
    "mannwhitney_p": 0.031015520907682056
   },
   "older ex-Indonesia": {
    "emerging": 7,
    "high": 11,
-   "median_emerging": 0.0736862995357394,
-   "median_high": 0.0431059271803669,
+   "median_emerging": 0.07368629953573946,
+   "median_high": 0.043105927180366974,
    "mannwhitney_p": 0.0754462041226747
   },
   "discount_to_revenue_L_firm_medians": [

@@ -1,0 +1,167 @@
+{
+ "panelB": {
+  "rows": [
+   {
+    "label": "Main test",
+    "p_two_sided_abs_difference": 0.00997139679008422,
+    "n_idn": 5,
+    "n_foreign": 27,
+    "median_idn": 0.22449646656812128,
+    "median_foreign": 0.06166478356326688,
+    "ratio": 3.640594413791986,
+    "p_one_sided": 0.00997139679008422,
+    "p_two_sided": 0.01994279358016844,
+    "splits": 201376
+   },
+   {
+    "label": "Against the 8 foreign platforms chosen first",
+    "p_two_sided_abs_difference": 0.045066045066045064,
+    "n_idn": 5,
+    "n_foreign": 8,
+    "median_idn": 0.22449646656812128,
+    "median_foreign": 0.05578921751405619,
+    "ratio": 4.024011745846032,
+    "p_one_sided": 0.037296037296037296,
+    "p_two_sided": 0.07459207459207459,
+    "splits": 1287
+   },
+   {
+    "label": "Sea counted as regional",
+    "p_two_sided_abs_difference": 0.0004027843988911842,
+    "n_idn": 6,
+    "n_foreign": 26,
+    "median_idn": 0.23090124737605006,
+    "median_foreign": 0.06082705647704195,
+    "ratio": 3.7960286219537758,
+    "p_one_sided": 0.0004027843988911842,
+    "p_two_sided": 0.0008055687977823684,
+    "splits": 906192
+   },
+   {
+    "label": "Marketplaces only",
+    "p_two_sided_abs_difference": 0.09821428571428571,
+    "n_idn": 3,
+    "n_foreign": 13,
+    "median_idn": 0.22449646656812128,
+    "median_foreign": 0.07612638650500347,
+    "ratio": 2.9489967523069818,
+    "p_one_sided": 0.09821428571428571,
+    "p_two_sided": 0.19642857142857142,
+    "splits": 560
+   },
+   {
+    "label": "All platforms except on-demand",
+    "p_two_sided_abs_difference": 0.035213675213675216,
+    "n_idn": 3,
+    "n_foreign": 24,
+    "median_idn": 0.22449646656812128,
+    "median_foreign": 0.0586578633045452,
+    "ratio": 3.8272186186285073,
+    "p_one_sided": 0.035213675213675216,
+    "p_two_sided": 0.07042735042735043,
+    "splits": 2925
+   }
+  ],
+  "regression_rows": [
+   {
+    "label": "Regression, no controls",
+    "n_idn": 5,
+    "n_foreign": 26,
+    "ratio": 3.3509737418091965,
+    "p_two_sided": 0.0149
+   },
+   {
+    "label": "Regression, with lnYearsListed and lnAssets",
+    "n_idn": 5,
+    "n_foreign": 26,
+    "ratio": 2.4147532121959743,
+    "p_two_sided": 0.0456
+   },
+   {
+    "label": "Regression, and platform type",
+    "n_idn": 5,
+    "n_foreign": 26,
+    "ratio": 2.0397286750442496,
+    "p_two_sided": 0.1062
+   }
+  ]
+ },
+ "table51_takerate": {
+  "Tokopedia": 0.024816358943815765,
+  "Shopee, Indonesia": 0.1,
+  "Grab, Indonesia": 0.11242270938729623,
+  "Total": 0.0731475385853266
+ },
+ "table52_takerate": {
+  "idn": {
+   "N": 20,
+   "Mean": 0.0661044829682145,
+   "P50": 0.028080652642566838,
+   "SD": 0.05514286810530131
+  },
+  "foreign": {
+   "N": 193,
+   "Mean": 0.18883074638552666,
+   "P50": 0.15373257987763428,
+   "SD": 0.1265123507421136
+  }
+ },
+ "table55_foreign_mean_ecoratio": 8.83802697849583,
+ "table55_foreign_means_by_column": {
+  "1": {
+   "n": 202,
+   "foreign_mean": 8.666079226836686,
+   "foreign_n": 182
+  },
+  "2": {
+   "n": 178,
+   "foreign_mean": 8.731028748303185,
+   "foreign_n": 158
+  },
+  "3": {
+   "n": 178,
+   "foreign_mean": 8.731028748303185,
+   "foreign_n": 158
+  },
+  "4": {
+   "n": 202,
+   "foreign_mean": 9.085307813080313,
+   "foreign_n": 182
+  },
+  "5": {
+   "n": 178,
+   "foreign_mean": 9.548804499769128,
+   "foreign_n": 158
+  },
+  "6": {
+   "n": 178,
+   "foreign_mean": 9.548804499769128,
+   "foreign_n": 158
+  }
+ },
+ "table56_means": {
+  "lnWedge": 9.081000449222309,
+  "EcoRatio": 48.88845557220311,
+  "TakeRate": 0.05684902165913935,
+  "n": 22
+ },
+ "table58_countlead": {
+  "2022 to 2023": [
+   17.041999999999998
+  ],
+  "2023 to 2024, first count for 2023": [
+   13.767
+  ],
+  "2023 to 2024, other count for 2023": [
+   7.156000000000001
+  ],
+  "Panel B, no seller stopped": [
+   3.032,
+   2.286999999999999
+  ],
+  "Panel B, sellers stopped at 5 percent a year": [
+   -4.216000000000001,
+   -5.384
+  ]
+ }
+}

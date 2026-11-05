@@ -40,3 +40,13 @@ This is a human-readable index of the principal public URLs used for the files i
 - The six files in `market_prices/` are unmodified Yahoo Finance chart JSON responses for the named symbols and date range.
 
 The Indonesia tax-source URLs were identified but several official pages timed out from this environment. No substitute or manually typed tax file has been added.
+
+## Added 27 Oct 2026 (to verify the rows in Prof. Kong's 27 Oct workbook; downloaded unmodified, read as text only)
+
+| File in `sources/core_public_documents/` | Original URL | SHA-256 | Bytes |
+|---|---|---|---:|
+| `goto_press_release_fy2025_2026-02.html` | <https://www.gotocompany.com/en/news/press/goto-beats-guidance-achieving-record-results-as-it-reports-2025-fourth-quarter-and-full-year-earnings> | 558c64772d2815649ae750ea8454cefa783cf06cd558cf61ba7aa988d06cc1c2 | 273256 |
+| `goto_press_release_fy2024_2025-02.html` | <https://www.gotocompany.com/en/news/press/goto-group-beats-guidance-with-record-results-as-it-reports-2024-fourth-quarter-and-full-year-earnings> | 9c870b50c28df532004d40d07d8d8d38ff3d1e1dfcc95ee98056efb541de7d24 | 350793 |
+| `goto_annual_report_2025.pdf` (audited, 497 pages) | <https://content.goinfra.co.id/asts/InvestorRelation/AnnualReport/2026-04-27/GOTO_Laporan%20Tahunan_2025.pdf> | 9b1765e3d7f7cad153e3ce61c1585d390eca60c32db71accf8f161cfadf12be8 | 18221128 |
+
+What each confirms: the FY2025 release and annual report give the financial technology segment GTV of Rp494,590 bn (2024) and Rp659,608 bn (2025) and its net revenue of Rp3,557 bn and Rp5,780 bn; on-demand GTV Rp66,534 bn (2025); the FY2024 release gives the financial technology gross revenue of Rp3,660 bn (2024) against Rp1,878 bn (2023), on-demand GTV of Rp63,039 bn including Vietnam, and states that gross revenue growth was affected by a change in the delivery model from an agency to a principal model in January 2024 (like-for-like on-demand gross revenue growth 10 percent against 17 percent reported). Momentum Works figures for Shopee in Indonesia were read from the secondary pages <https://thelowdown.momentum.asia/indonesia-ecommerce-marketplace-gmv-reached-us40-billion-with-shopee-and-tokopedia-leading/> (2020: US$14.2 bn) and <https://teknologi.bisnis.com/read/20260508/266/1972413/shopee-kuasai-54-pasar-e-commerce-indonesia-transaksi-tembus-rp539-triliun> (2024: about US$26 bn, 46 percent; 2025: US$31.2 bn, 54 percent); the primary Momentum Works reports were not seen.

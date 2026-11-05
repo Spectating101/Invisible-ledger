@@ -13,10 +13,12 @@ D. Drop any two of the five Indonesian and regional platforms (10 cases): worst-
 E. Young platforms only: firm-years up to 5 years after listing, same metric, group medians per platform (platforms with at least 2 such pairs).
 Run from this folder: python3 h1_exact_inference.py -> tables/h1_exact_inference.json"""
 import itertools, json, math, re
+import os
+SUF = "_simple" if os.environ.get("H1_MEASURE") == "simple" else ""   # 29 Oct: H1_MEASURE=simple reruns with the simple percentage change and writes *_simple files
 import numpy as np, pandas as pd
 
 # ---- the committed firm-level medians (output of h1_extended.py)
-F = pd.read_csv("tables/h1_extended_firms.csv")
+F = pd.read_csv(f"tables/h1_extended_firms{SUF}.csv")
 assert len(F) == 32 and (F.group == "Indonesia").sum() == 5
 IDN = F[F.group == "Indonesia"]
 x = IDN.median_abs.values; y = F[F.group != "Indonesia"].median_abs.values
@@ -115,4 +117,4 @@ pe, Ue = exact_mw_p(gi, gf)
 res["E_young_only"] = {"rule": "firm-years up to 5 years after listing (listing years as in h1_extended.py); platforms with at least 2 such pairs",
                        "firms_idn": int(len(gi)), "firms_foreign": int(len(gf)), "median_idn": float(np.median(gi)), "median_foreign": float(np.median(gf)),
                        "exact_mannwhitney_p": pe}
-s = json.dumps(res, indent=1); print(s); open("tables/h1_exact_inference.json", "w").write(s)
+s = json.dumps(res, indent=1); print(s); open(f"tables/h1_exact_inference{SUF}.json", "w").write(s)
