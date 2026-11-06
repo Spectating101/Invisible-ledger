@@ -15,6 +15,17 @@ def sub_refs(text):
             if b: s += m.group(3) + mp.get(b, b)
             return s
         return f
+    # 6 Nov 2026: a range such as 'Tables 5.4 to 5.6' is expanded to every table it covers before renumbering, because the build numbers tables by
+    # order of appearance and Tables 5.5 and 5.6 appear swapped: renumbering only the two ends gave 'Tables 4 to 5' (should cover 4, 5 and 6), and
+    # 'Tables 5.2 to 5.5' gave 'Tables 2 to 6' (which wrongly took in Table 5). The result is a range only when the new numbers are consecutive.
+    def table_range(m):
+        a, b = m.group(2), m.group(3)
+        ch, lo, hi = a.split(".")[0], int(a.split(".")[1]), int(b.split(".")[1])
+        new = sorted({int(tmap.get(f"{ch}.{k}", f"{ch}.{k}").split(".")[-1]) if tmap.get(f"{ch}.{k}") else None for k in range(lo, hi + 1)} - {None})
+        if not new or b.split(".")[0] != ch: return m.group(0)
+        if new == list(range(new[0], new[-1] + 1)): return f"{m.group(1)}{new[0]} to {new[-1]}"
+        return m.group(1) + (", ".join(map(str, new[:-1])) + " and " + str(new[-1]) if len(new) > 1 else str(new[0]))
+    text = re.sub(r"(Tables )(\d\.\d+) to (\d\.\d+)(?!\d)", table_range, text)
     text = re.sub(r"(Tables? )(\d\.\d+(?:(?:, | and | to )\d\.\d+)*)(?!\d)", lambda m: m.group(1) + re.sub(r"\d\.\d+", lambda n: tmap.get(n.group(0), n.group(0)), m.group(2)), text)   # 4 Nov 2026: lists such as 'Tables 5.2, 5.4 and 5.5' (the old pattern took two numbers and left the middle one)
     text = re.sub(r"(Figures? )(\d\.\d+(?:(?:, | and | to )\d\.\d+)*)(?!\d)", lambda m: m.group(1) + re.sub(r"\d\.\d+", lambda n: fmap.get(n.group(0), n.group(0)), m.group(2)), text)
     return text
