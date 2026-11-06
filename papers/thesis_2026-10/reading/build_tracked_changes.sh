@@ -23,7 +23,7 @@ zin = zipfile.ZipFile(src); parts = {}; ins = dele = 0
 for it in zin.infolist():
     data = zin.read(it.filename)
     if it.filename.startswith("word/") and it.filename.endswith(".xml"):
-        s = data.decode("utf8").replace('w:author="Unknown Author"', 'w:author="%s"' % author)
+        s = re.sub(r'w:author="[^"]*"', 'w:author="%s"' % author, data.decode("utf8"))   # 6 Nov 2026: LibreOffice may write its profile's user name, not 'Unknown Author'
         if it.filename == "word/document.xml": ins = len(re.findall(r"<w:ins ", s)); dele = len(re.findall(r"<w:del ", s))
         data = s.encode("utf8")
     parts[it.filename] = (it, data)

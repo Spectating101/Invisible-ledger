@@ -30,7 +30,7 @@ This table lists every variable and symbol used in the empirical analyses, with 
 | CountLead | SellerCountGrowth less SalesPerBusinessGrowth, in percentage points; H2 holds when it is positive (Table 5.7). | BPS (2025a, 2025b) |
 | First-time entry | A seller that reports beginning to sell online in the year being measured. The entry test uses the share of such sellers among the sellers of 2023. | BPS e-commerce survey file of the 2024 round (licensed) |
 | CountGrowth | Growth of the weighted count of online sellers in a province between the 2023 file (activity year 2022) and the 2024 file (activity year 2023). | BPS e-commerce survey files for 2023 and 2024 (licensed) |
-| EntryCeiling | The most that new sellers could have added to a province’s count: the share of sellers who began in 2023, divided by one less that share. | BPS e-commerce survey files for 2023 and 2024 (licensed) |
+| EntryCeiling | The growth in a province’s count that first-time entry alone could produce: the share of sellers who began in 2023, divided by one less that share. | BPS e-commerce survey files for 2023 and 2024 (licensed) |
 | Growth entry cannot explain | CountGrowth minus EntryCeiling: the part of a province’s growth in the count that first-time entry cannot produce (Table 5.8). | BPS e-commerce survey files for 2023 and 2024 (licensed) |
 | SampleGrowth | Growth in the number of survey rows in a province between the two files. | BPS e-commerce survey files for 2023 and 2024 (licensed) |
 | lnCount2022 | Natural logarithm of the province’s weighted count of online sellers for 2022. | BPS e-commerce survey files for 2023 and 2024 (licensed) |
@@ -249,7 +249,7 @@ In the pairs of the Indonesian and regional group, the take rate changed by 10 p
 
 Foreign platforms did not move their take rates more in their first three years after listing than later: for the 15 foreign platforms with years in both windows, the median size of the yearly change in the log take rate is 0.070 in the first three years and 0.084 later, and a one-sided Wilcoxon test gives p = 0.244 (exploratory).
 
-The comparison in points of the take rate (exploratory) gives a median yearly change of 1.006 points in the Indonesian and regional group and 0.978 points in the foreign group (26 platforms), Mann–Whitney p = 0.652, and a median share kept of 1.589 percent against 16.928 percent.
+The comparison in points of the take rate (exploratory, not tabulated) gives a median yearly change of 1.006 points in the Indonesian and regional group and 0.978 points in the foreign group (26 platforms), Mann–Whitney p = 0.652, and a median share kept of 1.589 percent against 16.928 percent.
 
 ### C.2 Sampling error and the provinces (exploratory)
 
@@ -540,7 +540,7 @@ Table D1 shows that the entry test (E5) failed and that most registered predicti
 
 ## Appendix E. The values behind Figures 5.3 to 5.5
 
-**Growth in 2023, percent (Figure 5.3).** Household spending +9.4; Tokopedia transaction value −8.9; GoTo on-demand transaction value −10.5 (rests on an estimated 2022 value); Bank Indonesia e-commerce −4.7; Momentum Works marketplace estimate +3.5 (calculated from its published levels; its 2024 release states 3.7); Bukalapak transaction value +6.9; Blibli third-party retail transaction value +34.7; Tokopedia revenue +53.2; BPS e-commerce value +40.6; BPS online sellers +27.4. Sources: company filings, Bank Indonesia, BPS and Momentum Works.
+**Growth in 2023, percent (Figure 5.3).** Household spending +9.4; Tokopedia transaction value −8.9; GoTo on-demand transaction value −10.5 (rests on an estimated 2022 value); Bank Indonesia e-commerce −4.7; Momentum Works marketplace estimate +3.5 (calculated from its published levels; its 2024 release states 3.7); Bukalapak transaction value +6.9; Blibli third-party retail transaction value +34.7; Tokopedia revenue +53.2; BPS e-commerce value +40.6; BPS online sellers +27.4. Sources: company filings, Bank Indonesia, BPS, Momentum Works and the national accounts (household spending).
 
 **Who the extra sellers were, percent (Figure 5.4).** Share of the 2022 count and share of the extra count: business opened before 2010, 18.3 and 40.5; owner aged 50 or over, 28.9 and 41.2; outside Java, 23.6 and 36.3; food and lodging or making goods, 38.5 and 53.0. Source: BPS e-commerce survey files (licensed).
 
@@ -556,7 +556,7 @@ This table lists each recent Indonesian rule that bears on the statistics the th
 
 | Rule | What it does | What it acts on | Status of the text |
 |---|---|---|---|
-| Commission cap (Transport Minister Decree KP-PHB 532/2026; Presidential Regulation 27/2026) | Caps the commission on two-wheel passenger trips at 8 percent from 1 July 2026 | The fee rate, for one service | Decree in force from July 2026; presidential regulation released 8 October 2026; neither text public when this thesis was written |
+| Commission cap (Transport Minister Decree KP-PHB 532/2026; Presidential Regulation 27/2026) | Caps the commission on two-wheel passenger trips at 8 percent from 1 July 2026 | The fee rate, for one service | Decree in force from July 2026; presidential regulation announced 8 October 2026; neither text public when this thesis was written |
 | Discount rule (Trade Minister Regulation 19/2026, Art. 18) | Requires every online trade operator, including ride-hailing apps that sell goods, to prevent repeated price subsidies that hurt local products and endless below-cost discounts | The incentive rate | Primary text read |
 | Marketplace tax (Finance Minister Regulation 37/2025) | Designated marketplaces collect 0.5 percent of domestic sellers' gross sales; individuals with sales up to about US$34,000 a year (Rp500 million) are exempt; every seller gives a tax number or national identity number | Sellers' sales inside marketplaces | Primary text read; collected by Shopee, Tokopedia, Lazada and Blibli since 1 October 2026 |
 | Small-business final tax (Government Regulation 20/2026) | Keeps a 0.5 percent final tax on turnover up to about US$300,000 a year (Rp4.8 billion); excludes content creators | Small sellers in every channel | Primary text read |
