@@ -18,7 +18,7 @@ Transaction value also requires care, because each company defines it for itself
 
 A country's online commerce is larger than what platforms carry, because many sellers trade outside platforms. Several producers measure it, and each counts something different. Industry reports add up the value of goods sold through platforms (Google, Temasek and Bain & Company 2024). Statistics offices, such as BPS in Indonesia, survey businesses about their online sales (BPS 2025a, 2025b). Central banks count e-commerce transactions and electronic payments (Bank Indonesia 2025). The resulting values change with the definition used (UNCTAD 2023, 2024).
 
-The national accounts follow the same logic as IFRS 15: they separate the sale between a buyer and a seller from the platform's fee, and they count only the fee as the platform's output (Ahmad and Schreyer 2016; International Monetary Fund 2018; Organisation for Economic Co-operation and Development [OECD] 2023; European Commission et al. 2025).
+The national accounts follow the same logic as IFRS 15: they separate the sale between a buyer and a seller from the platform's fee, and they count only the fee as the platform's output (Ahmad and Schreyer 2016; International Monetary Fund 2018; OECD 2023; European Commission et al. 2025).
 
 Research on measurement offers a method: test a statistic against the activity it stands for, as studies of night-time lights do for national income (Henderson, Storeygard and Weil 2012). In a similar vein, growth in online sales can be split into more sales by existing sellers and more sellers entering. Similarly, trade economists decompose a country's exports in this way, into more of each good and more kinds of goods (Hummels and Klenow 2005).
 

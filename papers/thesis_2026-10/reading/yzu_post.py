@@ -27,7 +27,21 @@ for p in d.paragraphs:
 # long equations (5 Nov): each breaks at a chosen term and keeps its number at the right margin (no centring tab, a line break, two tabs before the
 # number). Before 5 Nov only equations over 95 characters were broken, at a fixed mark, so (8) also wrapped by itself mid-term and the numbers of (9)
 # and (11) dropped below or crowded the expression. Equation (10) is handled below.
-BREAKS = {"6": "+ d (", "7": "+ γ1", "8": "+ β4", "9": "= (1 +", "11": "+ βm"}
+# 9 Nov: after a break, the number needs two tabs only if the second line ends before the centre stop (4252 twips, 212.6 pt); a second line that runs past it
+# sends the first tab to the right stop and the second beyond the margin (equations (6), (8) and (9) of the 8 Nov file). The second line is measured in the body font.
+def _line2_pt(txt):
+    try:
+        from PIL import ImageFont
+        import glob as _g
+        fp = next((f for f in ["/home/phyrexian/.fonts/Times.TTF", "/home/phyrexian/.fonts/times.ttf"] + _g.glob("/usr/share/fonts/**/[Tt]imes*.[tT][tT][fF]", recursive=True) if os.path.exists(f)), None)
+        if fp: return ImageFont.truetype(fp, 12).getlength(txt)
+    except Exception: pass
+    return 6.0 * len(txt)
+def _number_tabs(p):
+    full = "".join((r.text if r._r.find(qn("w:br")) is None else "\n") for r in p.runs)
+    tail = full.split("\n")[-1].rsplit("(", 1)[0].strip()
+    return 1 if _line2_pt(tail) > 212.6 else 2
+BREAKS = {"6": "+ β3 (", "7": "+ γ1", "8": "+ β4", "9": "= (1 +", "11": "+ βm"}
 for p in d.paragraphs:
     if p.style.name.lower() != "equation": continue
     mnum = re.search(r"\((\d+)\)\s*$", p.text)
@@ -47,7 +61,7 @@ for p in d.paragraphs:
     last = runs[-1]._r; tb = last.find(qn("w:tab"))
     if tb is None:
         tb = next(x for r in reversed(runs) for x in r._r.findall(qn("w:tab")))
-    tb.addprevious(OxmlElement("w:tab"))
+    if _number_tabs(p) == 2: tb.addprevious(OxmlElement("w:tab"))
 # equation (11) (29 Oct): its long names overflow one line, so break before " + β3 lnCount2022" and keep the number at the right margin, as for (6) and (7)
 for p in d.paragraphs:
     if p.style.name.lower() == "equation" and "lnCount2022" in p.text:
@@ -59,7 +73,8 @@ for p in d.paragraphs:
         r2 = copy.deepcopy(r._r); r.text = head
         br = OxmlElement("w:r"); br.append(OxmlElement("w:br")); r._r.addnext(br); br.addnext(r2); docx.text.run.Run(r2, p).text = tail
         for tb in runs[0]._r.findall(qn("w:tab")): runs[0]._r.remove(tb)
-        last = runs[-1]._r; tb = last.find(qn("w:tab")); tb.addprevious(OxmlElement("w:tab"))
+        last = runs[-1]._r; tb = last.find(qn("w:tab"))
+        if _number_tabs(p) == 2: tb.addprevious(OxmlElement("w:tab"))
 # tables
 for t in d.tables:
     n = len(t.columns); lens = [6] * n
@@ -250,9 +265,25 @@ for p in paras:
     if p.style.name == "Table Caption" or (p.style.name == "Table Note" and (p.text.startswith("This table") or p.text.startswith("Panel ") or re.match(r"Table (?:\d+|[A-G]\d+) \(continued\)\. Panel", p.text))):
         p.paragraph_format.keep_with_next = True
 # later panels of a table are labelled in her form ("Table 6 (continued). Panel B. ...") and start a new page, so a page never ends on a panel label
+# 9 Nov: only a panel with a long table starts a new page; short panels (Table 5's three 8-row panels, Table 4's Panels B and C) follow on the same page, kept whole by the rules above
 for p in paras:
     if p.style.name == "Table Note" and re.match(r"Table \d+ \(continued\)\. Panel", p.text):
-        p.paragraph_format.page_break_before = True
+        nt = p._p.getnext()
+        while nt is not None and nt.tag != qn("w:tbl"): nt = nt.getnext()
+        if nt is not None and len(nt.findall(qn("w:tr"))) > 16: p.paragraph_format.page_break_before = True   # Table 5 panels have 13 rows; Table 4 Panel A has 26
+# 9 Nov: a panel label that follows a table gets space above it, so it does not sit on the table's closing rule
+for p in paras:
+    if p.style.name == "Table Note" and re.match(r"(?:Table \d+ \(continued\)\. )?Panel [B-Z]\.", p.text):
+        prv = p._p.getprevious()
+        if prv is not None and prv.tag == qn("w:tbl"): p.paragraph_format.space_before = Pt(14)
+# 9 Nov: in a row whose label wraps (an interaction such as IndonesiaRegion × TransValueGrowth), the coefficients sit on the label's last line, next to their standard errors below
+for t in d.tables:
+    for r in t.rows:
+        if "×" in r.cells[0].text:
+            for c in r.cells[1:]:
+                tcPr = c._tc.get_or_add_tcPr()
+                for old in tcPr.findall(qn("w:vAlign")): tcPr.remove(old)
+                va = OxmlElement("w:vAlign"); va.set(qn("w:val"), "bottom"); tcPr.append(va)
 # figures: at most 15 cm wide and 10 cm tall, centred, kept with the caption
 for idx, p in enumerate(paras):
     if p._p.xpath(".//w:drawing"):

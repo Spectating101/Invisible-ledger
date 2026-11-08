@@ -61,12 +61,12 @@ fig, (a, b) = plt.subplots(1, 2, figsize=(7.2, 2.5), gridspec_kw={"width_ratios"
 a.barh([1, 0], [inc_share, gross_share], color=[ORANGE, BLUE], height=0.5, zorder=3)
 for y, v in zip([1, 0], [inc_share, gross_share]): a.text(v + 1.5, y, f"{v:.0f}", va="center", color=INK)
 a.set_yticks([1, 0]); a.set_yticklabels(["Lower incentives", "Higher gross fees"]); a.set_xlim(0, 80); a.set_xlabel("Share of the extra net revenue (percent)")
-a.set_title("By lines of the accounts", fontsize=10, color=INK, loc="left", fontweight="bold")
+a.set_title("A. By line of the accounts", fontsize=10, color=INK, loc="left", fontweight="bold")
 cols = [GREY, BLUE, ORANGE]; vals = [vol, fee, dis]; labs = ["More commerce", "Higher fees", "Lower incentives"]
 b.barh([2, 1, 0], vals, color=cols, height=0.5, zorder=3)
 for y, v in zip([2, 1, 0], vals): b.text(v + (2 if v > 0 else -2), y, f"{v:.0f}".replace("-", "−"), va="center", ha="left" if v > 0 else "right", color=INK)
 b.axvline(0, color=INK2, lw=0.8, zorder=4); b.set_yticks([2, 1, 0]); b.set_yticklabels(labs); b.set_xlim(-40, 95)
-b.set_xlabel("Share of the growth of revenue (percent)"); b.set_title("Per unit of transaction value", fontsize=10, color=INK, loc="left", fontweight="bold")
+b.set_xlabel("Share of the growth of revenue (percent)"); b.set_title("B. By source of the growth", fontsize=10, color=INK, loc="left", fontweight="bold")
 for ax in (a, b): ax.grid(axis="y", visible=False); ax.tick_params(axis="y", length=0)
 fig.tight_layout(); save(fig, "fig5_2_tokopedia_two_views.png")
 
@@ -131,7 +131,9 @@ for x, v in zip(yrs_m, mk):
 for x, v in zip(yrs_b, bk):
     down = x == 2023
     ax.text(x, v + (-0.8 if down else 0.8), f"{v:.1f}", ha="center", va="top" if down else "bottom", color=INK, fontsize=9.5)
-ax.set_xticks([2020, 2021, 2022, 2023, 2024]); ax.set_xticklabels(["2020", "2021\n(no data)", "2022", "2023", "2024"]); ax.set_ylim(10, 28); ax.set_ylabel("Percent of online sellers"); ax.legend(loc="upper right", frameon=False, fontsize=9.5)
+ax.set_xticks([2020, 2021, 2022, 2023, 2024]); ax.set_xticklabels(["2020", "2021\n(no data)", "2022", "2023", "2024"]); ax.set_ylim(10, 28); ax.set_ylabel("Percent of online sellers")
+from matplotlib.lines import Line2D
+ax.legend(handles=[Line2D([0], [0], color=BLUE, lw=2.5, ls="-", label="Sellers who use a marketplace"), Line2D([0], [0], color=ORANGE, lw=2.5, ls="-", label="Sellers who keep complete financial statements"), Line2D([0], [0], color=GREY, lw=2, ls="--", label="Joins 2020 and 2022 (no data for 2021)")], loc="upper right", frameon=False, fontsize=9.5)
 ax.grid(axis="x", visible=False)
 fig.tight_layout(); save(fig, "fig5_5_marketplace_and_records.png")
 print("ok")
