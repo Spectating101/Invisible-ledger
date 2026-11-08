@@ -122,7 +122,7 @@ This table investigates whether a platform's revenue grows faster than its trans
 | Wild-bootstrap *p*, interaction |  |  | 0.428 |  |  | 0.452 |
 | Wild-bootstrap *p*, slope equal to 1 | 0.430 |  |  | 0.383 |  |  |
 
-*Table 5.4 (continued). Panel B. Size of yearly take-rate moves: group medians. Each take-rate change is a fraction of the take rate itself (0.10 means 10 percent a year), and Platforms counts the platforms in each group. The rows compare all platforms, only the eight foreign platforms chosen first, for the registered test, Sea counted with the regional group, and all platforms except on-demand ones, which also leaves out Ozon, without a growth rate, so 24 foreign platforms remain. Stars are from two-sided permutation tests of no difference between the group medians.*
+*Table 5.4 (continued). Panel B. Size of yearly take-rate moves: group medians. Each take-rate change is a fraction of the take rate itself (0.10 means 10 percent a year), and Platforms counts the platforms in each group. The rows compare all platforms, only the eight foreign platforms chosen first, in the approved proposal, Sea counted with the regional group, and all platforms except on-demand ones, which also leaves out Ozon, without a growth rate, so 24 foreign platforms remain. Stars are from two-sided permutation tests of no difference between the group medians.*
 
 | Comparison | Indonesian and regional | | Foreign | | Gap (times) |
 |---|---:|---:|---:|---:|---:|
