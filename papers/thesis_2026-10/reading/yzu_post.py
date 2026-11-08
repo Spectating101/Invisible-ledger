@@ -33,12 +33,12 @@ def _line2_pt(txt):
     try:
         from PIL import ImageFont
         import glob as _g
-        fp = next((f for f in ["/home/phyrexian/.fonts/Times.TTF", "/home/phyrexian/.fonts/times.ttf"] + _g.glob("/usr/share/fonts/**/[Tt]imes*.[tT][tT][fF]", recursive=True) if os.path.exists(f)), None)
+        fp = next((f for f in [os.path.expanduser("~/.fonts/Times.TTF"), os.path.expanduser("~/.local/share/fonts/Times.TTF"), "/home/phyrexian/.fonts/Times.TTF", "/home/phyrexian/.fonts/times.ttf"] + _g.glob("/usr/share/fonts/**/[Tt]imes*.[tT][tT][fF]", recursive=True) if os.path.exists(f)), None)
         if fp: return ImageFont.truetype(fp, 12).getlength(txt)
     except Exception: pass
     return 6.0 * len(txt)
 def _number_tabs(p):
-    full = "".join((r.text if r._r.find(qn("w:br")) is None else "\n") for r in p.runs)
+    full = p.text                                                    # python-docx gives a w:br as a newline and keeps the text around it
     tail = full.split("\n")[-1].rsplit("(", 1)[0].strip()
     return 1 if _line2_pt(tail) > 212.6 else 2
 BREAKS = {"6": "+ β3 (", "7": "+ γ1", "8": "+ β4", "9": "= (1 +", "11": "+ βm"}
@@ -267,19 +267,19 @@ for p in paras:
 # later panels of a table are labelled in her form ("Table 6 (continued). Panel B. ...") and start a new page, so a page never ends on a panel label
 # 9 Nov: only a panel with a long table starts a new page; short panels (Table 5's three 8-row panels, Table 4's Panels B and C) follow on the same page, kept whole by the rules above
 for p in paras:
-    if p.style.name == "Table Note" and re.match(r"Table \d+ \(continued\)\. Panel", p.text):
+    if p.style.name == "Table Note" and re.match(r"Table \d+ \(continued\)\. Panel", p.text):   # main tables only: appendix panels keep their own rules
         nt = p._p.getnext()
         while nt is not None and nt.tag != qn("w:tbl"): nt = nt.getnext()
         if nt is not None and len(nt.findall(qn("w:tr"))) > 16: p.paragraph_format.page_break_before = True   # Table 5 panels have 13 rows; Table 4 Panel A has 26
 # 9 Nov: a panel label that follows a table gets space above it, so it does not sit on the table's closing rule
 for p in paras:
-    if p.style.name == "Table Note" and re.match(r"(?:Table \d+ \(continued\)\. )?Panel [B-Z]\.", p.text):
+    if p.style.name == "Table Note" and re.match(r"(?:Table (?:\d+|[A-G]\d+) \(continued\)\. )?Panel [B-Z]\.", p.text):
         prv = p._p.getprevious()
         if prv is not None and prv.tag == qn("w:tbl"): p.paragraph_format.space_before = Pt(14)
 # 9 Nov: in a row whose label wraps (an interaction such as IndonesiaRegion × TransValueGrowth), the coefficients sit on the label's last line, next to their standard errors below
 for t in d.tables:
-    for r in t.rows:
-        if "×" in r.cells[0].text:
+    for ri, r in enumerate(t.rows):
+        if "×" in r.cells[0].text and ri + 1 < len(t.rows) and not t.rows[ri + 1].cells[0].text.strip():   # only when its standard errors are in the row below (not Table C7)
             for c in r.cells[1:]:
                 tcPr = c._tc.get_or_add_tcPr()
                 for old in tcPr.findall(qn("w:vAlign")): tcPr.remove(old)

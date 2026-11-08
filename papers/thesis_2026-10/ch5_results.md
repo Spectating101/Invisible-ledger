@@ -29,7 +29,7 @@ Overall, revenue recorded about 7 percent of the commerce that the three platfor
 
 ## 5.2 Revenue growth and take-rate changes
 
-Revenue grew faster than transaction value in both groups: in 13 of the 15 Indonesian and regional pairs, and in about two thirds of pairs abroad. In Indonesia and the region, however, take rates moved far more. On the basis of the size of those moves, the thesis rejects proportional growth, the null hypothesis against which H1 is tested, for the Indonesian and regional platforms, in line with H1. This comparison is exploratory. The two groups look alike on commerce and unlike on revenue. Transaction value grew by a median of 16 percent a year in both, but revenue grew by 38 percent in Indonesia and the region against 21 percent abroad. The typical Indonesian and regional platform-year has an ecosystem ratio of about 35, against about 5.5 abroad, which means that it kept 2.8 percent of each sale, against 15 percent (TakeRate in Table 5.2). In addition, these platforms are younger, a median of one year since listing against four.
+Revenue grew faster than transaction value in both groups: in 13 of the 15 Indonesian and regional pairs, and in about two thirds of pairs abroad. In Indonesia and the region, however, take rates moved far more. On the basis of the size of those moves, the thesis rejects proportional growth, the null hypothesis against which H1 is tested, for the Indonesian and regional platforms. This comparison is exploratory. The two groups look alike on commerce and unlike on revenue. Transaction value grew by a median of 16 percent a year in both, but revenue grew by 38 percent in Indonesia and the region against 21 percent abroad. The typical Indonesian and regional platform-year has an ecosystem ratio of about 35, against about 5.5 abroad, which means that it kept 2.8 percent of each sale, against 15 percent (TakeRate in Table 5.2). In addition, these platforms are younger, a median of one year since listing against four.
 
 **Table 5.2. Summary statistics**
 
@@ -132,13 +132,17 @@ This table investigates whether a platform's revenue grows faster than its trans
 | Sea counted as regional | 6 | 0.231 | 26 | 0.061 | 3.796∗∗∗ |
 | All platforms except on-demand | 3 | 0.224 | 24 | 0.059 | 3.827∗ |
 
-*Table 5.4 (continued). Panel C. Size of yearly take-rate moves: regressions. The dependent variable is the natural logarithm of each platform's median take-rate change, one observation per platform, and controls are measured at each platform's median. Columns (3) and (4) also include the platform-type dummies. Observations are the five Indonesian and regional platforms and 26 foreign ones, without Ozon, or 24 in column (4), where two more lack statements. Stars are from two-sided permutation tests.*
+*Table 5.4 (continued). Panel C. Size of yearly take-rate moves: regressions. The dependent variable is the natural logarithm of each platform's median take-rate change, one observation per platform, and controls are measured at each platform's median. Observations are the five Indonesian and regional platforms and 26 foreign ones, without Ozon, or 24 in column (4), where two more lack statements. Stars are from two-sided permutation tests.*
 
 | Variables | (1) | (2) | (3) | (4) |
 |---|---:|---:|---:|---:|
 | Gap | 3.351∗∗ | 2.415∗∗ | 2.040 | 1.594 |
 | lnYearsListed | No | Yes | Yes | Yes |
 | lnAssets | No | Yes | Yes | Yes |
+| OnDemand | No | No | Yes | Yes |
+| Travel | No | No | Yes | Yes |
+| Freelance | No | No | Yes | Yes |
+| Resale | No | No | Yes | Yes |
 | ROA | No | No | No | Yes |
 | DebtRatio | No | No | No | Yes |
 | Observations | 31 | 31 | 31 | 29 |
@@ -167,7 +171,7 @@ Company reports indicate how the platforms moved the take rate. In each of the s
 
 **Figure 5.2. Tokopedia, 2022 to 2023: two ways to split the rise in revenue.** This figure shows what raised Tokopedia's revenue between 2022 and 2023, counted in two ways that both separate the platform's pricing from its commerce. Panel A splits the extra net revenue between the two lines of the segment accounts, lower incentives and higher gross fees, in percent of the extra revenue. Panel B splits the growth of revenue into more commerce, higher fees and lower incentives, the last two measured per unit of transaction value, in percent of that growth; more commerce is negative because transaction value fell. Panel B uses changes in logs, because only in logs do the three parts add up exactly. Data are from the GoTo annual report 2023, segment note.
 
-Overall, revenue grew faster than transaction value in both groups, as H1 states. At the Indonesian and regional platforms it grew far more, because their take rates moved far more than abroad, through higher fees and lower incentives. Proportional growth, the null hypothesis against which H1 is tested, is rejected for them, in line with H1, though with five Indonesian and regional platforms the thesis cannot separate the country from the type of platform. The maturity part of H1 remains inconclusive: older Indonesian platforms tend to keep more of each sale, which is consistent with H1, but the within-platform estimates cannot be told from changes shared across years. For investors, revenue growth at the Indonesian and regional platforms is a weak guide to the growth of their commerce. For sellers, drivers and buyers, these platforms kept a larger share of each sale, through higher fees and lower incentives.
+Overall, revenue grew faster than transaction value in both groups, as H1 states. At the Indonesian and regional platforms it grew far more, because their take rates moved far more than abroad, through higher fees and lower incentives. Proportional growth, the null hypothesis against which H1 is tested, is rejected for them, though with five Indonesian and regional platforms the thesis cannot separate the country from the type of platform. The maturity part of H1 remains inconclusive: older Indonesian platforms tend to keep more of each sale, which is consistent with H1, but the within-platform estimates cannot be told from changes shared across years. For investors, revenue growth at the Indonesian and regional platforms is a weak guide to the growth of their commerce. For sellers, drivers and buyers, these platforms kept a larger share of each sale, through higher fees and lower incentives.
 
 ## 5.3 What explains the wedge, the ecosystem ratio and market values
 
