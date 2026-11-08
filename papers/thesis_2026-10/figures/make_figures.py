@@ -133,7 +133,7 @@ for x, v in zip(yrs_b, bk):
     ax.text(x, v + (-0.8 if down else 0.8), f"{v:.1f}", ha="center", va="top" if down else "bottom", color=INK, fontsize=9.5)
 ax.set_xticks([2020, 2021, 2022, 2023, 2024]); ax.set_xticklabels(["2020", "2021\n(no data)", "2022", "2023", "2024"]); ax.set_ylim(10, 28); ax.set_ylabel("Percent of online sellers")
 from matplotlib.lines import Line2D
-ax.legend(handles=[Line2D([0], [0], color=BLUE, lw=2.5, ls="-", label="Sellers who use a marketplace"), Line2D([0], [0], color=ORANGE, lw=2.5, ls="-", label="Sellers who keep complete financial statements"), Line2D([0], [0], color=GREY, lw=2, ls="--", label="Joins 2020 and 2022 (no data for 2021)")], loc="upper right", frameon=False, fontsize=9.5)
+ax.legend(handles=[Line2D([0], [0], color=BLUE, lw=2.5, ls="-", label="Sellers who use a marketplace"), Line2D([0], [0], color=ORANGE, lw=2.5, ls="-", label="Sellers who keep complete financial statements")], loc="upper right", frameon=False, fontsize=9.5)
 ax.grid(axis="x", visible=False)
 fig.tight_layout(); save(fig, "fig5_5_marketplace_and_records.png")
 print("ok")

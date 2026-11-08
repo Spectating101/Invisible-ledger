@@ -59,6 +59,8 @@ The thesis keeps an angry, accusatory voice, heaviest on H2 (official figures ag
 
 **Precision safeguards (30 Oct, researcher-approved Codex fixes).** H2 decomposes national growth; H2 together with the channel analysis examines the outer link. Do not describe H2 alone as testing platform coverage. The claim that the entry-test shortfall is conservative is conditional on later dating dominating recall errors; preserve that condition in both Sections 3.5 and 5.4. Table 4 Panel A keeps its diagnostic rows on the opening page through 0.75 pt vertical cell padding (9 pt type unchanged).
 
+**9 Nov 2026 (researcher: "go all", after a verified read-as-Kong round).** H1's verdict wording changes from the 4 Nov "the registered form of H1" to "proportional growth, the null hypothesis against which H1 is tested, is rejected" (Chapters 1, 3, 4, 5, 7); no sentence claims the rejection supports H1 (both second readers); Section 3.4 calls proportional growth "the form of H1 stated in the approved proposal"; Appendix D keeps the registered wording. Table 4 Panel B now holds only the group medians (the main test stays in Panel B); its regressions are Panel C, in her regression layout. In the reply to her (point 5 above, wording (a)), say "the platform-type coefficients of Table 4", since Panel C shows platform type as Yes/No control rows. Her own sentences are never reworded to gain space (two in Chapter 4 were restored on 9 Nov).
+
 ## 2. Open
 
 **Needs the researcher's decision**
