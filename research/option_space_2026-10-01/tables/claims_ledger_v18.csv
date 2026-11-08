@@ -1,11 +1,11 @@
 id,claim,stated,recomputed,status
 K18-1,Lowest take rate across the eight combinations (text: 6.8 percent),0.068,0.068168,PASS
 K18-2,Highest take rate across the eight combinations (text: 8.2 percent),0.082,0.082149,PASS
-K18-3,Smallest wedge across the combinations (text: US$38.9 billion),38.9,38.936406,PASS
-K18-4,Largest wedge across the combinations (text: US$40.3 billion),40.3,40.283036,PASS
+K18-3,Smallest wedge across the combinations (text: US$38.9 billion),38.9,38.938641,PASS
+K18-4,Largest wedge across the combinations (text: US$40.3 billion),40.3,40.285493,PASS
 K18-5,Sea 2023 marketplace revenue over e-commerce GMV (text: 10.1 percent),0.101,0.100637,PASS
 K18-6,Sea 2023 e-commerce revenue over GMV (text: 11.5 percent),0.115,0.11466,PASS
-K18-7,Grab Indonesia transaction value at the on-demand ratio (text: US$4.6 billion),4.6,4.571292,PASS
+K18-7,Grab Indonesia transaction value at the on-demand ratio (text: US$4.6 billion),4.6,4.572545,PASS
 K18-8,"Grab on-demand revenue over GMV, 2023 (20-F extract)",0.1323,0.132311,PASS
 K18-9,"Table 5.6 col (1), TakeRate: one-SD Age effect in points (text: 4.3; registered as G3)",0.043,0.042793,PASS
 K18-10,"Table 5.6 col (1), TakeRate: one-SD Age effect as a share of the mean (text: about three-quarters)",0.75,0.752748,PASS

@@ -3,11 +3,13 @@ Shopee Indonesia's revenue is its transaction value times an assumed take rate; 
 Run from this folder: python3 take_rate_bounds_3nov.py -> tables/take_rate_bounds_3nov.json"""
 import json, os
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
-TOK_V, TOK_E = 16.33, 39.296
+# 8 Nov 2026: inputs taken at full precision from tables/take_rate_levels.csv (Tokopedia segment amounts in IDR million at the
+# 2023 World Bank rate of 15,236.88; Grab Indonesia revenue US$0.605 billion), instead of Table 5.1's rounded amounts, so that the
+# middle row equals Table 5.1 to three decimals. The rule registered as G2 is unchanged.
+FX = 15236.88
+TOK_V, tok_r = 248836156.0 / FX / 1000, 6175190.0 / FX / 1000
 SHO_V = 21.52
-GRAB_V0, GRAB_E = 5.38, 7.895
-tok_r = TOK_V / (1 + TOK_E)
-grab_r = GRAB_V0 / (1 + GRAB_E)                      # Grab Indonesia revenue implied by Table 5.1
+grab_r = 0.605                                       # Grab Indonesia revenue, US$ billion (Table 5.1)
 ratio_group = 2359 / 20983                           # Grab company-wide revenue / GMV, 2023 (20-F)
 ratio_ondemand = (1194 + 869) / (10173 + 5419)       # Deliveries + Mobility revenue / GMV, 2023 (20-F)
 sea_market = 7.9 / 78.5                              # Sea: marketplace revenue / e-commerce GMV, 2023 (6-K, 4 Mar 2024)
@@ -20,4 +22,4 @@ for sh_name, sh in (("9 percent", .09), ("10 percent (Table 5.1)", .10), ("Sea m
         out["scenarios"].append({"shopee": sh_name, "grab": gr_name, "total_value": V, "total_revenue": R, "take_rate": R / V, "wedge": V - R, "grab_gmv": gv})
 json.dump(out, open("tables/take_rate_bounds_3nov.json", "w"), indent=1)
 print(json.dumps(out["inputs"], indent=1))
-for s in out["scenarios"]: print(f'{s["shopee"]:36s} {s["grab"]:30s} V={s["total_value"]:.2f} R={s["total_revenue"]:.2f} take={s["take_rate"]:.4f} wedge={s["wedge"]:.2f} grabGMV={s["grab_gmv"]:.2f}')
+for s in out["scenarios"]: print(f'{s["shopee"]:36s} {s["grab"]:30s} V={s["total_value"]:.3f} R={s["total_revenue"]:.3f} take={s["take_rate"]:.4f} wedge={s["wedge"]:.3f} grabGMV={s["grab_gmv"]:.2f}')

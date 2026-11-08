@@ -1,85 +1,85 @@
 {
  "inputs": {
-  "tokopedia_revenue": 0.4052511415525114,
-  "grab_revenue": 0.6048341765036538,
+  "tokopedia_revenue": 0.40527916476338993,
+  "grab_revenue": 0.605,
   "grab_ratio_group": 0.11242434351617976,
   "grab_ratio_ondemand": 0.1323114417650077,
   "sea_marketplace_rate": 0.10063694267515924,
   "sea_ecommerce_rate": 0.11465987261146496,
-  "grab_gmv_at_group_ratio": 5.379921799735552
+  "grab_gmv_at_group_ratio": 5.381396778295888
  },
  "scenarios": [
   {
    "shopee": "9 percent",
    "grab": "company-wide ratio (Table 5.1)",
-   "total_value": 43.22992179973555,
-   "total_revenue": 2.946885318056165,
-   "take_rate": 0.06816772261832293,
-   "wedge": 40.28303648167938,
-   "grab_gmv": 5.379921799735552
+   "total_value": 43.232571927014,
+   "total_revenue": 2.9470791647633896,
+   "take_rate": 0.06816802779484647,
+   "wedge": 40.28549276225061,
+   "grab_gmv": 5.381396778295888
   },
   {
    "shopee": "9 percent",
    "grab": "on-demand ratio",
-   "total_value": 42.42129155600822,
-   "total_revenue": 2.946885318056165,
-   "take_rate": 0.06946712865084352,
-   "wedge": 39.47440623795205,
-   "grab_gmv": 4.571291556008226
+   "total_value": 42.42371998633324,
+   "total_revenue": 2.9470791647633896,
+   "take_rate": 0.0694677214943147,
+   "wedge": 39.47664082156985,
+   "grab_gmv": 4.572544837615124
   },
   {
    "shopee": "10 percent (Table 5.1)",
    "grab": "company-wide ratio (Table 5.1)",
-   "total_value": 43.22992179973555,
-   "total_revenue": 3.162085318056165,
-   "take_rate": 0.07314575614327178,
-   "wedge": 40.067836481679386,
-   "grab_gmv": 5.379921799735552
+   "total_value": 43.232571927014,
+   "total_revenue": 3.16227916476339,
+   "take_rate": 0.07314575616972328,
+   "wedge": 40.07029276225061,
+   "grab_gmv": 5.381396778295888
   },
   {
    "shopee": "10 percent (Table 5.1)",
    "grab": "on-demand ratio",
-   "total_value": 42.42129155600822,
-   "total_revenue": 3.162085318056165,
-   "take_rate": 0.07454005293264844,
-   "wedge": 39.25920623795206,
-   "grab_gmv": 4.571291556008226
+   "total_value": 42.42371998633324,
+   "total_revenue": 3.16227916476339,
+   "take_rate": 0.07454035539038338,
+   "wedge": 39.26144082156985,
+   "grab_gmv": 4.572544837615124
   },
   {
    "shopee": "Sea marketplace rate",
    "grab": "company-wide ratio (Table 5.1)",
-   "total_value": 43.22992179973555,
-   "total_revenue": 3.175792324425592,
-   "take_rate": 0.07346282834231312,
-   "wedge": 40.054129475309956,
-   "grab_gmv": 5.379921799735552
+   "total_value": 43.232571927014,
+   "total_revenue": 3.175986171132817,
+   "take_rate": 0.0734628089324543,
+   "wedge": 40.05658575588118,
+   "grab_gmv": 5.381396778295888
   },
   {
    "shopee": "Sea marketplace rate",
    "grab": "on-demand ratio",
-   "total_value": 42.42129155600822,
-   "total_revenue": 3.175792324425592,
-   "take_rate": 0.07486316912894175,
-   "wedge": 39.24549923158263,
-   "grab_gmv": 4.571291556008226
+   "total_value": 42.42371998633324,
+   "total_revenue": 3.175986171132817,
+   "take_rate": 0.07486345309076992,
+   "wedge": 39.24773381520042,
+   "grab_gmv": 4.572544837615124
   },
   {
    "shopee": "11.5 percent (Sea e-commerce rate)",
    "grab": "company-wide ratio (Table 5.1)",
-   "total_value": 43.22992179973555,
-   "total_revenue": 3.484885318056165,
-   "take_rate": 0.08061280643069503,
-   "wedge": 39.745036481679385,
-   "grab_gmv": 5.379921799735552
+   "total_value": 43.232571927014,
+   "total_revenue": 3.48507916476339,
+   "take_rate": 0.08061234873203849,
+   "wedge": 39.74749276225061,
+   "grab_gmv": 5.381396778295888
   },
   {
    "shopee": "11.5 percent (Sea e-commerce rate)",
    "grab": "on-demand ratio",
-   "total_value": 42.42129155600822,
-   "total_revenue": 3.484885318056165,
-   "take_rate": 0.08214943935535582,
-   "wedge": 38.936406237952056,
-   "grab_gmv": 4.571291556008226
+   "total_value": 42.42371998633324,
+   "total_revenue": 3.48507916476339,
+   "take_rate": 0.08214930623448638,
+   "wedge": 38.93864082156985,
+   "grab_gmv": 4.572544837615124
   }
  ]
 }

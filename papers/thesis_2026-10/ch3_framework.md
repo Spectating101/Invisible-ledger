@@ -114,7 +114,7 @@ National e-commerce value can grow in two ways: existing businesses can sell mor
 
 This distinction is important for measurement. Growth driven by new sellers can take place in channels that platform accounts do not cover, such as social media and instant messaging, and BPS reports that these are widely used (BPS 2025a). In that case, platform statistics can miss that growth even when every platform reports accurately.
 
-BPS publishes both the number of businesses selling online, N, and their total online sales value, Y. Since Y equals N times the sales per business (the ratio of the two statistics BPS publishes), its growth splits in two:
+BPS publishes both the number of businesses selling online, N, and their total online sales value, Y. Since Y equals N times the sales per business, a ratio the author computes from the two statistics BPS publishes, its growth splits in two:
 
 ```
 1 + OnlineSalesGrowth_t = (1 + SellerCountGrowth_t) × (1 + SalesPerBusinessGrowth_t)        (9)

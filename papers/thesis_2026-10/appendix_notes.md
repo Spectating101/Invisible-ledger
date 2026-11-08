@@ -138,7 +138,7 @@ This table lists the 32 platforms of the panel behind the growth tests of Sectio
 
 Table B1 shows that every Indonesian and regional platform moved its take rate by more than the foreign median of 0.062 in a typical year.
 
-In Table B1, 19 of the 27 foreign platforms moved their take rate by 10 percent or less in a typical year, and the median foreign platform by 0.062. The eight that moved more include Sea (0.290), Alibaba (0.236) and Mogu (0.206). Every Indonesian and regional platform in Table B1 moved its take rate by more than the foreign median of 0.062 in a typical year. GoTo on-demand moved least, by 0.099, and Tokopedia's one pair, 0.682, is the largest move in Table B1.
+In Table B1, 19 of the 27 foreign platforms moved their take rate by 10 percent or less in a typical year, and the median foreign platform by 0.062. The eight that moved more include Sea (0.290), Alibaba (0.236) and Mogu (0.206). GoTo on-demand moved least, by 0.099, and Tokopedia's one pair, 0.682, is the largest move in Table B1.
 
 ### B.2 The seven windows traced
 
@@ -231,8 +231,8 @@ This table repeats the main test of Section 5.2 (Panel B of Table 5.4) under oth
 | Three marketplaces against the 8 chosen first, comparing pairs of years, absolute growth divergence in points | 38.917 | 7.105 | 0.002 | 0.061 |
 | Three marketplaces against the 8 chosen first, one median per platform, absolute growth divergence in points | | | 0.024 | |
 | Tokopedia and GoTo on-demand as one company, 4 against 27 | 0.231 | 0.062 | 0.002 | 0.005 |
-| Marketplaces only, 3 against 13 (platforms with size and age data) | 0.224 | 0.076 | 0.029 | 0.098 |
-| All platforms except on-demand, 3 against 24 (platforms with size and age data) | 0.224 | 0.059 | 0.008 | 0.035 |
+| Marketplaces only, 3 against 13 (the 31 platforms with a growth rate) | 0.224 | 0.076 | 0.029 | 0.098 |
+| All platforms except on-demand, 3 against 24 (the 31 platforms with a growth rate) | 0.224 | 0.059 | 0.008 | 0.035 |
 | Exact tests over all 201,376 ways to pick the five platforms, main test (exploratory) | 0.224 | 0.062 | 0.003 | 0.010 |
 | Sea moved to the regional group, 6 against 26 (exploratory; exact tests) | 0.231 | 0.061 | <0.001 | <0.001 |
 | Dropping any two of the five platforms, 10 cases (exploratory; exact test) | 0.147 to 0.237 | 0.062 | 0.002 to 0.050 | |
@@ -263,8 +263,8 @@ This table lists the checks on the coefficient on IndonesiaRegion in Table 5.5. 
 
 | Check | Dependent variable | IndonesiaRegion | p, clustered by platform | Wild-bootstrap p | Observations |
 |---|---|---:|---:|---:|---:|
-| Table 5.5, column (3) | lnWedge | 0.080 | 0.841 | 0.866 | 178 |
-| Table 5.5, column (6) | EcoRatio | 17.092 | <0.001 | 0.005 | 178 |
+| Table 5.5, column (3), first specification | lnWedge | 0.080 | 0.841 | 0.866 | 178 |
+| Table 5.5, column (6), first specification | EcoRatio | 17.092 | <0.001 | 0.005 | 178 |
 | Without Blibli | lnWedge; EcoRatio | 0.267; 15.330 | | | |
 | Without Bukalapak | lnWedge; EcoRatio | -0.256; 16.072 | | | |
 | Without GoTo (on-demand) | lnWedge; EcoRatio | 0.148; 18.344 | | | |
@@ -289,7 +289,7 @@ This table lists the checks on the coefficient on IndonesiaRegion in Table 5.5. 
 | Natural logarithm of the ecosystem ratio | lnEcoRatio | 1.677 | <0.001 | 0.006 |  |
 | Ecosystem ratio not winsorized | EcoRatio | 28.550 | 0.008 |  |  |
 
-Table C2 shows that the coefficient on IndonesiaRegion stays large and statistically significant for the ecosystem ratio in every check, and not statistically significant for the wedge.
+Table C2 shows that the coefficient on IndonesiaRegion stays large for the ecosystem ratio in every check and is statistically significant in every check for which a p-value was computed, and that it is not statistically significant for the wedge in any.
 
 **Table C3. Checks on the growth slope**
 
@@ -414,16 +414,16 @@ This table investigates how far the take rate of the three platforms in Table 5.
 
 | TakeRate assumed for Shopee | Grab TransValue computed from | TransValue | Revenue | Wedge | TakeRate |
 |---:|:---|---:|---:|---:|---:|
-| 0.090 | Company-wide ratio | 43.23 | 2.95 | 40.28 | 0.068 |
-| 0.090 | On-demand ratio | 42.42 | 2.95 | 39.47 | 0.069 |
-| 0.100 | Company-wide ratio | 43.23 | 3.16 | 40.07 | 0.073 |
-| 0.100 | On-demand ratio | 42.42 | 3.16 | 39.26 | 0.075 |
-| 0.101 | Company-wide ratio | 43.23 | 3.18 | 40.05 | 0.073 |
-| 0.101 | On-demand ratio | 42.42 | 3.18 | 39.25 | 0.075 |
-| 0.115 | Company-wide ratio | 43.23 | 3.48 | 39.75 | 0.081 |
-| 0.115 | On-demand ratio | 42.42 | 3.48 | 38.94 | 0.082 |
+| 0.090 | Company-wide ratio | 43.233 | 2.947 | 40.285 | 0.068 |
+| 0.090 | On-demand ratio | 42.424 | 2.947 | 39.477 | 0.069 |
+| 0.100 | Company-wide ratio | 43.233 | 3.162 | 40.070 | 0.073 |
+| 0.100 | On-demand ratio | 42.424 | 3.162 | 39.261 | 0.075 |
+| 0.101 | Company-wide ratio | 43.233 | 3.176 | 40.057 | 0.073 |
+| 0.101 | On-demand ratio | 42.424 | 3.176 | 39.248 | 0.075 |
+| 0.115 | Company-wide ratio | 43.233 | 3.485 | 39.747 | 0.081 |
+| 0.115 | On-demand ratio | 42.424 | 3.485 | 38.939 | 0.082 |
 
-Table C6 shows that TakeRate of the three platforms stays between 0.068 and 0.082, and Wedge between US$38.94 and US$40.28 billion, in every combination of the two assumptions.
+Table C6 shows that TakeRate of the three platforms stays between 0.068 and 0.082, and Wedge between US$38.939 and US$40.285 billion, in every combination of the two assumptions.
 
 **Table C7. Tables 5.4 and 5.5 with and without return on assets and debt**
 
@@ -504,7 +504,7 @@ This table investigates whether provinces whose count of online sellers grew fas
 |  | (0.670) | (0.692) | (0.936) | (0.710) | (0.581) | (0.871) |
 | Observations | 34 | 34 | 34 | 34 | 34 | 34 |
 
-Table C9 shows that the coefficient on CountGrowth20to22 is between 1.3 and 1.6 in column (2) in every reading (Panel B), statistically significant at the 5% level in four of the six and at the 10% level in the other two, and that none of the slopes can be told from one. Sales growth contains count growth by construction, so a slope of one would mean that, with the survey's own sample held fixed, sales per seller grew neither faster nor slower where the count grew faster; the estimates do not establish whether that holds. The growth of the survey's own sample is never significant. Adding lnCount2020 (Panel C, column (3)) leaves the slope between 1.30 and 1.61, significant at the 5% level in two of the six readings, at the 10% level in three and not significant in one; without the sample growth (column (1)) it is between 1.31 and 1.66, significant at the 5% level in five readings and at the 10% level in one. In an accounting split of the variance of SalesGrowth20to22, which counts the covariance of its two parts with each, CountGrowth20to22 takes 12 to 21 percent and growth in sales per seller the rest, a split measured with error of unknown direction, because the revenue brackets add noise between provinces and hide differences within each bracket. The main reading, A with mid values and column (2), was named before the models were run. The brackets of the 2023 file add up to 1.9 times BPS's published value for 2022, inside the window of 0.5 to 2 times set before the files were opened, so only the growth of sales is used and not its level. Growth is measured here in logarithms, unlike the simple percentage changes used elsewhere, because only in logarithms does sales growth split exactly into growth in the count and growth in sales per seller. The constant of column (3) has a large standard error because lnCount2020 is not centered. A regression on the national series is not possible: it covers only a few years.
+Table C9 shows that the coefficient on CountGrowth20to22 is between 1.3 and 1.6 in column (2) in every reading (Panel B), statistically significant at the 5% level in four of the six and at the 10% level in the other two, and that none of the slopes can be told from one. Sales growth contains count growth by construction, so a slope of one would mean that, with the survey's own sample held fixed, sales per seller grew neither faster nor slower where the count grew faster; the estimates do not establish whether that holds. The growth of the survey's own sample is never significant. Adding lnCount2020 (Panel C, column (3)) leaves the slope between 1.30 and 1.61, significant at the 5% level in two of the six readings, at the 10% level in three and not significant in one; without the sample growth (column (1)) it is between 1.31 and 1.66, significant at the 5% level in five readings and at the 10% level in one. In an accounting split of the variance of SalesGrowth20to22, which counts the covariance of its two parts with each, CountGrowth20to22 takes 12 to 21 percent and growth in sales per seller the rest, a split measured with error of unknown direction, because the revenue brackets add noise between provinces and hide differences within each bracket. The main reading, A with mid values and column (2), was named before the models were run. The brackets of the 2023 file add up to 1.9 times BPS's published value for 2022, inside the window of 0.5 to 2 times set before the files were opened, so only the growth of sales is used and not its level. Growth is measured here in logarithms, unlike the simple percentage changes used elsewhere, because only in logarithms does sales growth split exactly into growth in the count and growth in sales per seller. With simple percentage changes, the slope in column (2) is larger, between 2.0 and 5.4 (3.762 in the main reading, p = 0.020), statistically significant at the 5% level in three of the six readings and not significant in the other three, and the growth of the survey's own sample is again never significant. The constant of column (3) has a large standard error because lnCount2020 is not centered. A regression on the national series is not possible: it covers only a few years.
 
 ## Appendix D. Registered tests and their outcomes
 

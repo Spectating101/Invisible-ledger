@@ -152,7 +152,7 @@ Ministry of Trade of the Republic of Indonesia. (2026). *Peraturan Menteri Perda
 
 MOGU Inc. (2019–2026). *Annual reports on Form 20-F, filed 2019 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001743971&type=20-F
 
-Momentum Works. (2024). *Ecommerce in Southeast Asia 2024* [Report]. https://momentum.asia/insights/detail/ecommerce-in-southeast-asia-2024 [Primary report not seen; figures as quoted in Setyowati (2024)]
+Momentum Works. (2024). *Ecommerce in Southeast Asia 2024* [Report]. https://momentum.asia/insights/detail/ecommerce-in-southeast-asia-2024 [Primary report not seen; values as quoted in Setyowati (2024)]
 
 Naritomi, J. (2019). Consumers as tax auditors. *American Economic Review, 109*(9), 3031–3072. https://doi.org/10.1257/aer.20160658
 

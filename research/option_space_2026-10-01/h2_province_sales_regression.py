@@ -63,6 +63,21 @@ for reading in ("A", "B"):
             cell[mname] = {"r2": float(r2), "coef": {n: {"b": float(x), "se_hc3": float(s), "p": float(q)} for n, x, s, q in zip(["const"] + regs, bb, se, p)}}
         res["cells"].append(cell)
 
+# 8 Nov 2026, added after the run above (not part of G7): the same three models with growth as the simple percentage change,
+# the definition used everywhere else in the thesis (Prof. Kong, 24 Oct). Reported beside the declared log version, as for Table C4.
+res["cells_simple_pct"] = []
+for reading in ("A", "B"):
+    for scen in ("low", "mid", "high"):
+        v20, v22 = value(reading, scen)
+        V = pd.DataFrame({"prov": a["prov"], "v": v20}).groupby("prov").v.sum().to_frame("V20").join(pd.DataFrame({"prov": b["prov"], "v": v22}).groupby("prov").v.sum().to_frame("V22"), how="inner")
+        c = base.join(V, how="inner"); c = c[(c.V20 > 0) & (c.V22 > 0)]
+        c["gS"] = c.V22 / c.V20 - 1; c["gN"] = c.N22 / c.N20 - 1; c["gR"] = c.n22 / c.n20 - 1; c["lnN20"] = np.log(c.N20)
+        cell = {"reading": reading, "scenario": scen, "provinces": int(len(c))}
+        for mname, regs in (("M1", ["gN"]), ("M2", ["gN", "gR"]), ("M3", ["gN", "gR", "lnN20"])):
+            X = np.column_stack([np.ones(len(c))] + [c[r].values for r in regs]); bb, se, p, r2 = hc3(c.gS.values, X)
+            cell[mname] = {"r2": float(r2), "coef": {n: {"b": float(x), "se_hc3": float(s), "p": float(q)} for n, x, s, q in zip(["const"] + regs, bb, se, p)}}
+        res["cells_simple_pct"].append(cell)
+
 os.makedirs("tables", exist_ok=True)
 json.dump(res, open("tables/h2_province_sales_results.json", "w"), indent=1)
 print("provinces:", res["provinces_with_both_files_and_at_least_30_rows"], "| bracket validation:", round(res["bracket_validation_mid_total_over_783tn"], 3))
@@ -70,3 +85,6 @@ print(f"{'rd':2s} {'scen':4s} {'n':>3s} | {'M1 b(gN)':>9s} {'p':>6s} | {'M2 b(gN
 for c in res["cells"]:
     m1, m2, m3 = c["M1"]["coef"], c["M2"]["coef"], c["M3"]["coef"]
     print(f"{c['reading']:2s} {c['scenario']:4s} {c['provinces']:3d} | {m1['gN']['b']:9.3f} {m1['gN']['p']:6.3f} | {m2['gN']['b']:9.3f} {m2['gN']['p']:6.3f} {m2['gR']['b']:7.3f} {m2['gR']['p']:6.3f} | {m3['gN']['b']:9.3f} {m3['gN']['p']:6.3f} | {c['share_of_gS_variance_that_is_gN']:7.3f} {c['share_that_is_sales_per_seller']:8.3f} {c['corr_gN_gS']:6.3f}")
+print("simple percentage changes (added 8 Nov):")
+for c in res["cells_simple_pct"]:
+    m2 = c["M2"]["coef"]; print(f"{c['reading']:2s} {c['scenario']:4s} M2 b(gN) {m2['gN']['b']:7.3f} p {m2['gN']['p']:6.3f}  b(gR) {m2['gR']['b']:6.3f} p {m2['gR']['p']:6.3f}")
