@@ -73,7 +73,7 @@ The thesis keeps an angry, accusatory voice, heaviest on H2 (official figures ag
 
 **Work not yet done**
 - A paragraph-by-paragraph linear pass of Chapters 5 and 6 (needs the researcher's before-and-after approval), the transaction-value definition map, and a "who gains and loses" note for each rule in Chapter 6.
-- Section 6.5 scoring: GoTo 27 Oct; BPS early Nov; Grab and Sea mid Nov (`SCORING_PREP.md`).
+- ~~Section 6.5 scoring~~: no longer applies. Prof. Kong deleted Section 6.5 and its table of predictions on 28 Oct and the researcher accepted it (checked 12 Nov).
 - The Chinese abstract, keywords, title page and YZU assembly (the researcher's).
 - The M1 upgrade run needs the researcher's LSEG machine.
 
