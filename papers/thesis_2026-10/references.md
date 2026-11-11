@@ -16,6 +16,8 @@ Alibaba Group Holding Limited. (2015–2026). *Annual reports on Form 20-F, file
 
 Armstrong, M. (2006). Competition in two-sided markets. *The RAND Journal of Economics, 37*(3), 668–691. https://doi.org/10.1111/j.1756-2171.2006.tb00037.x
 
+Ayudiana, S. (2026, July 8). Diskon biaya layanan marketplace ditargetkan berlaku Agustus 2026 [Marketplace service-fee discount targeted for August 2026]. *ANTARA*. https://www.antaranews.com/berita/5641444/diskon-biaya-layanan-marketplace-ditargetkan-berlaku-agustus-2026
+
 Bank for International Settlements. (2026). *Central bank policy rates* [Data set, WS_CBPOL, monthly]. https://data.bis.org
 
 Bank Indonesia. (2023). *Laporan perekonomian Indonesia 2022* [Economic report on Indonesia 2022]. https://www.bi.go.id/id/publikasi/laporan/Documents/LPI_2022.pdf
