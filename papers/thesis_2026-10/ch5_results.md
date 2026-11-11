@@ -324,8 +324,6 @@ This table investigates whether national online sales grew mainly because more b
 | No seller stopped | 33.804 to 34.678 | 17.200 | 14.168 to 14.913 | 2.287 to 3.032 | Holds |
 | Sellers stopped at about 5 percent a year | 30.416 to 31.725 | 12.111 | 16.327 to 17.495 | −5.384 to −4.216 | Fails |
 
-Panel B of Table 5.7 takes out the sellers who said they began before 2023 in excess of what the 2022 count can hold. This cuts CountLead from 17.042 points to between 2.287 and 3.032 if no seller stopped, so H2 holds narrowly. If sellers stopped at about 5 percent a year, the rate at which one cohort shrank between the 2020 and 2022 surveys, it falls to between −5.384 and −4.216, so H2 fails.
-
 Buying through platforms did not boom in 2023. Household spending rose by about 9 percent in current prices that year (OECD 2026). Of six measures of buying through platforms, five grew more slowly than household spending, and three fell. Blibli is the one exception. Figure 5.3 sets the measures side by side, each in its own unit.
 
 The statistics that described a boom were of other kinds. Tokopedia's revenue rose by 53 percent and BPS's online sales value by 41 percent, while the buying that platforms carried grew slowly or fell.
