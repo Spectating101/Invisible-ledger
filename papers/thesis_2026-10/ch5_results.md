@@ -317,7 +317,7 @@ This table investigates whether national online sales grew mainly because more b
 | 2023 to 2024, first count for 2023 | 17.083 | 15.307 | 1.540 | 13.767 | Holds |
 | 2023 to 2024, other count for 2023 | 17.083 | 11.842 | 4.686 | 7.156 | Holds |
 
-*Panel B. 2022 to 2023 with the newly counted earlier sellers taken out. More sellers said they began before 2023 than the 2022 count can hold; the extra ones are treated as reached by wider survey coverage and removed, with their sales. The first row assumes that no seller stopped selling, the second that sellers stopped at about 5 percent a year. Each range runs from the low to the high reading of BPS's sales brackets; the count of sellers has one value.*
+*Panel B. 2022 to 2023 with the newly counted earlier sellers taken out. More sellers said they began before 2023 than the 2022 count can hold; the extra ones are treated as reached by wider survey coverage and removed, with their sales. The first row assumes that no seller stopped selling, the second that sellers stopped at about 5 percent a year, the rate at which one cohort shrank between the 2020 and 2022 surveys. Each range runs from the low to the high reading of BPS's sales brackets; the count of sellers has one value.*
 
 | Assumption | OnlineSalesGrowth | SellerCountGrowth | SalesPerBusinessGrowth | CountLead | H2 |
 |---|---:|---:|---:|---:|---|
