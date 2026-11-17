@@ -136,7 +136,7 @@ This table lists the 32 platforms of the panel behind the growth tests of Sectio
 
 Table B1 shows that every Indonesian and regional platform moved its take rate by more than the foreign median of 0.062 in a typical year.
 
-In Table B1, 19 of the 27 foreign platforms moved their take rate by 10 percent or less in a typical year, and the median foreign platform by 0.062. The eight that moved more include Sea (0.290), Alibaba (0.236) and Mogu (0.206). GoTo on-demand moved least, by 0.099, and Tokopedia's one pair, 0.682, is the largest move in Table B1.
+In Table B1, 19 of the 27 foreign platforms moved their take rate by 10 percent or less in a typical year, and the median foreign platform by 0.062. The eight that moved more include Sea (0.290), Alibaba (0.236) and Mogu (0.206). GoTo on-demand moved least of the five Indonesian and regional platforms, by 0.099, and Tokopedia's one pair, 0.682, is the largest move in Table B1.
 
 ### B.2 The seven windows traced
 
@@ -525,7 +525,7 @@ This table lists every registered test with what it predicted, when it was regis
 | W1, W2 | Unregistered firms using social media keep written records and take digital payments more often | 3 Oct 2026 | Hold (29.9 against 12.3 percent; 11.5 against 2.7 percent) |
 | W3 | Their mean annual sales are below about US$6,600 a year (Rp100 million) | 3 Oct 2026 | Falsified (mean about US$7,300 (Rp111 million); median about US$4,000 (Rp60 million)) |
 | F1, F2 | Formal firms with a website take more e-payments and file taxes online more often | 3 Oct 2026 | Hold |
-| F3 | More than one third of formal firms have neither a website nor online tax filing | 3 Oct 2026 | Holds (39.9 percent), after a disclosed coding fix: the first run read "yes, partially" as no for online filing and gave 13.0 percent; the questionnaire counts it as yes |
+| F3 | More than one third of formal firms have neither a website nor online tax filing | 3 Oct 2026 | Holds (39.9 percent), after a disclosed coding fix: the first run took the answer codes as 1 = yes and 2 = no, but the questionnaire codes 2 as "yes, partially" and 3 as no; the first run gave 13.0 percent |
 | X3 | Indonesia's share of firms with neither is the highest of the countries compared | 3 Oct 2026 | Withdrawn as a test (addendum of 16 Oct 2026): published e-filing shares seen at registration already capped every other country below Indonesia. Reported as descriptive (Malaysia 9.1, Thailand 8.7) |
 | X2 | Firms with a website file taxes online more often, in at least 3 of 4 countries | 3 Oct 2026 | Holds in 4 of 4 |
 | Q1 | The test of H1 with quarterly pairs rejects proportional growth, the registered form of H1 | 7 Oct 2026, before it was run, but after the quarterly series had been built and the annual result was known, so it is a robustness check | Falsified (p = 0.188) |
