@@ -348,7 +348,7 @@ Overall, H2 holds on the published statistics, but the registered entry test sho
 
 About half of the 2023 rise in the count is not first-time sellers. Of the rise of 819 thousand sellers in the weighted files, net entry covers 63 percent if no seller stopped and 44 percent if sellers stopped at about 5 percent a year (Appendix C).[^half] Net entry is the sellers who began in 2023 less those who stopped. The rest of the rise is sellers who began before 2023. Hence, the published rise overstates how many sellers started up. This is an exploratory result.
 
-[^half]: Sellers with an earlier start year outnumber the whole 2022 count by about 306 thousand if no seller stopped, 37 percent of the rise, and by about 458 thousand if sellers stopped at about 5 percent a year, 56 percent of the rise.
+[^half]: Sellers with an earlier start year outnumber the whole 2022 count by about 306 thousand, 37 percent of the rise, and the 2022 sellers still selling by about 458 thousand if sellers stopped at about 5 percent a year, 56 percent of the rise.
 
 The cohort counts show a break in 2023. A cohort should only shrink between surveys unless sellers who paused return. The cohorts shrank in every interval except 2023, when the sellers who began by 2020 rose (BPS survey files for activity years 2020, 2022 and 2023).[^cohort]
 
