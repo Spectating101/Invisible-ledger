@@ -4,15 +4,15 @@
 
 (APA 7, alphabetical, cited works only) -->
 
-1stdibs.com, Inc. (2022–2026). *Annual reports on Form 10-K, filed 2022 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001600641&type=10-K
+1stdibs.com, Inc. (2022–2026). *Annual reports on Form 10-K, filed 2022 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001600641
 
-ACV Auctions Inc. (2022–2026). *Annual reports on Form 10-K, filed 2022 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001637873&type=10-K
+ACV Auctions Inc. (2022–2026). *Annual reports on Form 10-K, filed 2022 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001637873
 
 Ahmad, N., & Schreyer, P. (2016). *Measuring GDP in a digitalised economy* (OECD Statistics Working Papers No. 2016/07). OECD Publishing. https://doi.org/10.1787/5jlwqd81d09r-en
 
 Airbnb, Inc. (2021–2026). *Quarterly earnings releases (Form 8-K, Exhibit 99.1), filed 2021 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001559720&type=8-K
 
-Alibaba Group Holding Limited. (2015–2026). *Annual reports on Form 20-F, filed 2015 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001577552&type=20-F
+Alibaba Group Holding Limited. (2015–2026). *Annual reports on Form 20-F, filed 2015 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001577552
 
 Armstrong, M. (2006). Competition in two-sided markets. *The RAND Journal of Economics, 37*(3), 668–691. https://doi.org/10.1111/j.1756-2171.2006.tb00037.x
 
@@ -52,13 +52,13 @@ CNN Indonesia. (2026a, May 8). *Pemerintah ogah atur tarif admin Shopee-TikTok S
 
 CNN Indonesia. (2026b, October 9). *Perpres ojol terbit, tegaskan potongan 8% dan tarif diatur Kemenhub* [Ojol regulation issued, confirms the 8% cut and fares set by the transport ministry]. https://www.cnnindonesia.com/otomotif/20261009100050-579-1413414/perpres-ojol-terbit-tegaskan-potongan-8-dan-tarif-diatur-kemenhub
 
-D-Market Electronic Services & Trading (Hepsiburada). (2022–2026). *Annual reports on Form 20-F, filed 2022 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001850235&type=20-F
+D-Market Electronic Services & Trading (Hepsiburada). (2022–2026). *Annual reports on Form 20-F, filed 2022 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001850235
 
 Davis, A. K. (2002). The value relevance of revenue for Internet firms: Does reporting grossed-up or barter revenue make a difference? *Journal of Accounting Research, 40*(2), 445–477. https://doi.org/10.1111/1475-679X.00056
 
 Denes, M. R., Lagaras, S., & Tsoutsoura, M. (2025). Entrepreneurship and the gig economy: Evidence from U.S. tax returns. *Journal of Financial Economics, 173*, Article 104156. https://doi.org/10.1016/j.jfineco.2025.104156
 
-Despegar.com, Corp. (2018–2025). *Annual reports on Form 20-F, filed 2018 to 2025* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001703141&type=20-F
+Despegar.com, Corp. (2018–2025). *Annual reports on Form 20-F, filed 2018 to 2025* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001703141
 
 Directorate General of Taxes. (2026, October 1). *Pemungutan PPh Pasal 22 melalui marketplace mulai dilaksanakan 1 Oktober 2026* [Marketplace collection of income tax begins 1 October 2026] [Press release]. Ministry of Finance of the Republic of Indonesia. https://pajak.go.id/en/node/120661
 
@@ -74,9 +74,9 @@ European Union. (2021). Council Directive (EU) 2021/514 of 22 March 2021 amendin
 
 Evans, D. S., & Schmalensee, R. (2016). *Matchmakers: The new economics of multisided platforms*. Harvard Business Review Press.
 
-Expedia Group, Inc. (2015–2026). *Annual reports on Form 10-K, filed 2015 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001324424&type=10-K
+Expedia Group, Inc. (2015–2026). *Annual reports on Form 10-K, filed 2015 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001324424
 
-Fiverr International Ltd. (2020–2026). *Annual reports on Form 20-F, filed 2020 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001762301&type=20-F
+Fiverr International Ltd. (2020–2026). *Annual reports on Form 20-F, filed 2020 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001762301
 
 Givoly, D., Li, Y., Lourie, B., & Nekrasov, A. (2019). Key performance indicators as supplements to earnings: Incremental informativeness, demand factors, measurement issues, and properties of their forecasts. *Review of Accounting Studies, 24*(4), 1147–1183. https://doi.org/10.1007/s11142-019-09514-y
 
@@ -108,7 +108,7 @@ Grab Holdings Limited. (2022–2026). *Annual reports on Form 20-F, filed 2022 t
 
 Grab Holdings Limited. (2026, August 3). *Grab (GRAB) Q2 2026 earnings call transcript* [Transcript]. The Motley Fool via AOL. https://www.aol.com/articles/grab-grab-q2-2026-earnings-141515000.html [Third-party transcript by The Motley Fool, published August 11, 2026]
 
-GrubHub Inc. (2015–2021). *Annual reports on Form 10-K, filed 2015 to 2021* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001594109&type=10-K
+GrubHub Inc. (2015–2021). *Annual reports on Form 10-K, filed 2015 to 2021* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001594109
 
 Hagiu, A., & Wright, J. (2015). Multi-sided platforms. *International Journal of Industrial Organization, 43*, 162–174. https://doi.org/10.1016/j.ijindorg.2015.03.003
 
@@ -122,9 +122,9 @@ International Monetary Fund. (2018). *Measuring the digital economy* (IMF Policy
 
 Jegadeesh, N., & Livnat, J. (2006). Revenue surprises and stock returns. *Journal of Accounting and Economics, 41*(1–2), 147–171. https://doi.org/10.1016/j.jacceco.2005.10.003
 
-Joint Stock Company Kaspi.kz. (2024–2026). *Annual reports on Form 20-F, filed 2024 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001985487&type=20-F
+Joint Stock Company Kaspi.kz. (2024–2026). *Annual reports on Form 20-F, filed 2024 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001985487
 
-Jumia Technologies AG. (2020–2026). *Annual reports on Form 20-F, filed 2020 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001756708&type=20-F
+Jumia Technologies AG. (2020–2026). *Annual reports on Form 20-F, filed 2020 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001756708
 
 KabarBursa. (2024, January 18). *Sepanjang 2023 transaksi eCommerce tembus Rp453,75 triliun* [E-commerce transactions reached Rp453.75 trillion in 2023]. https://www.kabarbursa.com/market-hari-ini/sepanjang-2023-transaksi-ecommerce-tembus-rp45375-triliun
 
@@ -144,7 +144,7 @@ Mann, H. B., & Whitney, D. R. (1947). On a test of whether one of two random var
 
 McKenzie, D., & Paffhausen, A. L. (2019). Small firm death in developing countries. *The Review of Economics and Statistics, 101*(4), 645–657. https://doi.org/10.1162/rest_a_00798
 
-MercadoLibre, Inc. (2016–2026). *Annual reports on Form 10-K, filed 2016 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001099590&type=10-K
+MercadoLibre, Inc. (2016–2026). *Annual reports on Form 10-K, filed 2016 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001099590
 
 Ministry of Finance of the Republic of Indonesia. (2025). *Peraturan Menteri Keuangan Nomor 37 Tahun 2025 tentang penunjukan pihak lain sebagai pemungut pajak penghasilan serta tata cara pemungutan, penyetoran, dan pelaporan pajak penghasilan yang dipungut oleh pihak lain atas penghasilan yang diterima atau diperoleh pedagang dalam negeri dengan mekanisme perdagangan melalui sistem elektronik* [Finance Minister Regulation No. 37 of 2025]. https://jdih.kemenkeu.go.id/dok/pmk-37-tahun-2025
 
@@ -152,7 +152,7 @@ Ministry of Trade of the Republic of Indonesia. (2023). *Peraturan Menteri Perda
 
 Ministry of Trade of the Republic of Indonesia. (2026). *Peraturan Menteri Perdagangan Nomor 19 Tahun 2026 tentang penyelenggaraan usaha perdagangan melalui sistem elektronik* [Trade Minister Regulation No. 19 of 2026 on conducting e-commerce business]. Berita Negara Republik Indonesia Tahun 2026 Nomor 367. https://jdih.kemendag.go.id/peraturan/peraturan-menteri-perdagangan-republik-indonesia-nomor-19-tahun-2026-tentang-penyelenggaraan-usaha-perdagangan-melalui-sistem-elektronik-1
 
-MOGU Inc. (2019–2026). *Annual reports on Form 20-F, filed 2019 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001743971&type=20-F
+MOGU Inc. (2019–2026). *Annual reports on Form 20-F, filed 2019 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001743971
 
 Momentum Works. (2024). *Ecommerce in Southeast Asia 2024* [Report]. https://momentum.asia/insights/detail/ecommerce-in-southeast-asia-2024 [Primary report not seen; values as quoted in Setyowati (2024)]
 
@@ -166,9 +166,9 @@ Organisation for Economic Co-operation and Development. (2023). *OECD handbook o
 
 Organisation for Economic Co-operation and Development. (2026). *Quarterly national accounts: Indonesia, household and NPISH final consumption expenditure* [Data set]. OECD Data Explorer. https://data-explorer.oecd.org
 
-Ozon Holdings PLC. (2021–2023). *Annual reports on Form 20-F, filed 2021 to 2023* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001822829&type=20-F
+Ozon Holdings PLC. (2021–2023). *Annual reports on Form 20-F, filed 2021 to 2023* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001822829
 
-PDD Holdings Inc. (2019–2026). *Annual reports on Form 20-F, filed 2019 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001737806&type=20-F
+PDD Holdings Inc. (2019–2026). *Annual reports on Form 20-F, filed 2019 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001737806
 
 Pomeranz, D. (2015). No taxation without information: Deterrence and self-enforcement in the value added tax. *American Economic Review, 105*(8), 2539–2569. https://doi.org/10.1257/aer.20130393
 
@@ -204,7 +204,7 @@ Rakuten Group, Inc. (n.d.). *Gross merchandise sales and number of employees*. R
 
 Rakuten Group, Inc. (2026). *FY2025 fourth quarter and full-year results presentation*. https://global.rakuten.com/corp/investors/assets/doc/documents/25Q4MAINPPT_E.pdf
 
-RB Global, Inc. (2016–2026). *Annual reports on Form 10-K, filed 2016 to 2026 (as Ritchie Bros. Auctioneers until 2023)* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001046102&type=10-K
+RB Global, Inc. (2016–2026). *Annual reports on Form 10-K, filed 2016 to 2026 (as Ritchie Bros. Auctioneers until 2023)* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001046102
 
 Rochet, J.-C., & Tirole, J. (2003). Platform competition in two-sided markets. *Journal of the European Economic Association, 1*(4), 990–1029. https://doi.org/10.1162/154247603322493212
 
@@ -220,7 +220,7 @@ Setyowati, D. (2026, May 18). TikTok Shop Tokopedia sesuaikan biaya admin seller
 
 Shopify Inc. (2017–2026). *Annual reports on Form 40-F, filed 2017 to 2024, and Form 10-K, filed 2025 and 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001594805
 
-TheRealReal, Inc. (2020–2026). *Annual reports on Form 10-K, filed 2020 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001573221&type=10-K
+TheRealReal, Inc. (2020–2026). *Annual reports on Form 10-K, filed 2020 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001573221
 
 Trueman, B., Wong, M. H. F., & Zhang, X.-J. (2000). The eyeballs have it: Searching for the value in Internet stocks. *Journal of Accounting Research, 38*(Supplement), 137–162. https://doi.org/10.2307/2672912
 
@@ -234,13 +234,13 @@ UNCTAD. (2024). *Business e-commerce sales and the role of online platforms*. Un
 
 U.S. Securities and Exchange Commission. (2026). *EDGAR company facts: XBRL financial data for annual filings (Forms 10-K, 20-F and 40-F)* [Total assets]. https://data.sec.gov/api/xbrl/companyfacts/
 
-Upwork Inc. (2019–2026). *Annual reports on Form 10-K, filed 2019 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001627475&type=10-K
+Upwork Inc. (2019–2026). *Annual reports on Form 10-K, filed 2019 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001627475
 
-Vacasa, Inc. (2022–2025). *Annual reports on Form 10-K, filed 2022 to 2025* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001874944&type=10-K
+Vacasa, Inc. (2022–2025). *Annual reports on Form 10-K, filed 2022 to 2025* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001874944
 
-Vivid Seats Inc. (2022–2026). *Annual reports on Form 10-K, filed 2022 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001856031&type=10-K
+Vivid Seats Inc. (2022–2026). *Annual reports on Form 10-K, filed 2022 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001856031
 
-Waitr Holdings Inc. (2019–2023). *Annual reports on Form 10-K, filed 2019 to 2023* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001653247&type=10-K
+Waitr Holdings Inc. (2019–2023). *Annual reports on Form 10-K, filed 2019 to 2023* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001653247
 
 World Bank. (2023a). *Indonesia Enterprise Survey 2023* [Data set]. Enterprise Surveys. https://www.enterprisesurveys.org
 
@@ -248,7 +248,7 @@ World Bank. (2023b). *Indonesia Informal Sector Enterprise Survey 2023* [Data se
 
 World Bank. (2026). *World development indicators* [GDP in current US dollars, GDP growth, consumer-price inflation, household final consumption expenditure growth and official exchange rate (LCU per US$, period average), 2012–2025]. https://data.worldbank.org
 
-Yatra Online, Inc. (2017–2026). *Annual reports on Form 20-F, filed 2017 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001516899&type=20-F
+Yatra Online, Inc. (2017–2026). *Annual reports on Form 20-F, filed 2017 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001516899
 
 Zalando SE. (n.d.). *Key figures 2021*. Retrieved October 29, 2026, from https://corporate.zalando.com/en/investor-relations/key-figures-2021
 
