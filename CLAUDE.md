@@ -1,18 +1,14 @@
 # Claude routing note
 
-Before doing any thesis work in this repository, read:
+Before doing any thesis work in this repository, sync the branches (`DECISIONS.md`, section 0: `git fetch --all`, then take the branch with the newest thesis work), then read:
 
-1. `papers/thesis_2026-10/DECISIONS.md` (what the researcher has settled, what is open, how work has gone wrong before, how to sync the branches; it wins over the older files below)
-2. `AGENTS.md`
-3. `docs/HANDOFF_2026-10-16.md`
-4. `docs/analysis/H2_COVERAGE_ADJUSTED_SCENARIOS_2026-10-16.md`
-5. `CANONICAL_ARTIFACTS.md`
-6. `docs/CURRENT_STATUS.md` (September groundwork state; superseded for the thesis by item 1)
+1. `papers/thesis_2026-10/DECISIONS.md`: its **Current round** block first (where the work stands, the live files, what is open), then what the researcher has settled, how work has gone wrong before and how to sync the branches. It wins over every older file.
+2. `papers/thesis_2026-10/README.md` (the writing rules) and Part D of `papers/thesis_2026-10/EDIT_HISTORY.md` for the chapter you will touch.
+3. `research/option_space_2026-10-01/PREREGISTRATION.md` before running or reporting any test (register a new test there first).
+4. `AGENTS.md` and `CANONICAL_ARTIFACTS.md` for the proposal artifacts and the research boundaries.
 
-Latest session handoff (2 Nov 2026, after Prof. Kong's 1 Nov reply): `papers/thesis_2026-10/HANDOFF_2026-11-02.md` (read it first; it lists what is built, what was run, the open decisions and how to build and check). Earlier handoff (26 Oct 2026): `papers/thesis_2026-10/HANDOFF_2026-10-26.md` (read its section 0 first: the voice constraint outranks the advisor profile and the benchmark model). Earlier handoff (25 Oct 2026): `papers/thesis_2026-10/HANDOFF_2026-10-25.md`, with `KONG_NEXT_REPLY_PLAN.md` (prediction model and the two scenarios for Prof. Kong's next reply) and `KONG_COMMENTS_TRACE.md`.
+Do not route from dated handoffs: the Current round block replaces them. Superseded handoffs are in `papers/thesis_2026-10/archive/handoffs/` (tracked) and `papers/thesis_2026-10/benchmark/refs/handoffs/` (private), history only. Prof. Kong's files, the comment registers and the private handoffs are in the git-ignored `papers/thesis_2026-10/benchmark/refs/` (`kong_rounds/`, `registers/`, `handoffs/`, `sent/`), because the repository is public. `docs/` is September proposal-era groundwork plus a few superseded October notes (`docs/HANDOFF_2026-10-16.md`, `docs/analysis/H2_COVERAGE_ADJUSTED_SCENARIOS_2026-10-16.md`); read it only when a task names it.
 
-Important: the canonical GitHub artifact still points to the 27 September proposal because that is the examined proposal artifact. It is **not** the newest full thesis manuscript.
-
-The newest thesis is committed in `papers/thesis_2026-10/` (chapters, abstract, references, `README.md` with the writing rules, and `EDIT_HISTORY.md` as the running log). Its reading copy is `papers/thesis_2026-10/reading/thesis_reading_copy_*.pdf`, built by `reading/build_reading.sh`. The 15 October full check is `research/option_space_2026-10-01/materials_2026-10-15/FULL_CHECK_2026-10-15.md`, with the 16 October number and reference audits beside it. Before editing any chapter: sync the branches (`DECISIONS.md`, section 0), read `DECISIONS.md`, then `papers/thesis_2026-10/README.md` and Part D of `EDIT_HISTORY.md` for that chapter. The approvals are in Part D, not at the end of the log. Do not propose a structural or ordering change without checking that it is not already settled.
+Important: the canonical GitHub artifact still points to the 27 September proposal because that is the examined proposal artifact. It is **not** the newest full thesis manuscript. The thesis is in `papers/thesis_2026-10/`; it is built with `reading/build_yzu_docx.sh` (run with `HOME=/home/phyrexian`).
 
 Do not reconstruct the October thesis from the September proposal. Preserve the registered / exploratory / descriptive distinction and prioritize integration, correction, readability and defence preparation over adding scope.

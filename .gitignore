@@ -56,3 +56,21 @@ papers/thesis_2026-10/reading/.~lock.*
 /s41267-*.pdf
 /side-academic-papers-*.zip
 /全書下載檔.pdf
+
+# 30 Nov 2026 cleanup: advisor material, licensed-derived values, local noise (repository is public)
+/*Kong*
+/Invisible_Ledger_*
+/Thesis*
+papers/reference/*Kong*
+papers/thesis_2026-10/reading/build_comment_map.py
+docs/KONG_COMMENT_COVERAGE_*.md
+papers/thesis_2026-10/KONG_NEXT_REPLY_PLAN.md
+papers/thesis_2026-10/reading/what_changed.tmp.html
+papers/thesis_2026-10/reading/_old/
+papers/thesis_2026-10/reading/*.docx
+papers/thesis_2026-10/reading/thesis_*.pdf
+papers/thesis_2026-10/reading/WHAT_CHANGED_*.pdf
+papers/thesis_2026-10/alternatives/*/
+papers/thesis_2026-10/alternatives/SENT_TO_KONG_*
+research/option_space_2026-10-01/tables/r7_controls.csv
+/.cache/

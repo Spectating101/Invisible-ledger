@@ -1,17 +1,10 @@
 # AI assistant instructions
 
-Read these files before changing this repository:
-
-1. `CANONICAL_ARTIFACTS.md`
-2. `docs/CURRENT_STATUS.md`
-3. `docs/PROJECT_HISTORY.md`
-4. `docs/METHODOLOGY.md`
-5. `data/README.md`
-6. `docs/KNOWN_LIMITATIONS.md`
+For thesis work, start with `papers/thesis_2026-10/DECISIONS.md` (its Current round block first). For the proposal artifacts and the September groundwork, read `CANONICAL_ARTIFACTS.md`, then `docs/CURRENT_STATUS.md`, `docs/PROJECT_HISTORY.md`, `docs/METHODOLOGY.md`, `data/README.md` and `docs/KNOWN_LIMITATIONS.md` (all proposal-era).
 
 ## Thesis rewrite (October 2026): read this first when writing
 
-Start with `papers/thesis_2026-10/DECISIONS.md`: what the researcher has settled, what is open, how work has gone wrong before, and how to sync the branches. The root `HANDOFF.md` (12 Oct) is background only; its branch advice and next steps are superseded. The thesis is being written in `papers/thesis_2026-10/`. Before drafting or revising any chapter, read that folder's `README.md` (how to continue, and the writing rules agreed with the researcher) and `EDIT_HISTORY.md` (every concern raised by the committee, the researcher and the reviews, with status). Voice: `research/option_space_2026-10-01/GOLDEN_PITCH.md`. Order of the story: `NARRATIVE_ARC.md` in the same folder. Licensed data are off the repository: `research/option_space_2026-10-01/LICENSED_DATA.md`. Work on the branch with the newest thesis work (`DECISIONS.md`, section 0); `proposal/integrated-2026-09-16` is no longer the working branch.
+Start with `papers/thesis_2026-10/DECISIONS.md`: where the current round stands, what the researcher has settled, what is open, how work has gone wrong before, and how to sync the branches. Old handoffs (including the former root `HANDOFF.md`) are in `papers/thesis_2026-10/archive/handoffs/` and, where they quote Prof. Kong, in the private `papers/thesis_2026-10/benchmark/refs/handoffs/`; background only. The thesis is being written in `papers/thesis_2026-10/`. Before drafting or revising any chapter, read that folder's `README.md` (how to continue, and the writing rules agreed with the researcher) and `EDIT_HISTORY.md` (every concern raised by the committee, the researcher and the reviews, with status). Voice: `research/option_space_2026-10-01/GOLDEN_PITCH.md`. Order of the story: `NARRATIVE_ARC.md` in the same folder. Licensed data are off the repository: `research/option_space_2026-10-01/LICENSED_DATA.md`. Work on the branch with the newest thesis work (`DECISIONS.md`, section 0); `proposal/integrated-2026-09-16` is no longer the working branch.
 
 ## Canonical proposal rule
 
@@ -41,7 +34,7 @@ The thesis executes the 27 September proposal. It is not a new concept. Do not c
 
 **Advisor feedback pattern (Prof. Kong).** Define every term at first use. Use one term and one currency (GTV, USD). Explain every table in the text. State the geographic and business scope of every sample. Say whether a measure is the author's own. Explain unusual sources. Cite finance work. Give findings at economic scale. Her comments were written on whole thesis drafts: apply the concern behind a comment, not its literal wording, and treat "make it easier to read" as the main request.
 
-**Open items.** The reference list has not been checked against the 27 September text (eight references were once supplied from general knowledge). The YZU thesis template has never been seen.
+**Open items.** Kept in `papers/thesis_2026-10/DECISIONS.md` (section 2 and the Current round block), not here.
 
 ## Research boundaries
 
@@ -64,4 +57,4 @@ The thesis executes the 27 September proposal. It is not a new concept. Do not c
 - Missing data stay missing. No interpolation or annual-total division by four.
 - Before manuscript changes, verify that the proposed table can be reproduced from repository data.
 - Before proposal comparisons or rewrites, read the active searchable text mirror or September 24 DOCX; do not retrieve a historical candidate by keyword and treat it as current.
-- Update `docs/CURRENT_STATUS.md` when a sample decision is actually approved or rejected.
+- Record a sample decision in `papers/thesis_2026-10/DECISIONS.md` when the researcher actually approves or rejects it.
