@@ -94,7 +94,7 @@ for t in d.tables:
         else: wid = [int(TW * m / sum(minw)) for m in minw]          # nothing fits: scale the minimums to the page
     FS = 9; TWx = TW
     if n >= 12: TWx = TW_L; wid = [2300] + [(TW_L - 2300) // (n - 1)] * (n - 1); FS = 8      # 2 Nov 2026 (her #381, #384): the merged correlation matrix sits alone on a landscape page
-    elif n >= 10: wid = [1500] + [(TW - 1500) // (n - 1)] * (n - 1); FS = 8 if n == 10 else 7      # a wide matrix (Prof. Kong's correlation table): 8 pt (7 pt from 11 columns), fixed first column
+    elif n >= 9: TWx = TW_L; wid = [2400] + [(TW_L - 2400) // (n - 1)] * (n - 1); FS = 8      # 2 Dec 2026: Tables 4 and 6 (eight and nine columns of results, K265/K268/K273) on landscape pages, as the correlation matrix
     tblPr = t._tbl.tblPr
     for tag in ("w:tblBorders", "w:tblW", "w:tblLayout", "w:tblCellMar"):
         for old in tblPr.findall(qn(tag)): tblPr.remove(old)
@@ -108,7 +108,7 @@ for t in d.tables:
                     and t.rows[0].cells[0].text.strip() == "Sample"
                     and t.rows[0].cells[1].text.strip() == "All platforms"
                     and t.rows[2].cells[0].text.strip() == "TransValueGrowth")
-    vertical_pad = 15 if growth_panel else 30  # twips: 0.75 pt / 1.5 pt
+    vertical_pad = 15 if growth_panel else (0 if 9 <= n < 12 else 30)  # twips: 0.75 pt / 1.5 pt; 2 Dec 2026: no padding in the landscape regression tables (Tables 4 and 6), so each panel fits its page
     for edge, v in (("top", vertical_pad), ("left", 0), ("bottom", vertical_pad), ("right", 40 if n >= 10 else 100)):
         e = OxmlElement(f"w:{edge}"); e.set(qn("w:w"), str(v)); e.set(qn("w:type"), "dxa"); mar.append(e)
     tblPr.append(mar)
@@ -153,7 +153,7 @@ for t in d.tables:
                 tb = OxmlElement("w:tcBorders"); tb.append(rule("bottom", 3)); tcPr.append(tb)
             for p in c.paragraphs:
                 pf = p.paragraph_format; pf.alignment = WD_ALIGN_PARAGRAPH.CENTER if ci in centre_cols else WD_ALIGN_PARAGRAPH.LEFT; pf.space_before = Pt(0); pf.space_after = Pt(0)
-                pf.line_spacing_rule = WD_LINE_SPACING.EXACTLY; pf.line_spacing = Pt(11)
+                pf.line_spacing_rule = WD_LINE_SPACING.EXACTLY; pf.line_spacing = Pt(9.5 if 9 <= n < 12 else 11)   # 2 Dec 2026: 8 pt type in the landscape regression tables on 9.5 pt lines, so each panel fits its page
                 run_fmt(p, HFS if ri <= hdr_last else FS, True if ri <= hdr_last else None)
 # significance stars: the plain asterisk (the asterisk operator falls back to a wider font and wraps in narrow columns); a negative number in a table takes the true minus sign, as Table 5 does
 for t in d.tables:
@@ -427,15 +427,30 @@ from docx.oxml.ns import qn as _qn
 def _no_start(sp):
     for e in sp.findall(_qn("w:pgNumType")):
         if e.get(_qn("w:start")) is not None: del e.attrib[_qn("w:start")]
-for _tb in [t for t in body.iter(_qn("w:tbl")) if len(t.findall(_qn("w:tblGrid") + "/" + _qn("w:gridCol"))) >= 12]:
+_prev_end = None
+for _tb in [t for t in body.iter(_qn("w:tbl")) if len(t.findall(_qn("w:tblGrid") + "/" + _qn("w:gridCol"))) >= 9]:   # 2 Dec 2026: from 9 columns (Tables 4 and 6), was 12
     _cap = _tb.getprevious()
     while _cap is not None and not (_cap.tag == _qn("w:p") and "".join(x.text or "" for x in _cap.iter(_qn("w:t"))).startswith("Table ")): _cap = _cap.getprevious()
     if _cap is None: continue
+    # 2 Dec 2026: the panels of one table (only paragraphs between the end of the last wide table and this caption) share one landscape section;
+    # a portrait section between them left a blank page
+    _x = _cap.getprevious(); _only_paras = True
+    while _x is not None and _x is not _prev_end:
+        if _x.tag != _qn("w:p") or _x.find(".//" + _qn("w:sectPr")) is not None: _only_paras = False; break
+        _x = _x.getprevious()
+    if _prev_end is not None and _x is _prev_end and _only_paras:
+        _land = _prev_end.find(".//" + _qn("w:sectPr")); _prev_end.getparent().remove(_prev_end)
+        _b2 = OxmlElement("w:p"); _p2 = OxmlElement("w:pPr"); _p2.append(_land); _b2.append(_p2); _tb.addnext(_b2); _prev_end = _b2
+        continue
     _first = copy.deepcopy(final)                                    # ends the portrait section before the table; keeps the numbering start of the main text
     _land = copy.deepcopy(final); _no_start(_land)
     _pg = _land.find(_qn("w:pgSz")); _w, _h = _pg.get(_qn("w:w")), _pg.get(_qn("w:h")); _pg.set(_qn("w:w"), _h); _pg.set(_qn("w:h"), _w); _pg.set(_qn("w:orient"), "landscape")
-    _b1 = OxmlElement("w:p"); _p1 = OxmlElement("w:pPr"); _p1.append(_first); _b1.append(_p1); _cap.addprevious(_b1)
-    _b2 = OxmlElement("w:p"); _p2 = OxmlElement("w:pPr"); _p2.append(_land); _b2.append(_p2); _tb.addnext(_b2)
+    _start = _cap; _pv = _cap.getprevious()                           # 4 Dec 2026: a heading right above the caption moves to the landscape page with it (C.5 stood alone at a page foot)
+    if _pv is not None and _pv.tag == _qn("w:p"):
+        _ps = _pv.find(_qn("w:pPr") + "/" + _qn("w:pStyle"))
+        if _ps is not None and (_ps.get(_qn("w:val")) or "").startswith("Heading"): _start = _pv
+    _b1 = OxmlElement("w:p"); _p1 = OxmlElement("w:pPr"); _p1.append(_first); _b1.append(_p1); _start.addprevious(_b1)
+    _b2 = OxmlElement("w:p"); _p2 = OxmlElement("w:pPr"); _p2.append(_land); _b2.append(_p2); _tb.addnext(_b2); _prev_end = _b2
     _no_start(final)                                                 # the rest of the document continues the page numbers
 d.save(out + ".tmp")
 d2 = docx.Document(out + ".tmp")

@@ -42,6 +42,6 @@ def link(y_from, y_to, label, sub, y_text):
     ax.text(7.55, y_text + 0.2, label, ha="left", va="center", fontsize=11, fontweight="bold", color=INK)
     ax.text(7.55, y_text - 0.3, sub, ha="left", va="center", fontsize=9, color=INK2)
 
-link(base + 1.8, base + 4.0, "H1, the inner link", "As a platform matures, does revenue\ngrow faster than transaction value?", base + 2.75)
+link(base + 1.8, base + 4.0, "H1, the inner link", "Does revenue track\ntransaction value?", base + 2.75)
 link(base + 4.0, base + 6.4, "H2, the outer link", "Does national online growth come\nmainly from more businesses?", base + 5.2)
 fig.savefig(OUT / "fig3_1_two_links.png", bbox_inches="tight", facecolor="white"); plt.close(fig)

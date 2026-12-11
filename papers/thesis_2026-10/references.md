@@ -48,6 +48,8 @@ Caillaud, B., & Jullien, B. (2003). Chicken & egg: Competition among intermediat
 
 Cameron, A. C., Gelbach, J. B., & Miller, D. L. (2008). Bootstrap-based improvements for inference with clustered errors. *The Review of Economics and Statistics, 90*(3), 414–427. https://doi.org/10.1162/rest.90.3.414
 
+CNBC Indonesia. (2024, January 17). *Wow! BI bilang transaksi ecommerce RI di 2023 capai Rp 453,75 T* [Bank Indonesia says Indonesia's e-commerce transactions reached Rp453.75 trillion in 2023]. https://www.cnbcindonesia.com/tech/20240117161550-37-506662/wow-bi-bilang-transaksi-ecommerce-ri-di-2023-capai-rp-45375-t
+
 CNN Indonesia. (2026a, May 8). *Pemerintah ogah atur tarif admin Shopee-TikTok Shop usai seller ngeluh* [Government declines to regulate Shopee and TikTok Shop admin fees after sellers complain]. https://www.cnnindonesia.com/ekonomi/20260507165414-92-1356232/pemerintah-ogah-atur-tarif-admin-shopee-cs-meski-dikeluhkan-seller
 
 CNN Indonesia. (2026b, October 9). *Perpres ojol terbit, tegaskan potongan 8% dan tarif diatur Kemenhub* [Ojol regulation issued, confirms the 8% cut and fares set by the transport ministry]. https://www.cnnindonesia.com/otomotif/20261009100050-579-1413414/perpres-ojol-terbit-tegaskan-potongan-8-dan-tarif-diatur-kemenhub
@@ -102,8 +104,6 @@ Government of the Republic of Indonesia. (2026). *Peraturan Pemerintah Nomor 20 
 
 Government of Viet Nam. (2025). *Nghị định số 117/2025/NĐ-CP quy định quản lý thuế đối với hoạt động kinh doanh trên nền tảng thương mại điện tử, nền tảng số của hộ, cá nhân* [Decree No. 117/2025/ND-CP on tax administration for business activities on e-commerce and digital platforms of households and individuals; issued June 9, 2025; effective July 1, 2025]. https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/117-ndcp.signed.pdf
 
-Grab Holdings Limited. (2021). *Prospectus (Form 424B3)* [SEC filing]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001855612&type=424B3
-
 Grab Holdings Limited. (2022–2026). *Annual reports on Form 20-F, filed 2022 to 2025, and quarterly results releases (Form 6-K, Exhibit 99.1), filed 2022 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001855612
 
 Grab Holdings Limited. (2026, August 3). *Grab (GRAB) Q2 2026 earnings call transcript* [Transcript]. The Motley Fool via AOL. https://www.aol.com/articles/grab-grab-q2-2026-earnings-141515000.html [Third-party transcript by The Motley Fool, published August 11, 2026]
@@ -130,13 +130,15 @@ KabarBursa. (2024, January 18). *Sepanjang 2023 transaksi eCommerce tembus Rp453
 
 Kleven, H. J., Knudsen, M. B., Kreiner, C. T., Pedersen, S., & Saez, E. (2011). Unwilling or unable to cheat? Evidence from a tax audit experiment in Denmark. *Econometrica, 79*(3), 651–692. https://doi.org/10.3982/ECTA9113
 
+Kontan. (2024, January 18). *Nilai transaksi e-commerce 2023 turun, tetapi volume jual beli meningkat* [The value of e-commerce transactions fell in 2023, but the volume of trade rose]. https://industri.kontan.co.id/news/nilai-transaksi-e-commerce-2023-turun-tetapi-volume-jual-beli-meningkat
+
+Kontan. (2025, March 23). *Transaksi ecommerce Indonesia 2019–2024* [Indonesia's e-commerce transactions, 2019–2024] [Infographic; source: Bank Indonesia]. Pusat Data Kontan. https://pusatdata.kontan.co.id/infografik/88/Transaksi-Ecommerce-Indonesia-2019-2024
+
 London Stock Exchange Group. (2026). *LSEG Workspace: Year-end market capitalization of listed platforms, 2019–2025* [Data set]. Retrieved October 8, 2026, under the Yuan Ze University license.
 
 Lyft, Inc. (2020–2026). *Annual reports on Form 10-K, filed 2020 to 2026, and quarterly earnings releases (Form 8-K, Exhibit 99.1), filed 2023 to 2026* [SEC filing collection]. U.S. Securities and Exchange Commission. https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001759509
 
 MacKinnon, J. G., & Webb, M. D. (2018). The wild bootstrap for few (treated) clusters. *The Econometrics Journal, 21*(2), 114–135. https://doi.org/10.1111/ectj.12107
-
-MacKinnon, J. G., & Webb, M. D. (2019). Wild bootstrap randomization inference for few treated clusters. In *The econometrics of complex survey data* (Advances in Econometrics, Vol. 39, pp. 61–85). https://doi.org/10.1108/S0731-905320190000039003
 
 MacKinnon, J. G., & White, H. (1985). Some heteroskedasticity-consistent covariance matrix estimators with improved finite sample properties. *Journal of Econometrics, 29*(3), 305–325.
 

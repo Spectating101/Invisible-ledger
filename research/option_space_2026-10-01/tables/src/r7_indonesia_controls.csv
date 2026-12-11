@@ -1,0 +1,14 @@
+entity,year,total_assets,total_liabilities,equity,cash,ppe_net,unit,source
+Blibli,2021,18389454.0,8304395.0,10085059.0,4999157.0,1804822.0,IDR million,asset-about.blibli.com/2023/03/FS-Consolidated_Global-Digital-Niaga_Dec-2022.pdf p.14-15 (comparative)
+Blibli,2022,14076794.0,3594978.0,10481816.0,3071488.0,1776399.0,IDR million,asset-about.blibli.com/2023/03/FS-Consolidated_Global-Digital-Niaga_Dec-2022.pdf p.14-15
+Blibli,2023,12840932.0,4999164.0,7841768.0,1894998.0,1607453.0,IDR million,asset-about.blibli.com/2025/03/FS-Consolidated_Global-Digital-Niaga_Dec-2024.pdf p.14-15 (comparative)
+Blibli,2024,16163344.0,6348380.0,9814964.0,2448922.0,1634992.0,IDR million,asset-about.blibli.com/2025/03/FS-Consolidated_Global-Digital-Niaga_Dec-2024.pdf p.14-15
+Blibli,2025,17800778.0,8346445.0,9454333.0,1542233.0,1761352.0,IDR million,asset-about.blibli.com/2026/03/FS-Consolidated_Global-Digital-Niaga_Dec-2025.pdf p.14-15
+Bukalapak,2020,2593657.0,985822.0,1607836.0,1484438.0,,IDR million,"sources/core_public_documents/bukalapak_ar2022_mirror.pdf p.10 (equity), p.114 (cash at start of 2021); 2020 fixed assets not in the file"
+Bukalapak,2021,26615550.0,3119931.0,23495619.0,24700387.0,69192.0,IDR million,"sources/core_public_documents/bukalapak_ar2022_mirror.pdf p.10, p.105 (cash, fixed assets net)"
+Bukalapak,2022,27406405.0,907921.0,26498483.0,16256067.0,23115.0,IDR million,"sources/core_public_documents/bukalapak_ar2022_mirror.pdf p.10, p.105; statements p.255"
+Bukalapak,2023,26124777.0,792029.0,25332748.0,15180265.0,17487.0,IDR million,"sources/core_public_documents/bukalapak_ar2023_mirror.pdf p.10, p.112-113"
+GoTo group,2022,139216570.0,16493226.0,122723344.0,29009177.0,1457341.0,IDR million,sources/core_public_documents/goto_fy2022_annual_report.pdf p.18-19 (financial highlights; statements p.178-181)
+GoTo group,2023,54097256.0,18377256.0,35720000.0,25143935.0,1038618.0,IDR million,sources/core_public_documents/goto_annual_report_2023.pdf p.18-20 (statements p.157-160)
+GoTo group,2024,43207884.0,12804083.0,30403801.0,19177524.0,456997.0,IDR million,content.goinfra.co.id LK GOTO_31 Des 2024.pdf p.13-14
+GoTo group,2025,45757642.0,17045985.0,28711657.0,21755165.0,622356.0,IDR million,content.goinfra.co.id LK GOTO 31 Dec 2025.pdf p.15-16

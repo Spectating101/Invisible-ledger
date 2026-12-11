@@ -1,0 +1,42 @@
+{
+ "rows_in_top_bracket": {
+  "2020": 42,
+  "2022": 55
+ },
+ "low": {
+  "without_top_bracket": {
+   "sales_growth": 0.2657502371948215,
+   "extensive_share_of_change": 0.7047464268150004
+  },
+  "2020_starters_as_new": {
+   "sales_growth": 0.4516387131398596,
+   "extensive_share_of_change": 0.33870608395942786
+  }
+ },
+ "mid": {
+  "without_top_bracket": {
+   "sales_growth": 0.4314455365777208,
+   "extensive_share_of_change": 0.4012176623902972
+  },
+  "2020_starters_as_new": {
+   "sales_growth": 0.5046892757629589,
+   "extensive_share_of_change": 0.2816294130429238
+  }
+ },
+ "high": {
+  "without_top_bracket": {
+   "sales_growth": 0.43314522731231486,
+   "extensive_share_of_change": 0.39978382374260474
+  },
+  "2020_starters_as_new": {
+   "sales_growth": 0.5885112488629316,
+   "extensive_share_of_change": 0.24536721489744936
+  }
+ },
+ "provinces_mid": {
+  "sales_rose": 25,
+  "sales_did_not_rise": 9,
+  "extensive_below_half": 21,
+  "median_share": 0.2525191781078109
+ }
+}

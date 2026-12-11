@@ -1,0 +1,107 @@
+{
+ "cells": [
+  {
+   "reading": "B",
+   "scenario": "low",
+   "seller_count_growth": 0.2687205977073981,
+   "sales_growth": 0.45163871313985937,
+   "sales_per_seller_growth": 0.14417525479053284,
+   "new_share_of_sellers_2022": 0.28997682343507214,
+   "earlier_count_change": -0.09917897104243933,
+   "entry_over_base": 0.26862184813055295,
+   "exit_over_base": -0.09917897104243939,
+   "intensive_over_base": 0.2821958360517459,
+   "extensive_share_of_change": 0.3751735007615303,
+   "new_sales_per_seller_over_earlier": 0.5559805949506054,
+   "sensitivity_exits_smallest_bracket": 0.5009099732179887
+  },
+  {
+   "reading": "B",
+   "scenario": "mid",
+   "seller_count_growth": 0.2687205977073981,
+   "sales_growth": 0.5046892757629589,
+   "sales_per_seller_growth": 0.1859894751310578,
+   "new_share_of_sellers_2022": 0.28997682343507214,
+   "earlier_count_change": -0.09917897104243933,
+   "entry_over_base": 0.26522699759997775,
+   "exit_over_base": -0.09917897104243938,
+   "intensive_over_base": 0.3386412492054203,
+   "extensive_share_of_change": 0.3290104120134452,
+   "new_sales_per_seller_over_earlier": 0.5239545935664799,
+   "sensitivity_exits_smallest_bracket": 0.49174131069751137
+  },
+  {
+   "reading": "B",
+   "scenario": "high",
+   "seller_count_growth": 0.2687205977073981,
+   "sales_growth": 0.5885112488629316,
+   "sales_per_seller_growth": 0.2520575859912746,
+   "new_share_of_sellers_2022": 0.28997682343507214,
+   "earlier_count_change": -0.09917897104243933,
+   "entry_over_base": 0.2566917839538573,
+   "exit_over_base": -0.09917897104243939,
+   "intensive_over_base": 0.43099843595151377,
+   "extensive_share_of_change": 0.2676462229324418,
+   "new_sales_per_seller_over_earlier": 0.4719281110222288,
+   "sensitivity_exits_smallest_bracket": 0.4123199872505828
+  },
+  {
+   "reading": "A",
+   "scenario": "low",
+   "seller_count_growth": 0.2687205977073981,
+   "sales_growth": 0.034327870660316284,
+   "sales_per_seller_growth": -0.18474731747134387,
+   "new_share_of_sellers_2022": 0.28997682343507214,
+   "earlier_count_change": -0.09917897104243933,
+   "entry_over_base": 0.19139959665910664,
+   "exit_over_base": -0.09917897104243939,
+   "intensive_over_base": -0.05789275495635096,
+   "extensive_share_of_change": 2.6864650746682166,
+   "new_sales_per_seller_over_earlier": 0.5559805949506054,
+   "sensitivity_exits_smallest_bracket": 4.695735869089642
+  },
+  {
+   "reading": "A",
+   "scenario": "mid",
+   "seller_count_growth": 0.2687205977073981,
+   "sales_growth": 0.32138825699850004,
+   "sales_per_seller_growth": 0.04151241761682867,
+   "new_share_of_sellers_2022": 0.28997682343507214,
+   "earlier_count_change": -0.09917897104243933,
+   "entry_over_base": 0.2329170850838116,
+   "exit_over_base": -0.09917897104243939,
+   "intensive_over_base": 0.18765014295712767,
+   "extensive_share_of_change": 0.4161263242483574,
+   "new_sales_per_seller_over_earlier": 0.5239545935664799,
+   "sensitivity_exits_smallest_bracket": 0.6781322269447332
+  },
+  {
+   "reading": "A",
+   "scenario": "high",
+   "seller_count_growth": 0.2687205977073981,
+   "sales_growth": 0.44492412456856845,
+   "sales_per_seller_growth": 0.13888284558442066,
+   "new_share_of_sellers_2022": 0.28997682343507214,
+   "earlier_count_change": -0.09917897104243933,
+   "entry_over_base": 0.233489156264373,
+   "exit_over_base": -0.09917897104243939,
+   "intensive_over_base": 0.3106139393466348,
+   "extensive_share_of_change": 0.30187211213186244,
+   "new_sales_per_seller_over_earlier": 0.4719281110222288,
+   "sensitivity_exits_smallest_bracket": 0.4960871173012301
+  }
+ ],
+ "rows": {
+  "2020": 11848,
+  "2022": 31724
+ },
+ "missing_start_year_share_2022": 0.0,
+ "bootstrap_B_mid": {
+  "draws": 2000,
+  "sales_did_not_rise": 0,
+  "p2.5": 0.19545542176273478,
+  "p50": 0.332789932585864,
+  "p97.5": 0.6009809428812156,
+  "share_of_draws_above_half": 0.0805
+ }
+}

@@ -104,7 +104,7 @@ def process_paragraph(p, in_table):
 # variable names such as NumBuyers and Degree and leaves company names upright). Names from Table A1.
 CAMEL = ("TransValueGrowth RevenueGrowth TakeRateGrowth MarketValueGrowth OnlineSalesGrowth SellerCountGrowth SalesPerBusinessGrowth CountLead TakeRateShare GrowthDivergence "
          "IncentiveRate TransValue TakeRate FeeRate EcoRatio SellerCount OnlineSales SalesPerBusiness CountGrowth EntryCeiling SampleGrowth MarketValue YearsListed "
-         "IndonesiaRegion EmergingMarket OnDemand GDPGrowth HouseholdGrowth PolicyRate DebtRatio lnWedge lnTransValue lnEcoRatio lnYearsListed lnAssets lnCount2022 lnEcomGMV SalesGrowth20to22 CountGrowth20to22 SampleGrowth20to22 lnCount2020 GrowthBeyondEntry").split()   # 4 Nov: Table C9 (provincial sales regression)
+         "TobinQ CashRatio Tangibility Payments lnSales lnSellers lnTradesPerSeller lnRows IndonesiaRegion EmergingMarket OnDemand GDPGrowth HouseholdGrowth PolicyRate DebtRatio lnWedge lnTransValue lnEcoRatio lnYearsListed lnAssets lnCount2022 lnEcomGMV SalesGrowth20to22 CountGrowth20to22 SampleGrowth20to22 lnCount2020 GrowthBeyondEntry").split()   # 4 Nov: Table C9 (provincial sales regression)
 SINGLE = "Revenue Wedge Assets Travel Freelance Resale Inflation Age ROA CCI Unemployment Gap Controls".split()
 CAMEL_RX = re.compile(r"(?<![\w])(" + "|".join(sorted(CAMEL, key=len, reverse=True)) + r")(?![\w])")
 SINGLE_RX = re.compile(r"(?<![\w])(" + "|".join(SINGLE) + r")(?![\w])")

@@ -1,0 +1,74 @@
+{
+ "checks": {
+  "sales (baseline)": {
+   "seller_share": 0.5825181166889536,
+   "seller_growth": 0.2687205977073981,
+   "total_growth": 0.5046892757629589
+  },
+  "1 transactions": {
+   "seller_share": 0.702574181368033,
+   "seller_growth": 0.2687205977073981,
+   "total_growth": 0.40321644083268837
+  },
+  "2 transactions, capped": {
+   "seller_share": 0.8009140659262028,
+   "seller_growth": 0.2687205977073981,
+   "total_growth": 0.3460463870237609
+  },
+  "3 sales, Java": {
+   "seller_share": 0.5657170359500333,
+   "seller_growth": 0.289495201424103,
+   "total_growth": 0.5674202134294817
+  },
+  "3 sales, outside Java": {
+   "seller_share": 0.7676115871719625,
+   "seller_growth": 0.20589809043102436,
+   "total_growth": 0.27622356308676244
+  },
+  "4 sales, marketplace users": {
+   "seller_share": 0.38202439974684904,
+   "seller_growth": 0.15801012522845626,
+   "total_growth": 0.46816755228381157
+  },
+  "4 sales, non-users": {
+   "seller_share": 0.6194978609945483,
+   "seller_growth": 0.29929601229665104,
+   "total_growth": 0.5259799475787554
+  },
+  "5 sales, without top bracket": {
+   "seller_share": 0.6627955977297372,
+   "seller_growth": 0.2683726557357451,
+   "total_growth": 0.4314455365777208
+  }
+ },
+ "java_rows": [
+  5543,
+  8372
+ ],
+ "provinces_sales": {
+  "total_rose": 25,
+  "did_not_rise": 9,
+  "above_half": 9,
+  "median": 0.3788352820600502
+ },
+ "provinces_transactions": {
+  "total_rose": 26,
+  "did_not_rise": 8,
+  "above_half": 10,
+  "median": 0.4460984286755597
+ },
+ "interval": {
+  "sales": {
+   "p2.5": 0.3955580106175288,
+   "p97.5": 1.1313294427146876,
+   "above_half": 0.7665,
+   "total_did_not_rise": 0
+  },
+  "transactions": {
+   "p2.5": 0.4778285392133838,
+   "p97.5": 1.2225739528884347,
+   "above_half": 0.9615,
+   "total_did_not_rise": 0
+  }
+ }
+}

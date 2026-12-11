@@ -28,16 +28,26 @@ plt.rcParams.update({"font.size": 10, "font.family": [os.environ.get("FIG_FONT",
 def save(fig, name):
     fig.savefig(OUT / name, bbox_inches="tight", facecolor="white"); plt.close(fig)
 
-# ---- Figure 5.1: the thin slice -------------------------------------------------------------------------------------------------------
+# ---- Figure 5.1: the thin slice (2 Dec 2026: the S22 groups of Tables 5.2 to 5.6, Prof. Kong's K270) ---------------------------------------
+# International sample: the 26 platforms without Sea (its series holds Shopee Indonesia); Ozon has no pair with both years passing the own-goods rule,
+# so 25 here. Indonesian platforms: the six businesses of kong_table4_verified_29oct.csv (Main22), one median per platform over its consecutive years.
 f = pd.read_csv(T / "h1_points_vs_log_firms.csv")
-# right panel in simple percentage change (Prof. Kong, 24 Oct), one median per platform, the same platforms as the other two panels
 f = f.merge(pd.read_csv(T / "h1_simple_change_firms.csv")[["firm", "median_abs_simple_pct"]], on="firm", how="left").rename(columns={"median_abs_simple_pct": "change_pct"})
-assert f.change_pct.notna().all()
+f = f[(f.group == "Foreign") & (f.firm != "Sea / Shopee")][["firm", "share_kept_pct", "change_points", "change_pct"]].assign(group="International")
+k = pd.read_csv(T / "src/kong_table4_verified_29oct.csv"); k = k[k.Main22 == 1].sort_values(["Platform", "Year"])
+rows_i = []
+for plat, g in k.groupby("Platform"):
+    g = g.reset_index(drop=True); tr = g.Revenue / g.TV
+    pts = [abs(tr[i] - tr[i - 1]) * 100 for i in range(1, len(g)) if g.Year[i] - g.Year[i - 1] == 1]
+    pct = [abs(tr[i] / tr[i - 1] - 1) * 100 for i in range(1, len(g)) if g.Year[i] - g.Year[i - 1] == 1]
+    rows_i.append({"firm": plat, "share_kept_pct": tr.median() * 100, "change_points": np.median(pts), "change_pct": np.median(pct), "group": "Indonesia"})
+f = pd.concat([f, pd.DataFrame(rows_i)], ignore_index=True)
+assert f.change_pct.notna().all() and (f.group == "Indonesia").sum() == 6 and (f.group == "International").sum() == 25
 rng = np.random.default_rng(7)
 fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.7), sharey=True)
 panels = [("share_kept_pct", "What the platform keeps\n(percent of each sale)", True), ("change_points", "Yearly change in what it keeps\n(percentage points)", False),
           ("change_pct", "Yearly change relative to\nwhat it keeps (percent)", False)]
-rows = [("Indonesian and regional (5)", f[f.group == "Indonesia"], ORANGE, 1), ("Foreign (26)", f[f.group == "Foreign"], BLUE, 0)]
+rows = [("Indonesian (6)", f[f.group == "Indonesia"], ORANGE, 1), ("International (25)", f[f.group == "International"], BLUE, 0)]
 for ax, (col, lab, logx) in zip(axes, panels):
     for name, d, c, y in rows:
         jit = y + rng.uniform(-0.16, 0.16, len(d))
@@ -48,56 +58,56 @@ for ax, (col, lab, logx) in zip(axes, panels):
     if logx: ax.set_xscale("log"); ax.set_xticks([1, 3, 10, 30, 100]); ax.set_xticklabels(["1", "3", "10", "30", "100"])
     ax.text(0.0, 1.04, "ABC"[list(axes).index(ax)], transform=ax.transAxes, fontsize=11, fontweight="bold", color=INK, ha="left", va="bottom")
     ax.set_xlabel(lab); ax.set_ylim(-0.6, 1.8); ax.set_yticks([0, 1]); ax.tick_params(axis="y", length=0); ax.grid(axis="y", visible=False)
-axes[0].set_yticklabels(["Foreign (26)", "Indonesian and\nregional (5)"])
+axes[0].set_yticklabels(["International (25)", "Indonesian (6)"])
 fig.tight_layout(); save(fig, "fig5_1_thin_slice.png")
 
-# ---- Figure 5.2: Tokopedia, two ways to split the rise ---------------------------------------------------------------------------------
-s = pd.read_csv(T / "tokopedia_segment.csv", index_col=0)
-dg = s.loc[2023] - s.loc[2022]
-inc_share, gross_share = -dg.incentives / dg.net * 100, dg.gross / dg.net * 100
-g = pd.read_csv(T / "growth_decomposition.csv"); g = g[(g.firm == "Tokopedia")].iloc[0]
-vol, fee, dis = 100 * g.share_from_volume, 100 * g.share_from_fee, 100 * g.share_from_discount_cut
-fig, (a, b) = plt.subplots(1, 2, figsize=(7.2, 2.5), gridspec_kw={"width_ratios": [1, 1.25]})
-a.barh([1, 0], [inc_share, gross_share], color=[ORANGE, BLUE], height=0.5, zorder=3)
-for y, v in zip([1, 0], [inc_share, gross_share]): a.text(v + 1.5, y, f"{v:.0f}", va="center", color=INK)
-a.set_yticks([1, 0]); a.set_yticklabels(["Lower incentives", "Higher gross fees"]); a.set_xlim(0, 80); a.set_xlabel("Share of the extra net revenue (percent)")
-a.set_title("A. By line of the accounts", fontsize=10, color=INK, loc="left", fontweight="bold")
-cols = [GREY, BLUE, ORANGE]; vals = [vol, fee, dis]; labs = ["More commerce", "Higher fees", "Lower incentives"]
-b.barh([2, 1, 0], vals, color=cols, height=0.5, zorder=3)
-for y, v in zip([2, 1, 0], vals): b.text(v + (2 if v > 0 else -2), y, f"{v:.0f}".replace("-", "−"), va="center", ha="left" if v > 0 else "right", color=INK)
-b.axvline(0, color=INK2, lw=0.8, zorder=4); b.set_yticks([2, 1, 0]); b.set_yticklabels(labs); b.set_xlim(-40, 95)
-b.set_xlabel("Share of the growth of revenue (percent)"); b.set_title("B. By source of the growth", fontsize=10, color=INK, loc="left", fontweight="bold")
-for ax in (a, b): ax.grid(axis="y", visible=False); ax.tick_params(axis="y", length=0)
-fig.tight_layout(); save(fig, "fig5_2_tokopedia_two_views.png")
+# ---- Figure 5.2: Blibli, take rate, incentive rate and wedge, 2022 to 2025 (Prof. Kong K258: a line chart with a bar chart, the platform with the most data) ----
+# 2 Dec 2026, after the second reader: Blibli alone, the Indonesian platform with the most years of incentive data inside the sample of Table 5.2 (GoTo
+# on-demand 2022-2023 include Vietnam and are outside it; K270). One axis per part (no dual axis): rates as lines above, the wedge as bars below.
+# Wedge and take rate from kong_table4_verified_29oct.csv (US$ million, the sample values); incentive rate = incentives / transaction value from
+# l_panel.csv (a ratio, so no exchange rate).
+lp = pd.read_csv(T / "l_panel.csv")
+kk = pd.read_csv(T / "src/kong_table4_verified_29oct.csv")
+yrs = [2022, 2023, 2024, 2025]
+s = kk[kk.Platform == "Blibli"].set_index("Year").loc[yrs]; l = lp[(lp.firm == "Blibli") & (lp.seg == "3P Retail")].set_index("year").loc[yrs]
+take = 100 * s.Revenue / s.TV; inc = 100 * l.I / l.V; wedge = (s.TV - s.Revenue) / 1000
+fig, (top, bot) = plt.subplots(2, 1, figsize=(5.2, 4.2), sharex=True, gridspec_kw={"height_ratios": [1.25, 1]})
+top.plot(yrs, take, color=ORANGE, lw=2, marker="o", ms=7, mec="white", mew=1.5, zorder=3, label="Take rate")
+top.plot(yrs, inc, color=BLUE, lw=2, marker="o", ms=7, mec="white", mew=1.5, zorder=3, label="Incentive rate")
+off = 0.025 * 6.5
+for x, v1, v2 in zip(yrs, take, inc):      # the higher of the two is labelled above its point, the lower below, so labels never collide
+    for v, up in ((v1, v1 >= v2), (v2, v2 > v1)):
+        top.text(x, v + (off if up else -off), f"{v:.1f}", ha="center", va="bottom" if up else "top", fontsize=8.5, color=INK)
+top.set_ylim(0, 6.5); top.set_ylabel("Percent of\ntransaction value"); top.legend(loc="upper left", frameon=False, fontsize=9); top.grid(axis="x", visible=False)
+bot.bar(yrs, wedge, width=0.55, color=GREY, zorder=3)
+for x, v in zip(yrs, wedge): bot.text(x, v + wedge.max() * 0.04, f"{v:.1f}", ha="center", va="bottom", fontsize=8.5, color=INK)
+bot.set_ylim(0, wedge.max() * 1.3); bot.set_xticks(yrs); bot.set_ylabel("Wedge\n(US$ billion)"); bot.grid(axis="x", visible=False)
+fig.tight_layout(); save(fig, "fig5_2_take_rate_incentives_blibli.png")
 
-# ---- Figure 5.3: 2023 growth, each measure in its own unit ----------------------------------------------------------------------------
-# Values come from committed tables: consistency_grid_growth.csv (BPS, Bank Indonesia, GoTo, Momentum Works, household spending), wedge_over_time.csv
-# (Tokopedia, Bukalapak, Blibli) and bps_descriptives.json (published seller count). Momentum Works' 3.5 is the grid's calculation from published levels.
-grid = pd.read_csv(T / "consistency_grid_growth.csv", index_col=0)["2023"]
-wot = pd.read_csv(T / "wedge_over_time.csv"); wot = wot[wot.year == 2023].set_index("firm")
-sellers = json.load(open(T / "bps_descriptives.json"))["published_count_growth_pct"]
-items = [("Household spending", grid["Official household spending (nominal)"], GREY, "Reference"),
-         ("Tokopedia transaction value", wot.loc["Tokopedia e-commerce segment", "g_tv_pct"], BLUE, "Buying through platforms"),
-         ("GoTo on-demand transaction value", grid["GoTo on-demand GTV"], BLUE, "Buying through platforms"),
-         ("Bank Indonesia e-commerce", grid["Bank Indonesia e-commerce"], BLUE, "Buying through platforms"),
-         ("Momentum Works marketplace estimate", grid["Momentum Works Indonesia GMV"], BLUE, "Buying through platforms"),
-         ("Bukalapak transaction value", wot.loc["Bukalapak Group", "g_tv_pct"], BLUE, "Buying through platforms"),
-         ("Blibli third-party retail transaction value", wot.loc["Blibli 3P Retail", "g_tv_pct"], BLUE, "Buying through platforms"),
-         ("Tokopedia revenue", wot.loc["Tokopedia e-commerce segment", "g_revenue_pct"], ORANGE, "Statistics that described a boom"),
-         ("BPS e-commerce value", grid["BPS e-commerce"], ORANGE, "Statistics that described a boom"),
-         ("BPS online sellers (count)", sellers, ORANGE, "Statistics that described a boom")]
-order = [i for i in items if i[3] == "Statistics that described a boom"] + [items[0]] + sorted([i for i in items if i[3] == "Buying through platforms"], key=lambda t: -t[1])
-order = sorted(order[:3], key=lambda t: -t[1]) + order[3:]
-fig, ax = plt.subplots(figsize=(7.2, 3.9))
-ys = np.arange(len(order))[::-1]
-ax.barh(ys, [o[1] for o in order], color=[o[2] for o in order], height=0.62, zorder=3)
-for y, o in zip(ys, order): ax.text(o[1] + (1.0 if o[1] >= 0 else -1.0), y, f"{o[1]:+.1f}".replace("-", "−"), va="center", ha="left" if o[1] >= 0 else "right", color=INK, fontsize=9.5)
-ax.axvline(0, color=INK2, lw=0.9, zorder=4); ax.set_yticks(ys); ax.set_yticklabels([o[0] for o in order]); ax.tick_params(axis="y", length=0)
-ax.set_xlim(-24, 62); ax.set_xlabel("Growth in 2023 (percent); each measure in its own unit"); ax.grid(axis="y", visible=False)
+# ---- Figure 5.3: online sales value and transactions, 2019 to 2024 (Prof. Kong K259: dollar amount and transaction counts) -------------------
+# tables/src/ecommerce_value_count_2019_2024.csv: Bank Indonesia's e-commerce value (2019-2024) and BPS's online sales value (2022-2024), in US$ at
+# the World Bank's average rate for the year; transactions from the BPS survey files (2020, 2022; the 2024 file asks no such question) and Bank Indonesia (2022 and 2023).
+ev = pd.read_csv(T / "src/ecommerce_value_count_2019_2024.csv")
+wdi = pd.read_csv(T / "src/wdi_extraction.csv"); fx = wdi[(wdi.country == "ID") & (wdi.indicator == "PA.NUS.FCRF")].set_index("year").value
+fig, (a, b) = plt.subplots(1, 2, figsize=(7.2, 2.9), gridspec_kw={"width_ratios": [1.35, 1]})
+for src, col in (("Bank Indonesia", BLUE), ("BPS", ORANGE)):
+    d = ev[(ev.source == src) & (ev.measure == "value")].sort_values("year")
+    usd = d.value.values * 1e3 / fx.loc[d.year].values            # Rp trillion -> US$ billion
+    a.plot(d.year, usd, color=col, lw=2, marker="o", ms=7, mec="white", mew=1.5, zorder=3, label=src)
+    for x, v in zip(d.year, usd): a.text(x, v + 2.2, f"{v:.0f}", ha="center", va="bottom", fontsize=8.5, color=INK)
+a.set_xticks(range(2019, 2025)); a.set_ylim(0, 100); a.set_ylabel("US$ billion"); a.grid(axis="x", visible=False)
+a.set_title("A. Online sales value", fontsize=10, color=INK, loc="left", fontweight="bold"); a.legend(loc="upper left", frameon=False, fontsize=9)
+c = ev[ev.measure == "count"].sort_values("year")
+cols = [ORANGE if s.startswith("BPS") else BLUE for s in c.source]
+both = set(c.year[c.source.str.startswith("BPS")]) & set(c.year[~c.source.str.startswith("BPS")])   # 4 Dec: 2022 has a bar from each source (Bank Indonesia's 2022 count added)
+xs = [y + ((-0.21 if s.startswith("BPS") else 0.21) if y in both else 0) for y, s in zip(c.year, c.source)]
+b.bar(xs, c.value, width=0.4, color=cols, zorder=3)
+for x, y, v in zip(xs, c.year, c.value): b.text(x + (1.6 * (x - y) if y in both else 0) * 0.3, v + 0.08, f"{v:.2f}", ha="center", va="bottom", fontsize=8.5, color=INK)   # paired bars: nudge each label outward so it clears the neighbouring bar
+b.set_xticks(range(2019, 2025)); b.set_xlim(2018.5, 2024.5); b.set_ylim(0, 4.6); b.set_ylabel("Billion transactions"); b.grid(axis="x", visible=False)
+b.set_title("B. Number of transactions", fontsize=10, color=INK, loc="left", fontweight="bold")
 from matplotlib.patches import Patch
-ax.legend(handles=[Patch(color=ORANGE, label="Statistics that described a boom"), Patch(color=GREY, label="Reference"), Patch(color=BLUE, label="Buying through platforms")],
-          loc="lower right", frameon=False, fontsize=9.5)
-fig.tight_layout(); save(fig, "fig5_3_growth_2023.png")
+b.legend(handles=[Patch(color=BLUE, label="Bank Indonesia"), Patch(color=ORANGE, label="BPS survey files")], loc="upper left", frameon=False, fontsize=9)
+fig.tight_layout(); save(fig, "fig5_3_value_and_transactions.png")
 
 # ---- Figure 5.4: who the extra sellers were ------------------------------------------------------------------------------------------
 p = json.load(open(T / "bps_newly_counted_profile.json"))["profile"]
